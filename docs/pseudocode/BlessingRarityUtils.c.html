@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>BlessingRarityUtils · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>BlessingRarityUtils</h1><details><summary>Callers (2)</summary><ul><li>BlessingRarityUtils__IncreaseRarity · <a href="BlessingGenerator.c.html">BlessingGenerator__GenerateBlessingRarity</a> (0.5)</li><li>BlessingRarityUtils__IncreaseRarity · <a href="BlessingSwapFountain.c.html">BlessingSwapFountain__OnSubmit</a> (0.5)</li></ul></details><pre><code>
+/* BlessingRarityUtils__IncreaseRarity | RVA 0x9fff70 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 BlessingRarityUtils__IncreaseRarity(undefined8 param_1)
+
+{
+  undefined8 uStackX_8;
+  
+  uStackX_8 = param_1;
+  if (cRam00000001858ce3a9 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185592e00);
+    FUN_18063fc00(&amp;DAT_185592d00);
+    FUN_18063fc00(0x185592f00);
+    cRam00000001858ce3a9 = &#x27;\x01&#x27;;
+  }
+  if ((char)param_1 != &#x27;\0&#x27;) {
+    if (uStackX_8._4_4_ == 0) {
+      uStackX_8 = 0;
+      func_0x000181ee0660(&amp;uStackX_8,1,_DAT_185592d00);
+      return uStackX_8;
+    }
+    if (uStackX_8._4_4_ == 1) {
+      uStackX_8 = 0;
+      func_0x000181ee0660(&amp;uStackX_8,2,_DAT_185592d00);
+      return uStackX_8;
+    }
+    if (uStackX_8._4_4_ == 2) {
+      uStackX_8 = 0;
+      func_0x000181ee0660(&amp;uStackX_8,3,_DAT_185592d00);
+      return uStackX_8;
+    }
+    if (uStackX_8._4_4_ == 3) {
+      uStackX_8 = 0;
+      func_0x000181ee0660(&amp;uStackX_8,4,_DAT_185592d00);
+      return uStackX_8;
+    }
+  }
+  return param_1;
+}
+
+</code></pre></article></html>

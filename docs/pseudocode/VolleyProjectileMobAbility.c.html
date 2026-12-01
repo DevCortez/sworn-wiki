@@ -1,0 +1,93 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>VolleyProjectileMobAbility · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>VolleyProjectileMobAbility</h1><details><summary>Callees (2)</summary><ul><li>VolleyProjectileMobAbility__CreateBehaviour · <a href="ArcaneBladeSecondaryAbilityBehaviour.c.html">ArcaneBladeSecondaryAbilityBehaviour__OnAbilityStart</a> (0.5)</li><li>VolleyProjectileMobAbility__InitializeBehaviour · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* VolleyProjectileMobAbility__CreateBehaviour | RVA 0x85f7b0 */
+
+longlong VolleyProjectileMobAbility__CreateBehaviour(void)
+
+{
+  longlong lVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cd6df == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x18561d3c8);
+    cRam00000001858cd6df = &#x27;\x01&#x27;;
+  }
+  lVar1 = func_0x00018063fe30(uRam000000018561d3c8);
+  if (cRam00000001858cd6e5 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x18560c6d8);
+    FUN_18063fc00(0x1856202c0);
+    cRam00000001858cd6e5 = &#x27;\x01&#x27;;
+  }
+  uVar2 = func_0x00018063fe30(uRam00000001856202c0);
+  FUN_181a3ece0(uVar2,uRam000000018560c6d8);
+  *(undefined8 *)(lVar1 + 0xf0) = uVar2;
+  func_0x00018063f060(lVar1 + 0xf0,uVar2);
+  ArcaneBladeSecondaryAbilityBehaviour__OnAbilityStart(lVar1,0);
+  return lVar1;
+}
+
+
+/* VolleyProjectileMobAbility__InitializeBehaviour | RVA 0x85f860 */
+
+void VolleyProjectileMobAbility__InitializeBehaviour(longlong param_1,longlong *param_2)
+
+{
+  undefined4 uVar1;
+  code *pcVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  undefined4 uVar6;
+  undefined4 uVar7;
+  undefined4 uVar8;
+  undefined4 uVar9;
+  bool bVar10;
+  longlong *plVar11;
+  
+  if (cRam00000001858cd6e0 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x18561d3c8);
+    cRam00000001858cd6e0 = &#x27;\x01&#x27;;
+  }
+  BasicCompanionAbility__InitializeBehaviour(param_1,param_2,0);
+  if (param_2 != (longlong *)0x0) {
+    if ((*(byte *)(*param_2 + 0x130) &lt; *(byte *)(lRam000000018561d3c8 + 0x130)) ||
+       (bVar10 = true,
+       *(longlong *)
+        (*(longlong *)(*param_2 + 200) + -8 + (ulonglong)*(byte *)(lRam000000018561d3c8 + 0x130) * 8
+        ) != lRam000000018561d3c8)) {
+      bVar10 = false;
+    }
+    uVar3 = *(undefined4 *)(param_1 + 0x34);
+    uVar4 = *(undefined4 *)(param_1 + 0x38);
+    uVar5 = *(undefined4 *)(param_1 + 0x3c);
+    uVar1 = *(undefined4 *)(param_1 + 0x50);
+    uVar6 = *(undefined4 *)(param_1 + 0x40);
+    uVar7 = *(undefined4 *)(param_1 + 0x44);
+    uVar8 = *(undefined4 *)(param_1 + 0x48);
+    uVar9 = *(undefined4 *)(param_1 + 0x4c);
+    plVar11 = (longlong *)0x0;
+    if (bVar10) {
+      plVar11 = param_2;
+    }
+    if (plVar11 != (longlong *)0x0) {
+      *(undefined4 *)(plVar11 + 0x17) = *(undefined4 *)(param_1 + 0x30);
+      *(undefined4 *)((longlong)plVar11 + 0xbc) = uVar3;
+      *(undefined4 *)(plVar11 + 0x18) = uVar4;
+      *(undefined4 *)((longlong)plVar11 + 0xc4) = uVar5;
+      *(undefined4 *)(plVar11 + 0x19) = uVar6;
+      *(undefined4 *)((longlong)plVar11 + 0xcc) = uVar7;
+      *(undefined4 *)(plVar11 + 0x1a) = uVar8;
+      *(undefined4 *)((longlong)plVar11 + 0xd4) = uVar9;
+      *(undefined4 *)(plVar11 + 0x1b) = uVar1;
+      plVar11[0x1c] = *(longlong *)(param_1 + 0x58);
+      func_0x00018063f060(plVar11 + 0x1c);
+      *(undefined4 *)(plVar11 + 0x1d) = *(undefined4 *)(param_1 + 0x60);
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar2 = (code *)swi(3);
+  (*pcVar2)();
+  return;
+}
+
+</code></pre></article></html>

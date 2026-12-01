@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>BoomerangCatchAbility · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>BoomerangCatchAbility</h1><details><summary>Callees (1)</summary><ul><li>BoomerangCatchAbility__CreateBehaviour · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* BoomerangCatchAbility__CreateBehaviour | RVA 0x113ad70 */
+
+undefined8 BoomerangCatchAbility__CreateBehaviour(void)
+
+{
+  undefined8 uVar1;
+  
+  if (cRam00000001858d26dc == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185608e18);
+    cRam00000001858d26dc = &#x27;\x01&#x27;;
+  }
+  uVar1 = func_0x00018063fe30(uRam0000000185608e18);
+  BasicCompanionAbility__InitializeBehaviour(uVar1,0);
+  return uVar1;
+}
+
+</code></pre></article></html>

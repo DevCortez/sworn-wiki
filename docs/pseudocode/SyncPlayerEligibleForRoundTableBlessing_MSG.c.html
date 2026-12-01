@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>SyncPlayerEligibleForRoundTableBlessing_MSG · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>SyncPlayerEligibleForRoundTableBlessing_MSG</h1><pre><code>
+/* SyncPlayerEligibleForRoundTableBlessing_MSG__Serialize | RVA 0xa172f0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void SyncPlayerEligibleForRoundTableBlessing_MSG__Serialize(undefined8 param_1,longlong *param_2)
+
+{
+  ushort uVar1;
+  code *pcVar2;
+  ushort uVar3;
+  longlong lVar4;
+  longlong lVar5;
+  undefined8 unaff_RDI;
+  
+  if (cRam00000001858ce325 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_185632538);
+    cRam00000001858ce325 = &#x27;\x01&#x27;;
+  }
+  lVar5 = _DAT_185632538;
+  if (param_2 == (longlong *)0x0) {
+    FUN_18063fe80();
+    pcVar2 = (code *)swi(3);
+    (*pcVar2)();
+    return;
+  }
+  uVar3 = 0;
+  lVar4 = *param_2;
+  uVar1 = *(ushort *)(lVar4 + 0x12e);
+  if (uVar1 != 0) {
+    do {
+      if (*(longlong *)(*(longlong *)(lVar4 + 0xb0) + (ulonglong)uVar3 * 0x10) ==
+          *(longlong *)(_DAT_185632538 + 0x20)) {
+        lVar4 = (longlong)
+                (int)(*(int *)(*(longlong *)(lVar4 + 0xb0) + 8 + (ulonglong)uVar3 * 0x10) +
+                     (uint)*(ushort *)(_DAT_185632538 + 0x50)) * 0x10 + 0x138 + lVar4;
+        goto LAB_180009d41;
+      }
+      uVar3 = uVar3 + 1;
+    } while (uVar3 &lt; uVar1);
+  }
+  lVar4 = FUN_1805fd1c0(param_2,*(longlong *)(_DAT_185632538 + 0x20),
+                        *(ushort *)(_DAT_185632538 + 0x50),uVar1,unaff_RDI);
+LAB_180009d41:
+  lVar5 = func_0x00018063f930(*(undefined8 *)(lVar4 + 8),lVar5);
+                    /* WARNING: Could not recover jumptable at 0x000180009d69. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(lVar5 + 8))(param_2,param_1,lVar5,*(code **)(lVar5 + 8));
+  return;
+}
+
+</code></pre></article></html>

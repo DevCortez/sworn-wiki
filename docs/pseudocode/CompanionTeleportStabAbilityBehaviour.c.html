@@ -1,0 +1,122 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>CompanionTeleportStabAbilityBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>CompanionTeleportStabAbilityBehaviour</h1><details><summary>Callees (1)</summary><ul><li>CompanionTeleportStabAbilityBehaviour__OnNotify · <a href="CompanionTeleportBehindAbilityBehaviour.c.html">CompanionTeleportBehindAbilityBehaviour__Teleport</a> (0.5)</li></ul></details><pre><code>
+/* CompanionTeleportStabAbilityBehaviour__OnNotify | RVA 0x93d100 */
+
+void CompanionTeleportStabAbilityBehaviour__OnNotify
+               (longlong param_1,undefined8 param_2,longlong *param_3)
+
+{
+  code *pcVar1;
+  char cVar2;
+  undefined8 *puVar3;
+  undefined1 auStack_78 [32];
+  undefined8 uStack_58;
+  undefined8 uStack_50;
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  undefined8 uStack_38;
+  longlong alStack_30 [5];
+  
+  if (cRam00000001858cdd0f == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855e2e00);
+    FUN_18063fc00(0x1855e33e8);
+    cRam00000001858cdd0f = &#x27;\x01&#x27;;
+  }
+  if (param_3 != (longlong *)0x0) {
+    if ((*(byte *)(lRam00000001855e33e8 + 0x130) &lt;= *(byte *)(*param_3 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_3 + 200) + -8 +
+         (ulonglong)*(byte *)(lRam00000001855e33e8 + 0x130) * 8) == lRam00000001855e33e8)) {
+      if (*(longlong *)(param_1 + 0x28) == 0) goto code_r0x00018093d28e;
+      cVar2 = func_0x00018121d280(*(longlong *)(param_1 + 0x28),0);
+      if (cVar2 == &#x27;\0&#x27;) {
+        return;
+      }
+      CompanionTeleportBehindAbilityBehaviour__Teleport(param_1,0);
+    }
+    if ((*(byte *)(lRam00000001855e2e00 + 0x130) &lt;= *(byte *)(*param_3 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_3 + 200) + -8 +
+         (ulonglong)*(byte *)(lRam00000001855e2e00 + 0x130) * 8) == lRam00000001855e2e00)) {
+      if (*(longlong *)(param_1 + 0x90) == 0) {
+code_r0x00018093d28e:
+        FUN_18063fe80();
+        pcVar1 = (code *)swi(3);
+        (*pcVar1)();
+        return;
+      }
+      cVar2 = FUN_184291390(*(longlong *)(param_1 + 0x90),0);
+      if (cVar2 != &#x27;\0&#x27;) {
+        if (cRam00000001858cdd10 == &#x27;\0&#x27;) {
+          FUN_18063fc00(0x185629538);
+          cRam00000001858cdd10 = &#x27;\x01&#x27;;
+        }
+        uStack_58 = 0;
+        uStack_50 = 0;
+        alStack_30[3] = 0;
+        uStack_48 = 0;
+        uStack_40 = 0;
+        uStack_38 = 0;
+        alStack_30[0] = 0;
+        alStack_30[1] = 0;
+        alStack_30[2] = 0;
+        puVar3 = (undefined8 *)FUN_1830330a0(auStack_78,0);
+        uStack_50 = *puVar3;
+        uStack_48 = puVar3[1];
+        uStack_40 = puVar3[2];
+        uStack_38 = puVar3[3];
+        func_0x00018063f060(&amp;uStack_50,0);
+        alStack_30[0] = param_1;
+        func_0x00018063f060(alStack_30,param_1);
+        uStack_58 = CONCAT44(uStack_58._4_4_,0xffffffff);
+        FUN_181576bf0(&amp;uStack_50,&amp;uStack_58,uRam0000000185629538);
+      }
+    }
+  }
+  return;
+}
+
+
+/* CompanionTeleportStabAbilityBehaviour__Stab | RVA 0x93d2a0 */
+
+void CompanionTeleportStabAbilityBehaviour__Stab(undefined8 param_1)
+
+{
+  undefined8 *puVar1;
+  undefined1 auStack_78 [32];
+  undefined8 uStack_58;
+  undefined8 uStack_50;
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  undefined8 uStack_38;
+  undefined8 uStack_30;
+  undefined8 uStack_28;
+  undefined8 uStack_20;
+  undefined8 uStack_18;
+  
+  if (cRam00000001858cdd10 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185629538);
+    cRam00000001858cdd10 = &#x27;\x01&#x27;;
+  }
+  uStack_58 = 0;
+  uStack_50 = 0;
+  uStack_18 = 0;
+  uStack_48 = 0;
+  uStack_40 = 0;
+  uStack_38 = 0;
+  uStack_30 = 0;
+  uStack_28 = 0;
+  uStack_20 = 0;
+  puVar1 = (undefined8 *)FUN_1830330a0(auStack_78,0);
+  uStack_50 = *puVar1;
+  uStack_48 = puVar1[1];
+  uStack_40 = puVar1[2];
+  uStack_38 = puVar1[3];
+  func_0x00018063f060(&amp;uStack_50,0);
+  uStack_30 = param_1;
+  func_0x00018063f060(&amp;uStack_30,param_1);
+  uStack_58 = CONCAT44(uStack_58._4_4_,0xffffffff);
+  FUN_181576bf0(&amp;uStack_50,&amp;uStack_58,uRam0000000185629538);
+  return;
+}
+
+</code></pre></article></html>

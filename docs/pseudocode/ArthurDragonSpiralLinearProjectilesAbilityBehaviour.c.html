@@ -1,0 +1,285 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>ArthurDragonSpiralLinearProjectilesAbilityBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>ArthurDragonSpiralLinearProjectilesAbilityBehaviour</h1><details><summary>Callees (3)</summary><ul><li>ArthurDragonSpiralLinearProjectilesAbilityBehaviour__OnAbilityUpdate · <a href="SetMobLookDirectionAbilityBehaviour.c.html">SetMobLookDirectionAbilityBehaviour__OnAbilityUpdate</a> (0.5)</li><li>ArthurDragonSpiralLinearProjectilesAbilityBehaviour__OnNotify · <a href="BasicMobAbilityBehaviour.c.html">BasicMobAbilityBehaviour__OnNotify</a> (0.5)</li><li>ArthurDragonSpiralLinearProjectilesAbilityBehaviour__OnPrepareAbility · <a href="BasicMobAbilityBehaviour.c.html">BasicMobAbilityBehaviour__OnPrepareAbility</a> (0.5)</li></ul></details><pre><code>
+/* ArthurDragonSpiralLinearProjectilesAbilityBehaviour__OnPrepareAbility | RVA 0xdb9fa0 */
+
+void ArthurDragonSpiralLinearProjectilesAbilityBehaviour__OnPrepareAbility(longlong param_1)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858d06cf == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185617c98);
+    cRam00000001858d06cf = &#x27;\x01&#x27;;
+  }
+  BasicMobAbilityBehaviour__OnPrepareAbility(param_1,0);
+  uVar2 = FUN_1816abce0(*(undefined8 *)(param_1 + 0x28),uRam0000000185617c98);
+  *(undefined8 *)(param_1 + 0x150) = uVar2;
+  func_0x00018063f060(param_1 + 0x150,uVar2);
+  if (*(longlong *)(param_1 + 0x18) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    (*pcVar1)();
+    return;
+  }
+  *(undefined4 *)(param_1 + 0x108) = *(undefined4 *)(*(longlong *)(param_1 + 0x18) + 0x18);
+  return;
+}
+
+
+/* ArthurDragonSpiralLinearProjectilesAbilityBehaviour__OnAbilityUpdate | RVA 0xdb9960 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void ArthurDragonSpiralLinearProjectilesAbilityBehaviour__OnAbilityUpdate(longlong param_1)
+
+{
+  float fVar1;
+  undefined8 uVar2;
+  code *pcVar3;
+  undefined8 uVar4;
+  float fVar5;
+  float fVar6;
+  float fVar7;
+  undefined8 *puVar8;
+  longlong lVar9;
+  int iVar10;
+  float fVar11;
+  float fVar12;
+  undefined4 uVar13;
+  float fVar14;
+  float fVar15;
+  float fVar16;
+  undefined8 uStack_138;
+  undefined4 uStack_130;
+  undefined8 uStack_128;
+  undefined4 uStack_120;
+  undefined8 uStack_118;
+  undefined8 uStack_110;
+  undefined8 uStack_108;
+  undefined8 uStack_f8;
+  undefined8 uStack_f0;
+  undefined4 uStack_e8;
+  undefined4 uStack_e4;
+  undefined4 uStack_e0;
+  undefined4 uStack_dc;
+  undefined8 uStack_d8;
+  undefined1 auStack_c8 [16];
+  undefined1 auStack_b8 [16];
+  undefined1 auStack_a8 [16];
+  undefined1 auStack_98 [144];
+  
+  uStack_138 = 0;
+  uStack_130 = 0;
+  SetMobLookDirectionAbilityBehaviour__OnAbilityUpdate(param_1,0);
+  if (((*(char *)(param_1 + 0x158) != &#x27;\0&#x27;) &amp;&amp;
+      (fVar11 = (float)FUN_183fdffa0(0), *(float *)(param_1 + 0x15c) &lt;= fVar11)) &amp;&amp;
+     (fVar11 = (float)FUN_183fdffa0(0),
+     fVar11 &lt;= *(float *)(param_1 + 0x160) + *(float *)(param_1 + 0x15c))) {
+    fVar12 = (float)FUN_183fdffa0(0);
+    fVar7 = _DAT_184370174;
+    fVar6 = _DAT_18436dde0;
+    fVar5 = _DAT_18436db88;
+    fVar11 = _DAT_18436db58;
+    if (*(float *)(param_1 + 0x164) + *(float *)(param_1 + 0x134) &lt;= fVar12) {
+      iVar10 = 0;
+      fVar12 = *(float *)(param_1 + 0x168);
+      fVar1 = *(float *)(param_1 + 0x138);
+      fVar16 = _DAT_18436db58 / (float)*(int *)(param_1 + 0x13c);
+      if (0 &lt; *(int *)(param_1 + 0x13c)) {
+        do {
+          fVar15 = (float)iVar10 * fVar16 + fVar12 * fVar1;
+          for (fVar14 = fVar15; fVar5 &lt; fVar14; fVar14 = fVar14 + fVar7) {
+          }
+          for (; fVar14 &lt; fVar6; fVar14 = fVar14 + fVar11) {
+          }
+          if ((fVar14 &lt; *(float *)(param_1 + 0x144) || fVar14 == *(float *)(param_1 + 0x144)) &amp;&amp;
+             (*(float *)(param_1 + 0x148) &lt;= fVar14)) {
+            if (DAT_1858cd245 == &#x27;\0&#x27;) {
+              FUN_18063fc00(&amp;DAT_1856194c8);
+              DAT_1858cd245 = &#x27;\x01&#x27;;
+            }
+            uStack_138 = *(undefined8 *)(*(longlong *)(_DAT_1856194c8 + 0xb8) + 0x18);
+            uStack_130 = *(undefined4 *)(*(longlong *)(_DAT_1856194c8 + 0xb8) + 0x20);
+            puVar8 = (undefined8 *)FUN_183fc0470(auStack_98,fVar15,&amp;uStack_138,0);
+            uVar2 = *puVar8;
+            uVar4 = puVar8[1];
+            if (*(longlong *)(param_1 + 0x28) == 0) {
+DAT_180db9d27:
+              FUN_18063fe80();
+              pcVar3 = (code *)swi(3);
+              (*pcVar3)();
+              return;
+            }
+            lVar9 = FUN_183fca160(*(longlong *)(param_1 + 0x28),0);
+            if (lVar9 == 0) goto DAT_180db9d27;
+            puVar8 = (undefined8 *)FUN_183fe54f0(auStack_c8,lVar9,0);
+            uStack_128 = *puVar8;
+            uStack_120 = *(undefined4 *)(puVar8 + 1);
+            uStack_118 = uVar2;
+            uStack_110 = uVar4;
+            puVar8 = (undefined8 *)FUN_183fc1f80(auStack_b8,&amp;uStack_118,&amp;uStack_128);
+            uVar2 = *puVar8;
+            fVar14 = *(float *)(puVar8 + 1);
+            uStack_108 = uVar2;
+            if ((*(longlong *)(param_1 + 0x28) == 0) ||
+               (lVar9 = FUN_183fca160(*(longlong *)(param_1 + 0x28),0), lVar9 == 0))
+            goto DAT_180db9d27;
+            puVar8 = (undefined8 *)FUN_183fe5ad0(auStack_a8,lVar9,0);
+            uStack_118 = *puVar8;
+            fVar15 = *(float *)(puVar8 + 1);
+            *(ulonglong *)(param_1 + 0x10c) =
+                 (ulonglong)
+                 (uint)(*(float *)(param_1 + 0x140) * (float)uStack_108 + (float)uStack_118);
+            *(float *)(param_1 + 0x114) = *(float *)(param_1 + 0x140) * fVar14 + fVar15;
+            *(undefined8 *)(param_1 + 0x118) = uVar2;
+            *(float *)(param_1 + 0x120) = fVar14;
+            if ((*(longlong *)(param_1 + 0x28) == 0) || (*(longlong *)(param_1 + 0x150) == 0))
+            goto DAT_180db9d27;
+            uStack_f8 = *(undefined8 *)(param_1 + 0x108);
+            uStack_f0 = *(undefined8 *)(param_1 + 0x110);
+            uStack_e8 = *(undefined4 *)(param_1 + 0x118);
+            uStack_e4 = *(undefined4 *)(param_1 + 0x11c);
+            uStack_e0 = *(undefined4 *)(param_1 + 0x120);
+            uStack_dc = *(undefined4 *)(param_1 + 0x124);
+            uStack_d8 = *(undefined8 *)(param_1 + 0x128);
+            FUN_180ca02e0(*(longlong *)(param_1 + 0x150),
+                          *(undefined2 *)(*(longlong *)(param_1 + 0x28) + 0x50),&amp;uStack_f8);
+          }
+          iVar10 = iVar10 + 1;
+        } while (iVar10 &lt; *(int *)(param_1 + 0x13c));
+      }
+      *(float *)(param_1 + 0x168) = *(float *)(param_1 + 0x168) + _DAT_18436d7c0;
+      uVar13 = FUN_183fdffa0(0);
+      *(undefined4 *)(param_1 + 0x164) = uVar13;
+    }
+  }
+  return;
+}
+
+
+/* ArthurDragonSpiralLinearProjectilesAbilityBehaviour__OnNotify | RVA 0xdb9d30 */
+
+void ArthurDragonSpiralLinearProjectilesAbilityBehaviour__OnNotify
+               (longlong param_1,undefined4 *param_2,longlong *param_3,undefined8 param_4)
+
+{
+  longlong lVar1;
+  code *pcVar2;
+  bool bVar3;
+  char cVar4;
+  longlong lVar5;
+  undefined8 *puVar6;
+  uint uVar7;
+  longlong *plVar8;
+  longlong *plVar9;
+  undefined4 uVar10;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  if (cRam00000001858d06d0 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855e5850);
+    cRam00000001858d06d0 = &#x27;\x01&#x27;;
+  }
+  if (cRam00000001858d06d3 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855e5850);
+    cRam00000001858d06d3 = &#x27;\x01&#x27;;
+  }
+  uStack_28 = *param_2;
+  uStack_24 = param_2[1];
+  uStack_20 = param_2[2];
+  uStack_1c = param_2[3];
+  uVar7 = 0;
+  BasicMobAbilityBehaviour__OnNotify(param_1,&amp;uStack_28,param_3,param_4,0);
+  if (*(longlong *)(param_1 + 0x28) == 0) goto code_r0x000180db9f93;
+  cVar4 = FUN_184291390(*(longlong *)(param_1 + 0x28),0);
+  if (((cVar4 != &#x27;\0&#x27;) &amp;&amp; (*(char *)(param_1 + 0x100) == &#x27;\0&#x27;)) &amp;&amp; (param_3 != (longlong *)0x0)) {
+    if (*(byte *)(*param_3 + 0x130) &lt; *(byte *)(lRam00000001855e5850 + 0x130)) {
+code_r0x000180db9e13:
+      bVar3 = false;
+    }
+    else {
+      bVar3 = true;
+      if (*(longlong *)
+           (*(longlong *)(*param_3 + 200) + -8 +
+           (ulonglong)*(byte *)(lRam00000001855e5850 + 0x130) * 8) != lRam00000001855e5850)
+      goto code_r0x000180db9e13;
+    }
+    plVar8 = (longlong *)0x0;
+    if (bVar3) {
+      plVar8 = param_3;
+    }
+    if (plVar8 != (longlong *)0x0) {
+      lVar1 = *(longlong *)(param_1 + 0xd8);
+      if (lVar1 == 0) goto code_r0x000180db9f93;
+      plVar9 = (longlong *)(lVar1 + 0x20);
+      for (; (int)uVar7 &lt; *(int *)(lVar1 + 0x18); uVar7 = uVar7 + 1) {
+        if (*(uint *)(lVar1 + 0x18) &lt;= uVar7) {
+          FUN_18063fe70();
+          pcVar2 = (code *)swi(3);
+          (*pcVar2)();
+          return;
+        }
+        lVar5 = *plVar9;
+        if (lVar5 == 0) goto code_r0x000180db9f93;
+        if (*(int *)((longlong)plVar8 + 0x14) == *(int *)(lVar5 + 0x1c)) {
+          *(undefined1 *)(param_1 + 0x100) = 1;
+          uVar10 = FUN_183fdffa0(0);
+          *(undefined4 *)(param_1 + 0xf8) = uVar10;
+          *(float *)(param_1 + 0xfc) = (float)(double)plVar8[3];
+          uVar10 = *(undefined4 *)(lVar5 + 0x18);
+          *(undefined8 *)(param_1 + 0xe0) = *(undefined8 *)(lVar5 + 0x10);
+          *(undefined4 *)(param_1 + 0xe8) = uVar10;
+          if (*(longlong *)(param_1 + 0x28) == 0) goto code_r0x000180db9f93;
+          lVar5 = FUN_183fca160(*(longlong *)(param_1 + 0x28),0);
+          if (lVar5 == 0) goto code_r0x000180db9f93;
+          puVar6 = (undefined8 *)FUN_183fe54f0(&amp;uStack_28,lVar5,0);
+          uVar10 = *(undefined4 *)(puVar6 + 1);
+          *(undefined8 *)(param_1 + 0xec) = *puVar6;
+          *(undefined4 *)(param_1 + 0xf4) = uVar10;
+        }
+        plVar9 = plVar9 + 1;
+      }
+    }
+  }
+  if (*(longlong *)(param_1 + 0x28) != 0) {
+    cVar4 = func_0x00018121d280(*(longlong *)(param_1 + 0x28),0);
+    if ((cVar4 != &#x27;\0&#x27;) &amp;&amp; (param_3 != (longlong *)0x0)) {
+      if ((*(byte *)(lRam00000001855e5850 + 0x130) &lt;= *(byte *)(*param_3 + 0x130)) &amp;&amp;
+         ((*(longlong *)
+            (*(longlong *)(*param_3 + 200) + -8 +
+            (ulonglong)*(byte *)(lRam00000001855e5850 + 0x130) * 8) == lRam00000001855e5850 &amp;&amp;
+          (*(int *)((longlong)param_3 + 0x14) == *(int *)(param_1 + 0x130))))) {
+        *(undefined1 *)(param_1 + 0x158) = 1;
+        uVar10 = FUN_183fdffa0(0);
+        *(undefined4 *)(param_1 + 0x15c) = uVar10;
+        *(float *)(param_1 + 0x160) = (float)(double)param_3[3];
+      }
+    }
+    return;
+  }
+code_r0x000180db9f93:
+  FUN_18063fe80();
+  pcVar2 = (code *)swi(3);
+  (*pcVar2)();
+  return;
+}
+
+
+/* ArthurDragonSpiralLinearProjectilesAbilityBehaviour__GetAngleFromRotation | RVA 0xdb9920 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+float ArthurDragonSpiralLinearProjectilesAbilityBehaviour__GetAngleFromRotation
+                (undefined8 param_1,float param_2)
+
+{
+  for (; _DAT_18436db88 &lt; param_2; param_2 = param_2 + _DAT_184370174) {
+  }
+  for (; param_2 &lt; _DAT_18436dde0; param_2 = param_2 + _DAT_18436db58) {
+  }
+  return param_2;
+}
+
+</code></pre></article></html>

@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>SetAbilityState · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>SetAbilityState</h1><pre><code>
+/* SetAbilityState__OnUpdate | RVA 0x111b970 */
+
+undefined8 SetAbilityState__OnUpdate(longlong param_1)
+
+{
+  code *pcVar1;
+  longlong lVar2;
+  undefined8 uVar3;
+  undefined4 uVar4;
+  
+  if (cRam00000001858d2592 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855a0a20);
+    cRam00000001858d2592 = &#x27;\x01&#x27;;
+  }
+  if ((*(longlong *)(param_1 + 0x50) == 0) ||
+     (lVar2 = FUN_182188690(*(longlong *)(param_1 + 0x50),uRam00000001855a0a20), lVar2 == 0))
+  goto code_r0x00018111ba46;
+  *(undefined4 *)(lVar2 + 0x10) = *(undefined4 *)(param_1 + 0x58);
+  if (*(char *)(param_1 + 0x5c) != &#x27;\0&#x27;) {
+    if (*(longlong *)(param_1 + 0x50) == 0) goto code_r0x00018111ba46;
+    lVar2 = FUN_182188690(*(longlong *)(param_1 + 0x50),uRam00000001855a0a20);
+    uVar4 = FUN_183fd6e30(*(undefined4 *)(param_1 + 0x60),*(undefined4 *)(param_1 + 100),0);
+    if (lVar2 == 0) goto code_r0x00018111ba46;
+    *(undefined4 *)(lVar2 + 0x18) = uVar4;
+  }
+  if (*(char *)(param_1 + 0x68) == &#x27;\0&#x27;) {
+    return 2;
+  }
+  if (*(longlong *)(param_1 + 0x50) != 0) {
+    lVar2 = FUN_182188690(*(longlong *)(param_1 + 0x50),uRam00000001855a0a20);
+    uVar4 = FUN_183fd6e30(*(undefined4 *)(param_1 + 0x6c),*(undefined4 *)(param_1 + 0x70),0);
+    if (lVar2 != 0) {
+      *(undefined4 *)(lVar2 + 0x1c) = uVar4;
+      return 2;
+    }
+  }
+code_r0x00018111ba46:
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  uVar3 = (*pcVar1)();
+  return uVar3;
+}
+
+
+/* SetAbilityState__OnReset | RVA 0x111b960 */
+
+void SetAbilityState__OnReset(longlong param_1)
+
+{
+  *(undefined8 *)(param_1 + 0x60) = 0;
+  return;
+}
+
+</code></pre></article></html>

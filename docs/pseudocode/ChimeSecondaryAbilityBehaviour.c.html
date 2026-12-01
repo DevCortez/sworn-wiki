@@ -1,0 +1,90 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>ChimeSecondaryAbilityBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>ChimeSecondaryAbilityBehaviour</h1><details><summary>Callees (2)</summary><ul><li>ChimeSecondaryAbilityBehaviour__OnBehaviourComplete · <a href="PlayerAbilityBehaviour.c.html">PlayerAbilityBehaviour__OnBehaviourComplete</a> (0.5)</li><li>ChimeSecondaryAbilityBehaviour__OnNotify · <a href="SpawnBasicEntityPlayerAbilityBehaviour.c.html">SpawnBasicEntityPlayerAbilityBehaviour__OnNotify</a> (0.5)</li></ul></details><pre><code>
+/* ChimeSecondaryAbilityBehaviour__OnBehaviourComplete | RVA 0x8638e0 */
+
+void ChimeSecondaryAbilityBehaviour__OnBehaviourComplete(longlong param_1)
+
+{
+  longlong lVar1;
+  code *pcVar2;
+  char cVar3;
+  
+  PlayerAbilityBehaviour__OnBehaviourComplete(param_1,0);
+  if (*(longlong *)(param_1 + 0x30) != 0) {
+    cVar3 = FUN_184291390(*(longlong *)(param_1 + 0x30),0);
+    if ((cVar3 == &#x27;\0&#x27;) || (*(char *)(param_1 + 0xf4) != &#x27;\0&#x27;)) {
+      return;
+    }
+    if ((*(longlong *)(param_1 + 0x88) != 0) &amp;&amp;
+       (lVar1 = *(longlong *)(*(longlong *)(param_1 + 0x88) + 0x108), lVar1 != 0)) {
+      *(undefined4 *)(lVar1 + 0x34) = 0xff800000;
+      if (*(longlong *)(lVar1 + 0x90) != 0) {
+        *(undefined4 *)(*(longlong *)(lVar1 + 0x90) + 0x34) = 0xff800000;
+      }
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar2 = (code *)swi(3);
+  (*pcVar2)();
+  return;
+}
+
+
+/* ChimeSecondaryAbilityBehaviour__OnNotify | RVA 0x863940 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void ChimeSecondaryAbilityBehaviour__OnNotify
+               (longlong param_1,undefined4 *param_2,longlong *param_3,undefined8 param_4)
+
+{
+  code *pcVar1;
+  char cVar2;
+  undefined8 uVar3;
+  undefined4 uStackX_10;
+  undefined4 uStackX_14;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  if (cRam00000001858cd7ea == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855e2e00);
+    cRam00000001858cd7ea = &#x27;\x01&#x27;;
+  }
+  uStack_18 = *param_2;
+  uStack_14 = param_2[1];
+  uStack_10 = param_2[2];
+  uStack_c = param_2[3];
+  SpawnBasicEntityPlayerAbilityBehaviour__OnNotify(param_1,&amp;uStack_18,param_3,param_4,0);
+  if (param_3 != (longlong *)0x0) {
+    if ((*(byte *)(lRam00000001855e2e00 + 0x130) &lt;= *(byte *)(*param_3 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_3 + 200) + -8 +
+         (ulonglong)*(byte *)(lRam00000001855e2e00 + 0x130) * 8) == lRam00000001855e2e00)) {
+      if (*(longlong *)(param_1 + 0x30) == 0) {
+code_r0x000180863a61:
+        FUN_18063fe80();
+        pcVar1 = (code *)swi(3);
+        (*pcVar1)();
+        return;
+      }
+      cVar2 = FUN_184291390(*(longlong *)(param_1 + 0x30),0);
+      if (cVar2 != &#x27;\0&#x27;) {
+        *(undefined1 *)(param_1 + 0xf4) = 1;
+        uVar3 = FUN_180a9e640(*(undefined4 *)(param_1 + 0xf0),0);
+        if (DAT_1858cd5c2 == &#x27;\0&#x27;) {
+          FUN_18063fc00(&amp;DAT_185610c18);
+          DAT_1858cd5c2 = &#x27;\x01&#x27;;
+        }
+        if (**(longlong **)(_DAT_185610c18 + 0xb8) == 0) goto code_r0x000180863a61;
+        uStackX_10 = (undefined4)uVar3;
+        uStackX_14 = (undefined4)((ulonglong)uVar3 &gt;&gt; 0x20);
+        FUN_180a9db40(**(longlong **)(_DAT_185610c18 + 0xb8),uStackX_14,uStackX_10,0);
+      }
+    }
+  }
+  return;
+}
+
+</code></pre></article></html>

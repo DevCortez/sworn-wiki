@@ -1,0 +1,198 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>PlayerSpiritAbilityBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>PlayerSpiritAbilityBehaviour</h1><details><summary>Callers (8)</summary><ul><li>PlayerSpiritAbilityBehaviour__OnAbilityUpdate · <a href="PlayerSpiritReviveAbilityBehaviour.c.html">PlayerSpiritReviveAbilityBehaviour__OnAbilityUpdate</a> (0.5)</li><li>PlayerSpiritAbilityBehaviour__OnAbilityUpdate · <a href="PlayerSpiritSpawnAbilityBehaviour.c.html">PlayerSpiritSpawnAbilityBehaviour__OnAbilityUpdate</a> (0.5)</li><li>PlayerSpiritAbilityBehaviour__OnNotify · <a href="PlayerSpiritBasicAbilityBehaviour.c.html">PlayerSpiritBasicAbilityBehaviour__OnNotify</a> (0.5)</li><li>PlayerSpiritAbilityBehaviour__OnNotify · <a href="PlayerSpiritCyclePlayerAbilityBehaviour.c.html">PlayerSpiritCyclePlayerAbilityBehaviour__OnNotify</a> (0.5)</li><li>PlayerSpiritAbilityBehaviour__OnNotify · <a href="PlayerSpiritHeavyAttackChargingAbilityBehaviour.c.html">PlayerSpiritHeavyAttackChargingAbilityBehaviour__OnNotify</a> (0.5)</li><li>PlayerSpiritAbilityBehaviour__OnNotify · <a href="PlayerSpiritMeleeAbilityBehaviour.c.html">PlayerSpiritMeleeAbilityBehaviour__OnNotify</a> (0.5)</li><li>PlayerSpiritAbilityBehaviour__OnNotify · <a href="PlayerSpiritReviveAbilityBehaviour.c.html">PlayerSpiritReviveAbilityBehaviour__OnNotify</a> (0.5)</li><li>PlayerSpiritAbilityBehaviour__OnNotify · <a href="PlayerSpiritSpawnAbilityBehaviour.c.html">PlayerSpiritSpawnAbilityBehaviour__OnNotify</a> (0.5)</li></ul></details><pre><code>
+/* PlayerSpiritAbilityBehaviour__get_playerId | RVA 0x77a310 */
+
+undefined1 PlayerSpiritAbilityBehaviour__get_playerId(longlong param_1)
+
+{
+  return *(undefined1 *)(param_1 + 0x70);
+}
+
+
+/* PlayerSpiritAbilityBehaviour__set_playerId | RVA 0x8a2330 */
+
+void PlayerSpiritAbilityBehaviour__set_playerId(longlong param_1,undefined1 param_2)
+
+{
+  *(undefined1 *)(param_1 + 0x70) = param_2;
+  return;
+}
+
+
+/* PlayerSpiritAbilityBehaviour__Run | RVA 0x8a21f0 */
+
+undefined8 *
+PlayerSpiritAbilityBehaviour__Run
+          (undefined8 *param_1,undefined8 param_2,undefined8 param_3,undefined8 param_4)
+
+{
+  undefined8 uVar1;
+  longlong lVar2;
+  undefined8 *puVar3;
+  undefined1 auStack_58 [16];
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  undefined8 uStack_38;
+  undefined8 uStack_30;
+  undefined8 uStack_28;
+  undefined8 uStack_20;
+  undefined8 uStack_18;
+  undefined8 uStack_10;
+  
+  if (cRam00000001858cd8eb == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855f05b0);
+    cRam00000001858cd8eb = &#x27;\x01&#x27;;
+  }
+  uStack_48 = 0;
+  uStack_30 = 0;
+  uStack_28 = 0;
+  uStack_20 = 0;
+  uStack_18 = 0;
+  uStack_10 = 0;
+  uStack_40 = 0;
+  uStack_38 = 0;
+  func_0x00018063f060(&amp;uStack_40,0);
+  uStack_30 = param_2;
+  func_0x00018063f060(&amp;uStack_30,param_2);
+  uStack_28 = param_3;
+  func_0x00018063f060(&amp;uStack_28,param_3);
+  uStack_20 = param_4;
+  func_0x00018063f060(&amp;uStack_20,0);
+  lVar2 = lRam00000001855f05b0;
+  uStack_48 = CONCAT44(uStack_48._4_4_,0xffffffff);
+  if (*(longlong *)(lRam00000001855f05b0 + 0x38) == 0) {
+    FUN_1805fd940(lRam00000001855f05b0);
+  }
+  FUN_1808a9a10(&amp;uStack_48,*(undefined8 *)(*(longlong *)(lVar2 + 0x38) + 0x10));
+  puVar3 = (undefined8 *)FUN_1807f66b0(auStack_58,&amp;uStack_40,0);
+  uVar1 = puVar3[1];
+  *param_1 = *puVar3;
+  param_1[1] = uVar1;
+  return param_1;
+}
+
+
+/* PlayerSpiritAbilityBehaviour__OnAbilityUpdate | RVA 0x8a1fd0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void PlayerSpiritAbilityBehaviour__OnAbilityUpdate(longlong param_1)
+
+{
+  undefined8 uVar1;
+  code *pcVar2;
+  char cVar3;
+  float fVar4;
+  
+  if (cRam00000001858cd8ec == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18562d370);
+    cRam00000001858cd8ec = &#x27;\x01&#x27;;
+  }
+  uVar1 = *(undefined8 *)(param_1 + 0x40);
+  if (*(int *)(_DAT_18562d370 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  cVar3 = FUN_183fd4e90(uVar1,0,0);
+  if (cVar3 != &#x27;\0&#x27;) {
+    if (*(longlong *)(param_1 + 0x40) == 0) {
+code_r0x0001808a2060:
+      FUN_18063fe80();
+      pcVar2 = (code *)swi(3);
+      (*pcVar2)();
+      return;
+    }
+    if (*(char *)(*(longlong *)(param_1 + 0x40) + 0xb5) != &#x27;\0&#x27;) {
+      fVar4 = (float)FUN_183fdffa0(0);
+      if (*(float *)(param_1 + 0x84) &lt;= fVar4 &amp;&amp; fVar4 != *(float *)(param_1 + 0x84)) {
+        if (*(longlong *)(param_1 + 0x40) == 0) goto code_r0x0001808a2060;
+        func_0x000180cd1b10(*(longlong *)(param_1 + 0x40),0);
+      }
+    }
+  }
+  return;
+}
+
+
+/* PlayerSpiritAbilityBehaviour__OnBehaviourComplete | RVA 0x8a2070 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void PlayerSpiritAbilityBehaviour__OnBehaviourComplete(longlong param_1)
+
+{
+  undefined8 uVar1;
+  longlong lVar2;
+  code *pcVar3;
+  char cVar4;
+  
+  if (cRam00000001858cd8ed == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18562d370);
+    cRam00000001858cd8ed = &#x27;\x01&#x27;;
+  }
+  uVar1 = *(undefined8 *)(param_1 + 0x40);
+  if (*(int *)(_DAT_18562d370 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  cVar4 = FUN_183fd4e90(uVar1,0,0);
+  if (cVar4 != &#x27;\0&#x27;) {
+    lVar2 = *(longlong *)(param_1 + 0x40);
+    if (lVar2 == 0) {
+      FUN_18063fe80();
+      pcVar3 = (code *)swi(3);
+      (*pcVar3)();
+      return;
+    }
+    if (*(char *)(lVar2 + 0xb5) != &#x27;\0&#x27;) {
+      func_0x000180cd1b10(lVar2,0);
+    }
+  }
+  return;
+}
+
+
+/* PlayerSpiritAbilityBehaviour__OnNotify | RVA 0x8a20f0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void PlayerSpiritAbilityBehaviour__OnNotify(longlong param_1,undefined8 param_2,longlong *param_3)
+
+{
+  undefined8 uVar1;
+  code *pcVar2;
+  char cVar3;
+  float fVar4;
+  
+  if (cRam00000001858cd8ee == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855fa958);
+    FUN_18063fc00(&amp;DAT_18562d370);
+    cRam00000001858cd8ee = &#x27;\x01&#x27;;
+  }
+  if (*(longlong *)(param_1 + 0x30) == 0) {
+code_r0x0001808a21e9:
+    FUN_18063fe80();
+    pcVar2 = (code *)swi(3);
+    (*pcVar2)();
+    return;
+  }
+  cVar3 = FUN_184291390(*(longlong *)(param_1 + 0x30),0);
+  if ((cVar3 != &#x27;\0&#x27;) &amp;&amp; (param_3 != (longlong *)0x0)) {
+    if ((*(byte *)(lRam00000001855fa958 + 0x130) &lt;= *(byte *)(*param_3 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_3 + 200) + -8 +
+         (ulonglong)*(byte *)(lRam00000001855fa958 + 0x130) * 8) == lRam00000001855fa958)) {
+      uVar1 = *(undefined8 *)(param_1 + 0x40);
+      if (*(int *)(_DAT_18562d370 + 0xe0) == 0) {
+        func_0x0001806052a0();
+      }
+      cVar3 = FUN_183fd4e90(uVar1,0,0);
+      if (cVar3 != &#x27;\0&#x27;) {
+        fVar4 = (float)FUN_183fdffa0(0);
+        *(float *)(param_1 + 0x84) = (float)(double)param_3[3] + fVar4;
+        if (*(longlong *)(param_1 + 0x40) == 0) goto code_r0x0001808a21e9;
+        FUN_180cd1b20(*(longlong *)(param_1 + 0x40),(int)param_3[4],0);
+      }
+    }
+  }
+  return;
+}
+
+</code></pre></article></html>

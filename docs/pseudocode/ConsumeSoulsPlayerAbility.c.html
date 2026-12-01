@@ -1,0 +1,134 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>ConsumeSoulsPlayerAbility · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>ConsumeSoulsPlayerAbility</h1><pre><code>
+/* ConsumeSoulsPlayerAbility__CreateBehaviour | RVA 0x865f60 */
+
+undefined8 ConsumeSoulsPlayerAbility__CreateBehaviour(void)
+
+{
+  undefined8 uVar1;
+  
+  if (cRam00000001858cd76e == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185621f18);
+    cRam00000001858cd76e = &#x27;\x01&#x27;;
+  }
+  uVar1 = func_0x00018063fe30(uRam0000000185621f18);
+  func_0x00018089f300(uVar1,0);
+  return uVar1;
+}
+
+
+/* ConsumeSoulsPlayerAbility__CanRun | RVA 0x865d50 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 ConsumeSoulsPlayerAbility__CanRun(undefined8 param_1,longlong param_2)
+
+{
+  int iVar1;
+  code *pcVar2;
+  char cVar3;
+  int iVar4;
+  longlong lVar5;
+  longlong lVar6;
+  longlong lVar7;
+  undefined8 uVar8;
+  undefined4 uStackX_10;
+  undefined2 uStackX_14;
+  undefined4 uStackX_20;
+  undefined2 uStackX_24;
+  undefined4 uStack_28;
+  undefined2 uStack_24;
+  
+  if (cRam00000001858cd76f == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855e8028);
+    FUN_18063fc00(&amp;DAT_185618698);
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(&amp;DAT_18561cc98);
+    FUN_18063fc00(0x185603868);
+    FUN_18063fc00(0x185603a68);
+    FUN_18063fc00(0x185605968);
+    cRam00000001858cd76f = &#x27;\x01&#x27;;
+  }
+  lVar5 = FUN_1816abce0(param_2,_DAT_18561cc98);
+  uStackX_10 = 0;
+  uStackX_14 = 0;
+  FUN_1809e1210(&amp;uStackX_10,param_2,0);
+  if (lVar5 == 0) {
+    FUN_18063fe80();
+    pcVar2 = (code *)swi(3);
+    uVar8 = (*pcVar2)();
+    return uVar8;
+  }
+  uStack_28 = uStackX_10;
+  uStack_24 = uStackX_14;
+  lVar6 = FUN_18172c440(lVar5,&amp;uStack_28,uRam0000000185605968);
+  if (lVar6 == 0) {
+code_r0x000180865e3b:
+    lVar6 = FUN_1816abce0(param_2,_DAT_185618898);
+    lVar7 = FUN_1816abce0(param_2,_DAT_185618698);
+    if ((param_2 == 0) || (lVar6 == 0)) {
+DAT_180865f59:
+      FUN_18063fe80();
+      pcVar2 = (code *)swi(3);
+      uVar8 = (*pcVar2)();
+      return uVar8;
+    }
+    lVar6 = FUN_180b41af0(lVar6,*(undefined2 *)(param_2 + 0x50),0);
+    if ((lVar6 == 0) || (lVar7 == 0)) goto DAT_180865f59;
+    cVar3 = FUN_18157ae10(lVar7,*(undefined1 *)(lVar6 + 0x18),uRam00000001855e8028);
+    if (cVar3 != &#x27;\0&#x27;) {
+      uStackX_20 = 0;
+      uStackX_24 = 0;
+      FUN_1809e1210(&amp;uStackX_20,param_2,0);
+      uStack_28 = uStackX_20;
+      uStack_24 = uStackX_24;
+      lVar6 = FUN_18172c440(lVar5,&amp;uStack_28,uRam0000000185603a68);
+      if (lVar6 != 0) {
+        iVar1 = *(int *)(lVar6 + 0x54);
+        iVar4 = FUN_180d7e5b0(lVar6,0);
+        if (iVar4 &lt;= iVar1) goto code_r0x000180865f3a;
+      }
+      uStackX_20 = 0;
+      uStackX_24 = 0;
+      FUN_1809e1210(&amp;uStackX_20,param_2,0);
+      uStack_28 = uStackX_20;
+      uStack_24 = uStackX_24;
+      lVar5 = FUN_18172c440(lVar5,&amp;uStack_28,uRam0000000185603868);
+      if (lVar5 != 0) goto code_r0x000180865f3a;
+    }
+    uVar8 = 0;
+  }
+  else {
+    iVar1 = *(int *)(lVar6 + 0x4c);
+    iVar4 = FUN_180ddee80(lVar6,0);
+    if (iVar1 &lt; iVar4) goto code_r0x000180865e3b;
+code_r0x000180865f3a:
+    uVar8 = 1;
+  }
+  return uVar8;
+}
+
+
+/* ConsumeSoulsPlayerAbility__GetInvalidText | RVA 0x865fb0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 ConsumeSoulsPlayerAbility__GetInvalidText(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (DAT_1858d0e37 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561bc18);
+    DAT_1858d0e37 = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561bc18 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561bc18 + 0xb8) + 0x20);
+}
+
+</code></pre></article></html>

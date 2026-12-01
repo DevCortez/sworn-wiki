@@ -1,0 +1,158 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>PrepareBeamAttackTask · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>PrepareBeamAttackTask</h1><details><summary>Callers (1)</summary><ul><li>PrepareBeamAttackTask__SpawnBeamEntity · <a href="PrepareBeamAttackTask.c.html">PrepareBeamAttackTask__OnUpdate</a> (0.85)</li></ul></details><details><summary>Callees (3)</summary><ul><li>PrepareBeamAttackTask__OnAwake · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>PrepareBeamAttackTask__OnUpdate · <a href="PrepareBeamAttackTask.c.html">PrepareBeamAttackTask__SpawnBeamEntity</a> (0.85)</li><li>PrepareBeamAttackTask__SpawnBeamEntity · <a href="TheSirensBeamAttackEntity.c.html">TheSirensBeamAttackEntity__Initialize</a> (0.5)</li></ul></details><pre><code>
+/* PrepareBeamAttackTask__OnAwake | RVA 0x1129c00 */
+
+/* WARNING: Possible PIC construction at 0x000181129c61: Changing call to branch */
+/* WARNING: Possible PIC construction at 0x000181129c8f: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x000181129c66) */
+/* WARNING: Removing unreachable block (ram,0x000181129c94) */
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+ulonglong PrepareBeamAttackTask__OnAwake(longlong param_1)
+
+{
+  ulonglong *puVar1;
+  ulonglong uVar2;
+  ulonglong uVar3;
+  uint uVar4;
+  bool bVar5;
+  
+  if (cRam00000001858d25dc == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(&amp;DAT_18561cc98);
+    FUN_18063fc00(0x185630048);
+    cRam00000001858d25dc = &#x27;\x01&#x27;;
+  }
+  BasicCompanionAbility__InitializeBehaviour(param_1,0);
+  uVar3 = FUN_18173b7a0(param_1,uRam0000000185630048);
+  *(ulonglong *)(param_1 + 0x60) = uVar3;
+  if (_DAT_1858f6558 != 0) {
+    uVar4 = (uint)(param_1 + 0x60U &gt;&gt; 0xc);
+    puVar1 = (ulonglong *)((ulonglong)((uVar4 &amp; 0x1fffff) &gt;&gt; 6) * 8 + 0x18593ece0);
+    do {
+      uVar3 = *puVar1;
+      LOCK();
+      uVar2 = *puVar1;
+      bVar5 = uVar3 == uVar2;
+      if (bVar5) {
+        *puVar1 = uVar3 | 1L &lt;&lt; (uVar4 &amp; 0x3f);
+      }
+      else {
+        uVar3 = uVar2;
+      }
+      UNLOCK();
+    } while (!bVar5);
+  }
+  return uVar3;
+}
+
+
+/* PrepareBeamAttackTask__OnUpdate | RVA 0x1129cd0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 PrepareBeamAttackTask__OnUpdate(longlong param_1)
+
+{
+  undefined8 uVar1;
+  char cVar2;
+  
+  if (cRam00000001858d25dd == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18562d370);
+    cRam00000001858d25dd = &#x27;\x01&#x27;;
+  }
+  uVar1 = *(undefined8 *)(param_1 + 0x68);
+  if (*(int *)(_DAT_18562d370 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  cVar2 = FUN_183fd4cf0(uVar1,0,0);
+  if (cVar2 != &#x27;\0&#x27;) {
+    PrepareBeamAttackTask__SpawnBeamEntity(param_1,0);
+  }
+  return 2;
+}
+
+
+/* PrepareBeamAttackTask__SpawnBeamEntity | RVA 0x1129d40 */
+
+void PrepareBeamAttackTask__SpawnBeamEntity(longlong param_1)
+
+{
+  code *pcVar1;
+  char cVar2;
+  undefined8 uVar3;
+  longlong lVar4;
+  longlong lVar5;
+  undefined4 uStackX_8;
+  undefined2 uStackX_c;
+  undefined4 uStackX_18;
+  undefined2 uStackX_1c;
+  undefined8 uStack_38;
+  undefined8 uStack_30;
+  undefined8 uStack_28;
+  undefined8 uStack_20;
+  undefined4 uStack_18;
+  
+  if (cRam00000001858d25de == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185598b40);
+    FUN_18063fc00(0x185605668);
+    FUN_18063fc00(0x18560b348);
+    FUN_18063fc00(0x185630048);
+    cRam00000001858d25de = &#x27;\x01&#x27;;
+  }
+  lVar5 = *(longlong *)(param_1 + 0x50);
+  uVar3 = FUN_18173b7a0(param_1,uRam0000000185630048);
+  uStackX_8 = 0;
+  uStackX_c = 0;
+  FUN_1809e1210(&amp;uStackX_8,uVar3,0);
+  if (lVar5 == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    (*pcVar1)();
+    return;
+  }
+  uStackX_18 = uStackX_8;
+  uStackX_1c = uStackX_c;
+  cVar2 = FUN_18172c520(lVar5,&amp;uStackX_18,uRam000000018560b348);
+  if (cVar2 == &#x27;\0&#x27;) {
+    return;
+  }
+  lVar5 = *(longlong *)(param_1 + 0x50);
+  uVar3 = FUN_18173b7a0(param_1,uRam0000000185630048);
+  uStackX_8 = 0;
+  uStackX_c = 0;
+  FUN_1809e1210(&amp;uStackX_8,uVar3,0);
+  if (lVar5 != 0) {
+    uStackX_18 = uStackX_8;
+    uStackX_1c = uStackX_c;
+    lVar4 = FUN_18172c440(lVar5,&amp;uStackX_18,uRam0000000185605668);
+    lVar5 = *(longlong *)(param_1 + 0x60);
+    uVar3 = FUN_180f4d280();
+    if (lVar5 != 0) {
+      uStack_18 = 0;
+      uStack_28 = 0;
+      uStack_20 = 0;
+      uStack_38 = 0;
+      uStack_30 = 0;
+      lVar5 = FUN_184290f50(lVar5,uVar3,&amp;uStack_38,&amp;uStack_28,0,0);
+      if (lVar5 != 0) {
+        uVar3 = FUN_181581f40(lVar5,uRam0000000185598b40);
+        *(undefined8 *)(param_1 + 0x68) = uVar3;
+        func_0x00018063f060(param_1 + 0x68,uVar3);
+        if (((*(longlong *)(param_1 + 0x60) != 0) &amp;&amp; (lVar4 != 0)) &amp;&amp;
+           (*(longlong *)(param_1 + 0x68) != 0)) {
+          TheSirensBeamAttackEntity__Initialize
+                    (*(longlong *)(param_1 + 0x68),
+                     *(undefined2 *)(*(longlong *)(param_1 + 0x60) + 0x50),
+                     *(undefined2 *)(lVar4 + 0x30),0);
+          return;
+        }
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+</code></pre></article></html>

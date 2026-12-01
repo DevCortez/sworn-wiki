@@ -1,0 +1,76 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>CheckAbilityCooldown · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>CheckAbilityCooldown</h1><pre><code>
+/* CheckAbilityCooldown__GetUtility | RVA 0x11526b0 */
+
+void CheckAbilityCooldown__GetUtility(longlong param_1)
+
+{
+  code *pcVar1;
+  uint uVar2;
+  longlong lVar3;
+  
+  if (cRam00000001858d27b7 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855a0a20);
+    cRam00000001858d27b7 = &#x27;\x01&#x27;;
+  }
+  if ((*(longlong *)(param_1 + 0x50) != 0) &amp;&amp;
+     (lVar3 = FUN_182188690(*(longlong *)(param_1 + 0x50),uRam00000001855a0a20), lVar3 != 0)) {
+    uVar2 = *(int *)(param_1 + 0x58) - 1;
+    if (uVar2 &lt; 6) {
+      switch(*(int *)(param_1 + 0x58)) {
+      case 1:
+        break;
+      case 2:
+        break;
+      case 3:
+        FUN_1807588c0((ulonglong)*(uint *)(&amp;UNK_1811527f8 + (longlong)(int)uVar2 * 4) + 0x180000000,
+                      *(undefined4 *)(param_1 + 0x5c),0);
+        break;
+      case 4:
+        FUN_1807588c0((ulonglong)*(uint *)(&amp;UNK_1811527f8 + (longlong)(int)uVar2 * 4) + 0x180000000,
+                      *(undefined4 *)(param_1 + 0x5c),0);
+        break;
+      case 5:
+        break;
+      case 6:
+      }
+    }
+    if (*(int *)(param_1 + 0x60) == 0) {
+      if (*(longlong *)(param_1 + 0x50) == 0) goto code_r0x0001811527f1;
+      lVar3 = FUN_182188690(*(longlong *)(param_1 + 0x50),uRam00000001855a0a20);
+    }
+    else {
+      if (*(int *)(param_1 + 0x60) != 1) {
+        return;
+      }
+      if (*(longlong *)(param_1 + 0x50) == 0) goto code_r0x0001811527f1;
+      lVar3 = FUN_182188690(*(longlong *)(param_1 + 0x50),uRam00000001855a0a20);
+    }
+    if (lVar3 != 0) {
+      return;
+    }
+  }
+code_r0x0001811527f1:
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+
+/* CheckAbilityCooldown__OnUpdate | RVA 0x1121b90 */
+
+undefined8 CheckAbilityCooldown__OnUpdate(longlong *param_1)
+
+{
+  undefined8 uVar1;
+  float fVar2;
+  
+  fVar2 = (float)(**(code **)(*param_1 + 0x208))(param_1,*(undefined8 *)(*param_1 + 0x210));
+  uVar1 = 1;
+  if (fVar2 != 0.0) {
+    uVar1 = 2;
+  }
+  return uVar1;
+}
+
+</code></pre></article></html>

@@ -1,0 +1,212 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>SwordHeavyAttackPullBlessing · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>SwordHeavyAttackPullBlessing</h1><details><summary>Callees (3)</summary><ul><li>SwordHeavyAttackPullBlessing__OnAdd · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>SwordHeavyAttackPullBlessing__OnPlayerSpawned · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>SwordHeavyAttackPullBlessing__OnRemove · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* SwordHeavyAttackPullBlessing__OnAdd | RVA 0xaab720 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void SwordHeavyAttackPullBlessing__OnAdd(longlong param_1,undefined1 param_2,undefined8 param_3)
+
+{
+  code *pcVar1;
+  longlong lVar2;
+  longlong *plVar3;
+  longlong *plVar4;
+  float fVar5;
+  
+  if (cRam00000001858cea28 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855d4458);
+    FUN_18063fc00(0x1855d4f88);
+    FUN_18063fc00(&amp;DAT_1855b3d40);
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(0x18559be00);
+    cRam00000001858cea28 = &#x27;\x01&#x27;;
+  }
+  BasicCompanionAbility__InitializeBehaviour(param_1,param_2,param_3,0);
+  lVar2 = FUN_1816abce0(param_3,_DAT_185618898);
+  if (lVar2 != 0) {
+    lVar2 = FUN_180b41790(lVar2,param_2,0);
+    if (lVar2 != 0) {
+      lVar2 = FUN_180b4df60(lVar2,0);
+      if (lVar2 != 0) {
+        lVar2 = FUN_1815fb3d0(lVar2,uRam00000001855d4f88);
+        if (lVar2 != 0) {
+          plVar3 = (longlong *)FUN_180e2d200(lVar2,uRam000000018559be00,0);
+          if (plVar3 != (longlong *)0x0) {
+            plVar4 = (longlong *)0x0;
+            if (*plVar3 == _DAT_1855b3d40) {
+              plVar4 = plVar3;
+            }
+            if (plVar4 == (longlong *)0x0) {
+              FUN_18063f0a0(plVar3,_DAT_1855b3d40);
+              pcVar1 = (code *)swi(3);
+              (*pcVar1)();
+              return;
+            }
+            plVar4 = (longlong *)0x0;
+            if (*plVar3 == _DAT_1855b3d40) {
+              plVar4 = plVar3;
+            }
+            lVar2 = FUN_1815fb3d0(plVar4,uRam00000001855d4458);
+            if (lVar2 != 0) {
+              fVar5 = (float)FUN_1840600e0(lVar2,0);
+              fVar5 = fVar5 + *(float *)(param_1 + 0x70);
+              if (pcRam00000001858f0ca8 == (code *)0x0) {
+                pcRam00000001858f0ca8 = (code *)FUN_18063fee0(&amp;UNK_184555688,fVar5,0);
+              }
+                    /* WARNING: Could not recover jumptable at 0x000184060200. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+              (*pcRam00000001858f0ca8)(lVar2,fVar5);
+              return;
+            }
+          }
+        }
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+
+/* SwordHeavyAttackPullBlessing__OnPlayerSpawned | RVA 0xaab880 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void SwordHeavyAttackPullBlessing__OnPlayerSpawned
+               (longlong param_1,undefined1 param_2,undefined8 param_3)
+
+{
+  code *pcVar1;
+  longlong lVar2;
+  longlong *plVar3;
+  longlong *plVar4;
+  float fVar5;
+  
+  if (cRam00000001858cea29 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855d4458);
+    FUN_18063fc00(0x1855d4f88);
+    FUN_18063fc00(&amp;DAT_1855b3d40);
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(0x18559be00);
+    cRam00000001858cea29 = &#x27;\x01&#x27;;
+  }
+  BasicCompanionAbility__InitializeBehaviour(param_1,param_2,param_3,0);
+  lVar2 = FUN_1816abce0(param_3,_DAT_185618898);
+  if (lVar2 != 0) {
+    lVar2 = FUN_180b41790(lVar2,param_2,0);
+    if (lVar2 != 0) {
+      lVar2 = FUN_180b4df60(lVar2,0);
+      if (lVar2 != 0) {
+        lVar2 = FUN_1815fb3d0(lVar2,uRam00000001855d4f88);
+        if (lVar2 != 0) {
+          plVar3 = (longlong *)FUN_180e2d200(lVar2,uRam000000018559be00,0);
+          if (plVar3 != (longlong *)0x0) {
+            plVar4 = (longlong *)0x0;
+            if (*plVar3 == _DAT_1855b3d40) {
+              plVar4 = plVar3;
+            }
+            if (plVar4 == (longlong *)0x0) {
+              FUN_18063f0a0(plVar3,_DAT_1855b3d40);
+              pcVar1 = (code *)swi(3);
+              (*pcVar1)();
+              return;
+            }
+            plVar4 = (longlong *)0x0;
+            if (*plVar3 == _DAT_1855b3d40) {
+              plVar4 = plVar3;
+            }
+            lVar2 = FUN_1815fb3d0(plVar4,uRam00000001855d4458);
+            if (lVar2 != 0) {
+              fVar5 = (float)FUN_1840600e0(lVar2,0);
+              fVar5 = fVar5 + *(float *)(param_1 + 0x70);
+              if (pcRam00000001858f0ca8 == (code *)0x0) {
+                pcRam00000001858f0ca8 = (code *)FUN_18063fee0(&amp;UNK_184555688,fVar5,0);
+              }
+                    /* WARNING: Could not recover jumptable at 0x000184060200. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+              (*pcRam00000001858f0ca8)(lVar2,fVar5);
+              return;
+            }
+          }
+        }
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+
+/* SwordHeavyAttackPullBlessing__OnRemove | RVA 0xaab9e0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void SwordHeavyAttackPullBlessing__OnRemove(longlong param_1,undefined1 param_2,undefined8 param_3)
+
+{
+  code *pcVar1;
+  longlong lVar2;
+  longlong *plVar3;
+  longlong *plVar4;
+  float fVar5;
+  
+  if (cRam00000001858cea2a == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855d4458);
+    FUN_18063fc00(0x1855d4f88);
+    FUN_18063fc00(&amp;DAT_1855b3d40);
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(0x18559be00);
+    cRam00000001858cea2a = &#x27;\x01&#x27;;
+  }
+  BasicCompanionAbility__InitializeBehaviour(param_1,param_2,param_3,0);
+  lVar2 = FUN_1816abce0(param_3,_DAT_185618898);
+  if (lVar2 != 0) {
+    lVar2 = FUN_180b41790(lVar2,param_2,0);
+    if (lVar2 != 0) {
+      lVar2 = FUN_180b4df60(lVar2,0);
+      if (lVar2 != 0) {
+        lVar2 = FUN_1815fb3d0(lVar2,uRam00000001855d4f88);
+        if (lVar2 != 0) {
+          plVar3 = (longlong *)FUN_180e2d200(lVar2,uRam000000018559be00,0);
+          if (plVar3 != (longlong *)0x0) {
+            plVar4 = (longlong *)0x0;
+            if (*plVar3 == _DAT_1855b3d40) {
+              plVar4 = plVar3;
+            }
+            if (plVar4 == (longlong *)0x0) {
+              FUN_18063f0a0(plVar3,_DAT_1855b3d40);
+              pcVar1 = (code *)swi(3);
+              (*pcVar1)();
+              return;
+            }
+            plVar4 = (longlong *)0x0;
+            if (*plVar3 == _DAT_1855b3d40) {
+              plVar4 = plVar3;
+            }
+            lVar2 = FUN_1815fb3d0(plVar4,uRam00000001855d4458);
+            if (lVar2 != 0) {
+              fVar5 = (float)FUN_1840600e0(lVar2,0);
+              fVar5 = fVar5 - *(float *)(param_1 + 0x70);
+              if (pcRam00000001858f0ca8 == (code *)0x0) {
+                pcRam00000001858f0ca8 = (code *)FUN_18063fee0(&amp;UNK_184555688,fVar5,0);
+              }
+                    /* WARNING: Could not recover jumptable at 0x000184060200. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+              (*pcRam00000001858f0ca8)(lVar2,fVar5);
+              return;
+            }
+          }
+        }
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+</code></pre></article></html>

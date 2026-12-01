@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>PlusUltimateDamage2 · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>PlusUltimateDamage2</h1><details><summary>Callees (1)</summary><ul><li>PlusUltimateDamage2__IsValid · <a href="CharacterBlessing.c.html">CharacterBlessing__IsValid</a> (0.5)</li></ul></details><pre><code>
+/* PlusUltimateDamage2__IsValid | RVA 0xa0e420 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+ulonglong PlusUltimateDamage2__IsValid
+                    (undefined8 param_1,undefined1 param_2,undefined8 param_3,undefined8 param_4,
+                    undefined8 param_5,undefined1 param_6)
+
+{
+  code *pcVar1;
+  longlong lVar2;
+  ulonglong uVar3;
+  
+  if (cRam00000001858ce3b6 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855fd6d8);
+    FUN_18063fc00(&amp;DAT_18561b298);
+    cRam00000001858ce3b6 = &#x27;\x01&#x27;;
+  }
+  lVar2 = FUN_1816abce0(param_3,_DAT_18561b298);
+  if (lVar2 == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar3 = (*pcVar1)();
+    return uVar3;
+  }
+  uVar3 = FUN_1816a6110(lVar2,param_2,uRam00000001855fd6d8);
+  if ((char)uVar3 == &#x27;\0&#x27;) {
+    uVar3 = uVar3 &amp; 0xffffffffffffff00;
+  }
+  else {
+    uVar3 = CharacterBlessing__IsValid(param_1,param_2,param_3,param_4,param_5,param_6,0);
+  }
+  return uVar3;
+}
+
+</code></pre></article></html>

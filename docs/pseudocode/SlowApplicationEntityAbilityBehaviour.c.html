@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>SlowApplicationEntityAbilityBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>SlowApplicationEntityAbilityBehaviour</h1><details><summary>Callees (2)</summary><ul><li>SlowApplicationEntityAbilityBehaviour__OnResolveDamage · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>SlowApplicationEntityAbilityBehaviour__OnResolveDamage · <a href="SlowPlayerStatus.c.html">SlowPlayerStatus__Initialize</a> (0.5)</li></ul></details><pre><code>
+/* SlowApplicationEntityAbilityBehaviour__OnResolveDamage | RVA 0xb97de0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void SlowApplicationEntityAbilityBehaviour__OnResolveDamage
+               (undefined8 param_1,longlong param_2,undefined8 param_3)
+
+{
+  code *pcVar1;
+  char cVar2;
+  longlong lVar3;
+  undefined4 uStackX_10;
+  undefined2 uStackX_14;
+  undefined4 uStackX_18;
+  undefined2 uStackX_1c;
+  
+  if (cRam00000001858cf2ec == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561cc98);
+    FUN_18063fc00(0x1855ff488);
+    cRam00000001858cf2ec = &#x27;\x01&#x27;;
+  }
+  BasicCompanionAbility__InitializeBehaviour(param_1,param_2,param_3,0);
+  if (param_2 == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    (*pcVar1)();
+    return;
+  }
+  cVar2 = FUN_184291390(param_2,0);
+  if (cVar2 == &#x27;\0&#x27;) {
+    return;
+  }
+  lVar3 = FUN_1816abce0(param_2,_DAT_18561cc98);
+  uStackX_10 = 0;
+  uStackX_14 = 0;
+  FUN_1809e1210(&amp;uStackX_10,param_2,0);
+  if (lVar3 != 0) {
+    uStackX_18 = uStackX_10;
+    uStackX_1c = uStackX_14;
+    lVar3 = FUN_18172c360(lVar3,&amp;uStackX_18,uRam00000001855ff488);
+    if (lVar3 != 0) {
+      SlowPlayerStatus__Initialize(lVar3,0);
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+</code></pre></article></html>

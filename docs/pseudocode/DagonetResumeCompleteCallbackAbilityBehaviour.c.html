@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>DagonetResumeCompleteCallbackAbilityBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>DagonetResumeCompleteCallbackAbilityBehaviour</h1><details><summary>Callees (1)</summary><ul><li>DagonetResumeCompleteCallbackAbilityBehaviour__OnAbilityStart · <a href="MobAbilityBehaviour.c.html">MobAbilityBehaviour__OnAbilityStart</a> (0.5)</li></ul></details><pre><code>
+/* DagonetResumeCompleteCallbackAbilityBehaviour__OnAbilityStart | RVA 0xdc59a0 */
+
+void DagonetResumeCompleteCallbackAbilityBehaviour__OnAbilityStart(longlong param_1)
+
+{
+  code *pcVar1;
+  char cVar2;
+  
+  MobAbilityBehaviour__OnAbilityStart(param_1,0);
+  if (*(longlong *)(param_1 + 0x28) != 0) {
+    cVar2 = func_0x000183029600(*(longlong *)(param_1 + 0x28),0);
+    if (cVar2 != &#x27;\0&#x27;) {
+      return;
+    }
+    if (*(longlong *)(param_1 + 0x88) != 0) {
+      *(undefined1 *)(*(longlong *)(param_1 + 0x88) + 0x137) = 0;
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+</code></pre></article></html>

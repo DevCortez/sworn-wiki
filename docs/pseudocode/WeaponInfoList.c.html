@@ -1,0 +1,892 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>WeaponInfoList · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>WeaponInfoList</h1><details><summary>Callers (24)</summary><ul><li>WeaponInfoList__GetInfo · <a href="AbilityUtils.c.html">AbilityUtils__AbilityHit</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="BlessingGenerator.c.html">BlessingGenerator__GenerateSwordInTheStoneBlessings</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="HeavyAttackReplacementWeaponUpgrade.c.html">HeavyAttackReplacementWeaponUpgrade__OnWeaponMetaUpgradeDeactivated</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="MeleeAbilityBehaviour.c.html">MeleeAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="PlayerWeapon.c.html">PlayerWeapon__ApplyBlessingsInternal</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="PlayerWeapon.c.html">PlayerWeapon__ApplyLoadout</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="PlayerWeapon.c.html">PlayerWeapon__ApplyLoadoutInternal</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="PlayerWeapon.c.html">PlayerWeapon__ApplyStatusInternal</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="PlayerWeapon.c.html">PlayerWeapon__Start</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="StaffNovaAbilityBehaviour.c.html">StaffNovaAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponCreativeUIModule.c.html">WeaponCreativeUIModule__OnOpened</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponCreativeUIModule.c.html">WeaponCreativeUIModule__UpdateBlessingIcons</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponCreativeUIModule.c.html">WeaponCreativeUIModule__UpdateWeaponIcons</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__CancelPurchase</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__Equip</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__OnInteract</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__OnWeaponChanged</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__ShowToolTip</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__UpdateTooltip</a> (0.5)</li><li>WeaponInfoList__GetWeaponsForCharacter · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__OnCharacterChanged</a> (0.5)</li><li>WeaponInfoList__GetWeaponsForCharacter · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__OnPlayerLoadoutUpdated</a> (0.5)</li><li>WeaponInfoList__get_Sword · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__OnDisable</a> (0.5)</li><li>WeaponInfoList__get_Sword · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__OnEnable</a> (0.5)</li><li>WeaponInfoList__get_Weapons · <a href="WeaponCreativeUIModule.c.html">WeaponCreativeUIModule__UpdateWeaponIcons</a> (0.5)</li></ul></details><pre><code>
+/* WeaponInfoList__get_SettingsAddress | RVA 0xcfb030 */
+
+undefined8 WeaponInfoList__get_SettingsAddress(void)
+
+{
+  if (cRam00000001858cfe97 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855e3da8);
+    cRam00000001858cfe97 = &#x27;\x01&#x27;;
+  }
+  return uRam00000001855e3da8;
+}
+
+
+/* WeaponInfoList__LoadSettings | RVA 0xcfaaa0 */
+
+void WeaponInfoList__LoadSettings(void)
+
+{
+  uint uVar1;
+  longlong lVar2;
+  code *pcVar3;
+  undefined4 uVar4;
+  undefined8 uVar5;
+  longlong lVar6;
+  undefined8 uVar7;
+  undefined4 uVar8;
+  int iVar9;
+  int iVar10;
+  
+  if (cRam00000001858cfe98 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185609018);
+    FUN_18063fc00(0x1855c1a58);
+    FUN_18063fc00(0x1855d40b0);
+    cRam00000001858cfe98 = &#x27;\x01&#x27;;
+  }
+  uVar5 = func_0x00018063fe30(uRam00000001855c1a58);
+  FUN_181a53dc0(uVar5,0,uRam00000001855d40b0,0);
+  if (*(int *)(lRam0000000185609018 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  if (cRam00000001858d17d9 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185609018,0);
+    FUN_18063fc00(0x18560ff88);
+    cRam00000001858d17d9 = &#x27;\x01&#x27;;
+  }
+  if (*(int *)(lRam0000000185609018 + 0xe0) == 0) {
+    func_0x0001806052a0(lRam0000000185609018);
+  }
+  lVar2 = **(longlong **)(lRam0000000185609018 + 0xb8);
+  if (lVar2 == 0) {
+    FUN_18063fe80();
+    pcVar3 = (code *)swi(3);
+    (*pcVar3)();
+    return;
+  }
+  if (*(longlong *)(lVar2 + 0x10) == 0) goto code_r0x00018205ca7a;
+  if (*(int *)(lVar2 + 0x20) == *(int *)(*(longlong *)(lVar2 + 0x10) + 0x18)) {
+    lVar6 = *(longlong *)(lVar2 + 0x10);
+    iVar9 = *(int *)(lVar6 + 0x18) * 2;
+    if (iVar9 &lt; *(int *)(lVar6 + 0x18) + 4) {
+      iVar9 = *(int *)(lVar6 + 0x18) + 4;
+    }
+    lVar6 = *(longlong *)
+             (*(longlong *)
+               (*(longlong *)
+                 (*(longlong *)
+                   (*(longlong *)(*(longlong *)(lRam000000018560ff88 + 0x20) + 0xc0) + 0x38) + 0x20)
+               + 0xc0) + 0x18);
+    if ((*(byte *)(lVar6 + 0x135) &amp; 1) == 0) {
+      lVar6 = FUN_1805fd8c0(lVar6);
+    }
+    uVar7 = func_0x00018063f0e0(lVar6,iVar9);
+    if (0 &lt; *(int *)(lVar2 + 0x20)) {
+      lVar6 = *(longlong *)(lVar2 + 0x10);
+      if (*(int *)(lVar2 + 0x18) &lt; *(int *)(lVar2 + 0x1c)) {
+        uVar4 = *(undefined4 *)(lVar2 + 0x20);
+        iVar10 = 0;
+        uVar8 = *(undefined4 *)(lVar2 + 0x18);
+      }
+      else {
+        if (lVar6 == 0) goto code_r0x00018205ca7a;
+        FUN_18314f6d0(lVar6,*(undefined4 *)(lVar2 + 0x18),uVar7,0,
+                      *(int *)(lVar6 + 0x18) - *(int *)(lVar2 + 0x18),0);
+        if (*(longlong *)(lVar2 + 0x10) == 0) goto code_r0x00018205ca7a;
+        iVar10 = *(int *)(*(longlong *)(lVar2 + 0x10) + 0x18) - *(int *)(lVar2 + 0x18);
+        uVar4 = *(undefined4 *)(lVar2 + 0x1c);
+        uVar8 = 0;
+        lVar6 = *(longlong *)(lVar2 + 0x10);
+      }
+      FUN_18314f6d0(lVar6,uVar8,uVar7,iVar10,uVar4,0);
+    }
+    *(undefined8 *)(lVar2 + 0x10) = uVar7;
+    func_0x00018063f060(lVar2 + 0x10,uVar7);
+    uVar4 = 0;
+    *(undefined4 *)(lVar2 + 0x18) = 0;
+    if (*(int *)(lVar2 + 0x20) != iVar9) {
+      uVar4 = *(undefined4 *)(lVar2 + 0x20);
+    }
+    *(undefined4 *)(lVar2 + 0x1c) = uVar4;
+    *(int *)(lVar2 + 0x24) = *(int *)(lVar2 + 0x24) + 1;
+  }
+  lVar6 = *(longlong *)(lVar2 + 0x10);
+  if (lVar6 != 0) {
+    uVar1 = *(uint *)(lVar2 + 0x1c);
+    if (*(uint *)(lVar6 + 0x18) &lt;= uVar1) {
+      FUN_18063fe70();
+      pcVar3 = (code *)swi(3);
+      (*pcVar3)();
+      return;
+    }
+    *(undefined8 *)(lVar6 + 0x20 + (longlong)(int)uVar1 * 8) = uVar5;
+    func_0x00018063f060(lVar6 + (longlong)(int)uVar1 * 8 + 0x20,uVar5);
+    if (*(longlong *)(lVar2 + 0x10) != 0) {
+      iVar10 = *(int *)(lVar2 + 0x1c) + 1;
+      iVar9 = 0;
+      if (iVar10 != *(int *)(*(longlong *)(lVar2 + 0x10) + 0x18)) {
+        iVar9 = iVar10;
+      }
+      *(int *)(lVar2 + 0x1c) = iVar9;
+      *(int *)(lVar2 + 0x20) = *(int *)(lVar2 + 0x20) + 1;
+      *(int *)(lVar2 + 0x24) = *(int *)(lVar2 + 0x24) + 1;
+      return;
+    }
+  }
+code_r0x00018205ca7a:
+  FUN_18063fe80();
+  pcVar3 = (code *)swi(3);
+  (*pcVar3)();
+  return;
+}
+
+
+/* WeaponInfoList__LoadAsync | RVA 0xcfaa00 */
+
+undefined8 * WeaponInfoList__LoadAsync(undefined8 *param_1)
+
+{
+  undefined8 uVar1;
+  longlong lVar2;
+  undefined8 *puVar3;
+  undefined1 auStack_38 [16];
+  undefined8 uStack_28;
+  undefined8 uStack_20;
+  undefined8 uStack_18;
+  undefined8 uStack_10;
+  
+  if (cRam00000001858cfe99 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855f6178);
+    cRam00000001858cfe99 = &#x27;\x01&#x27;;
+  }
+  uStack_28 = 0;
+  uStack_10 = 0;
+  uStack_20 = 0;
+  uStack_18 = 0;
+  func_0x00018063f060(&amp;uStack_20,0);
+  lVar2 = lRam00000001855f6178;
+  uStack_28 = CONCAT44(uStack_28._4_4_,0xffffffff);
+  if (*(longlong *)(lRam00000001855f6178 + 0x38) == 0) {
+    FUN_1805fd940(lRam00000001855f6178);
+  }
+  FUN_180cf8f00(&amp;uStack_28,*(undefined8 *)(*(longlong *)(lVar2 + 0x38) + 0x10));
+  puVar3 = (undefined8 *)FUN_1807f66b0(auStack_38,&amp;uStack_20,0);
+  uVar1 = puVar3[1];
+  *param_1 = *puVar3;
+  param_1[1] = uVar1;
+  return param_1;
+}
+
+
+/* WeaponInfoList__get_Weapons | RVA 0xcfb1f0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__get_Weapons(void)
+
+{
+  if (cRam00000001858cfe9a == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfe9a = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561f3c8 + 0xb8) == 0) {
+    return 0;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0xe0);
+}
+
+
+/* WeaponInfoList__get_Sword | RVA 0xcfb100 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__get_Sword(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cfe9b == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfe9b = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561f3c8 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x18);
+}
+
+
+/* WeaponInfoList__get_Bow | RVA 0xcfac20 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__get_Bow(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cfe9c == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfe9c = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561f3c8 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x20);
+}
+
+
+/* WeaponInfoList__get_Hammer | RVA 0xcfae50 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__get_Hammer(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cfe9d == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfe9d = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561f3c8 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x98);
+}
+
+
+/* WeaponInfoList__get_Wand | RVA 0xcfb1a0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__get_Wand(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cfe9e == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfe9e = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561f3c8 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x58);
+}
+
+
+/* WeaponInfoList__get_Staff | RVA 0xcfb0b0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__get_Staff(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cfe9f == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfe9f = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561f3c8 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x80);
+}
+
+
+/* WeaponInfoList__get_Claws | RVA 0xcfad10 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__get_Claws(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cfea0 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfea0 = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561f3c8 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x70);
+}
+
+
+/* WeaponInfoList__get_Scythe | RVA 0xcfafe0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__get_Scythe(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cfea1 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfea1 = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561f3c8 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x60);
+}
+
+
+/* WeaponInfoList__get_Greathammer | RVA 0xcfadb0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__get_Greathammer(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cfea2 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfea2 = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561f3c8 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x38);
+}
+
+
+/* WeaponInfoList__get_Spear | RVA 0xcfb060 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__get_Spear(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cfea3 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfea3 = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561f3c8 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0xa0);
+}
+
+
+/* WeaponInfoList__get_Lance | RVA 0xcfaef0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__get_Lance(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cfea4 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfea4 = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561f3c8 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0xa8);
+}
+
+
+/* WeaponInfoList__get_HandCannon | RVA 0xcfaea0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__get_HandCannon(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cfea5 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfea5 = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561f3c8 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x40);
+}
+
+
+/* WeaponInfoList__get_Chakrams | RVA 0xcfac70 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__get_Chakrams(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cfea6 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfea6 = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561f3c8 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x30);
+}
+
+
+/* WeaponInfoList__get_BombBow | RVA 0xcfabd0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__get_BombBow(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cfea7 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfea7 = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561f3c8 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x20);
+}
+
+
+/* WeaponInfoList__get_Mace | RVA 0xcfaf40 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__get_Mace(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cfea8 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfea8 = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561f3c8 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x78);
+}
+
+
+/* WeaponInfoList__get_Halberd | RVA 0xcfae00 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__get_Halberd(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cfea9 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfea9 = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561f3c8 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x48);
+}
+
+
+/* WeaponInfoList__get_Chimes | RVA 0xcfacc0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__get_Chimes(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cfeaa == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfeaa = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561f3c8 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x90);
+}
+
+
+/* WeaponInfoList__get_Tome | RVA 0xcfb150 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__get_Tome(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cfeab == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfeab = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561f3c8 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x88);
+}
+
+
+/* WeaponInfoList__get_Whip | RVA 0xcfb240 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__get_Whip(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cfeac == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfeac = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561f3c8 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0xb0);
+}
+
+
+/* WeaponInfoList__get_ArcaneBlade | RVA 0xcfab30 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__get_ArcaneBlade(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cfead == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfead = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561f3c8 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x68);
+}
+
+
+/* WeaponInfoList__get_MagicSpear | RVA 0xcfaf90 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__get_MagicSpear(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cfeae == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfeae = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561f3c8 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0xb8);
+}
+
+
+/* WeaponInfoList__get_BoStaff | RVA 0xcfab80 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__get_BoStaff(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cfeaf == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfeaf = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561f3c8 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x28);
+}
+
+
+/* WeaponInfoList__get_Gauntlets | RVA 0xcfad60 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__get_Gauntlets(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cfeb0 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfeb0 = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561f3c8 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x50);
+}
+
+
+/* WeaponInfoList__GetInfo | RVA 0xcfa570 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__GetInfo(int param_1)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (DAT_1858cfeb1 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    DAT_1858cfeb1 = &#x27;\x01&#x27;;
+  }
+  switch(param_1) {
+  case 0:
+    if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+      return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x18);
+    }
+    break;
+  case 1:
+    if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+      return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x20);
+    }
+    break;
+  case 2:
+    if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+      return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x28);
+    }
+    break;
+  case 3:
+    if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+      return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x30);
+    }
+    break;
+  case 4:
+    if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+      return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x38);
+    }
+    break;
+  case 5:
+    if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+      return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x40);
+    }
+    break;
+  case 6:
+    if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+      return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x48);
+    }
+    break;
+  case 7:
+    if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+      return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x50);
+    }
+    break;
+  case 8:
+    if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+      return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x58);
+    }
+    break;
+  case 9:
+    if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+      return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x60);
+    }
+    break;
+  case 10:
+    if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+      return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x68);
+    }
+    break;
+  case 0xb:
+    if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+      return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x70);
+    }
+    break;
+  case 0xc:
+    if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+      return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x78);
+    }
+    break;
+  case 0xd:
+    if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+      return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x80);
+    }
+    break;
+  case 0xe:
+    if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+      return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x88);
+    }
+    break;
+  case 0xf:
+    if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+      return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x90);
+    }
+    break;
+  default:
+    if (param_1 == 100) {
+      if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+        return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x98);
+      }
+    }
+    else if (param_1 == 0x65) {
+      if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+        return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0xa8);
+      }
+    }
+    else if (param_1 == 0x66) {
+      if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+        return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0xb8);
+      }
+    }
+    else if (param_1 == 0x67) {
+      if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+        return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0xa0);
+      }
+    }
+    else {
+      if (param_1 != 0x68) {
+        return 0;
+      }
+      if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+        return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0xb0);
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  uVar2 = (*pcVar1)();
+  return uVar2;
+}
+
+
+/* WeaponInfoList__GetWeaponsForCharacter | RVA 0xcfa920 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 WeaponInfoList__GetWeaponsForCharacter(int param_1)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858cfeb2 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561f3c8);
+    cRam00000001858cfeb2 = &#x27;\x01&#x27;;
+  }
+  if (param_1 == 0) {
+    if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+      return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0xe8);
+    }
+  }
+  else if (param_1 == 1) {
+    if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+      return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0xf0);
+    }
+  }
+  else if (param_1 == 2) {
+    if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+      return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0xf8);
+    }
+  }
+  else {
+    if (param_1 != 3) {
+      return 0;
+    }
+    if (**(longlong **)(_DAT_18561f3c8 + 0xb8) != 0) {
+      return *(undefined8 *)(**(longlong **)(_DAT_18561f3c8 + 0xb8) + 0x100);
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  uVar2 = (*pcVar1)();
+  return uVar2;
+}
+
+</code></pre></article></html>

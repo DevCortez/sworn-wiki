@@ -1,0 +1,235 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>HammerHeavyAttackChargingStatus · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>HammerHeavyAttackChargingStatus</h1><details><summary>Callers (4)</summary><ul><li>HammerHeavyAttackChargingStatus__Initialize · <a href="HammerHeavyChargeAbilityBehavior.c.html">HammerHeavyChargeAbilityBehavior__OnExitSignal</a> (0.5)</li><li>HammerHeavyAttackChargingStatus__SyncInitialize · <a href="HammerHeavyAttackChargingStatus.c.html">HammerHeavyAttackChargingStatus__HandleRpc</a> (0.85)</li><li>HammerHeavyAttackChargingStatus__SyncInitialize · <a href="HammerHeavyAttackChargingStatus.c.html">HammerHeavyAttackChargingStatus__Initialize</a> (0.85)</li><li>HammerHeavyAttackChargingStatus__SyncInitialize · <a href="HammerHeavyAttackChargingStatus.c.html">HammerHeavyAttackChargingStatus__SyncInitialize_INVOKE</a> (0.85)</li></ul></details><details><summary>Callees (3)</summary><ul><li>HammerHeavyAttackChargingStatus__HandleRpc · <a href="HammerHeavyAttackChargingStatus.c.html">HammerHeavyAttackChargingStatus__SyncInitialize</a> (0.85)</li><li>HammerHeavyAttackChargingStatus__Initialize · <a href="HammerHeavyAttackChargingStatus.c.html">HammerHeavyAttackChargingStatus__SyncInitialize</a> (0.85)</li><li>HammerHeavyAttackChargingStatus__SyncInitialize_INVOKE · <a href="HammerHeavyAttackChargingStatus.c.html">HammerHeavyAttackChargingStatus__SyncInitialize</a> (0.85)</li></ul></details><pre><code>
+/* HammerHeavyAttackChargingStatus__get_Damage | RVA 0xba6b60 */
+
+undefined4 HammerHeavyAttackChargingStatus__get_Damage(longlong param_1)
+
+{
+  return *(undefined4 *)(param_1 + 0x2c);
+}
+
+
+/* HammerHeavyAttackChargingStatus__set_Damage | RVA 0xcd5b50 */
+
+void HammerHeavyAttackChargingStatus__set_Damage(longlong param_1,undefined4 param_2)
+
+{
+  *(undefined4 *)(param_1 + 0x2c) = param_2;
+  return;
+}
+
+
+/* HammerHeavyAttackChargingStatus__Initialize | RVA 0xd81940 */
+
+void HammerHeavyAttackChargingStatus__Initialize
+               (longlong param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined8 uStack_58;
+  undefined8 uStack_50;
+  undefined8 uStack_48;
+  undefined8 uStack_28;
+  
+  *(undefined4 *)(param_1 + 0x28) = param_2;
+  *(undefined4 *)(param_1 + 0x2c) = param_3;
+  FUN_180d29d30(param_1,0);
+  uStack_58 = 0;
+  uStack_50 = 0;
+  uStack_28 = 0;
+  uStack_48 = 0;
+  HammerHeavyAttackChargingStatus__SyncInitialize(param_1,param_2,param_3,&amp;uStack_58,0);
+  return;
+}
+
+
+/* HammerHeavyAttackChargingStatus__InitializeInternal | RVA 0xd81930 */
+
+void HammerHeavyAttackChargingStatus__InitializeInternal
+               (longlong *param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  *(undefined4 *)(param_1 + 5) = param_2;
+  *(undefined4 *)((longlong)param_1 + 0x2c) = param_3;
+  if (*(char *)((longlong)param_1 + 0x1e) == &#x27;\0&#x27;) {
+    (**(code **)(*param_1 + 0x1e8))(param_1,*(undefined8 *)(*param_1 + 0x1f0));
+    *(undefined1 *)((longlong)param_1 + 0x1e) = 1;
+  }
+  return;
+}
+
+
+/* HammerHeavyAttackChargingStatus__SyncInitialize | RVA 0xd81ae0 */
+
+void HammerHeavyAttackChargingStatus__SyncInitialize
+               (undefined8 param_1,undefined4 param_2,undefined4 param_3,undefined4 *param_4)
+
+{
+  int iVar1;
+  undefined8 uStackX_20;
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  undefined8 uStack_28;
+  
+  if (cRam00000001858d0436 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855f7e30);
+    cRam00000001858d0436 = &#x27;\x01&#x27;;
+  }
+  uStackX_20 = 0;
+  FUN_181702f80(&amp;uStackX_20,CONCAT44(param_3,param_2),uRam00000001855f7e30);
+  uStack_38 = *param_4;
+  uStack_34 = param_4[1];
+  uStack_30 = param_4[2];
+  uStack_2c = param_4[3];
+  uStack_28 = *(undefined8 *)(param_4 + 4);
+  iVar1 = func_0x000180710b30(param_1,0);
+  FUN_180d32440(param_1,iVar1 + 1,uStackX_20,&amp;uStack_38,0);
+  func_0x0001842a67b0(&amp;uStackX_20,0);
+  return;
+}
+
+
+/* HammerHeavyAttackChargingStatus__HandleRpc | RVA 0xd81760 */
+
+undefined8
+HammerHeavyAttackChargingStatus__HandleRpc
+          (longlong param_1,char param_2,undefined8 param_3,undefined8 *param_4)
+
+{
+  undefined8 *puVar1;
+  code *pcVar2;
+  undefined4 uVar3;
+  char cVar4;
+  ulonglong uVar5;
+  undefined4 *puVar6;
+  undefined8 uVar7;
+  undefined8 uStackX_18;
+  undefined8 uStackX_20;
+  undefined8 uStack_78;
+  undefined8 uStack_70;
+  undefined8 uStack_68;
+  undefined4 uStack_58;
+  undefined4 uStack_54;
+  undefined4 uStack_50;
+  undefined4 uStack_4c;
+  undefined8 uStack_48;
+  undefined1 auStack_38 [48];
+  
+  uStackX_18 = param_3;
+  if (cRam00000001858d0437 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855b58b8);
+    cRam00000001858d0437 = &#x27;\x01&#x27;;
+  }
+  uStack_78 = *param_4;
+  uStack_70 = param_4[1];
+  uStack_68 = param_4[2];
+  cVar4 = func_0x000180710b30(param_1,param_2,uStackX_18,&amp;uStack_78,0);
+  if (cVar4 == &#x27;\0&#x27;) {
+    cVar4 = func_0x000180710b30(param_1,0);
+    if ((char)(param_2 - cVar4) != &#x27;\x01&#x27;) {
+      return 0;
+    }
+    uVar5 = FUN_1816eabd0(&amp;uStackX_18,uRam00000001855b58b8);
+    uStack_58 = *(undefined4 *)param_4;
+    uStack_54 = *(undefined4 *)((longlong)param_4 + 4);
+    uStack_50 = *(undefined4 *)(param_4 + 1);
+    uStack_4c = *(undefined4 *)((longlong)param_4 + 0xc);
+    uStack_48 = param_4[2];
+    uStackX_20 = uVar5;
+    if (cRam00000001858d0438 == &#x27;\0&#x27;) {
+      FUN_18063fc00(0x1855c2fb0);
+      cRam00000001858d0438 = &#x27;\x01&#x27;;
+    }
+    uStack_68 = 0;
+    uStack_78 = 0;
+    uStack_70 = 0;
+    if (*(longlong *)(param_1 + 0x20) == 0) {
+      FUN_18063fe80();
+      pcVar2 = (code *)swi(3);
+      uVar7 = (*pcVar2)();
+      return uVar7;
+    }
+    cVar4 = func_0x00018121d280(*(longlong *)(param_1 + 0x20),0);
+    uVar3 = uStackX_20._4_4_;
+    if (cVar4 != &#x27;\0&#x27;) {
+      if (*(int *)(lRam00000001855c2fb0 + 0xe0) == 0) {
+        func_0x0001806052a0(lRam00000001855c2fb0);
+      }
+      puVar1 = *(undefined8 **)(lRam00000001855c2fb0 + 0xb8);
+      uStack_78 = *puVar1;
+      uStack_70 = puVar1[1];
+      uStack_68 = puVar1[2];
+      puVar6 = (undefined4 *)FUN_1842a76b0(auStack_38,&amp;uStack_78,uStack_48._1_1_,0);
+      uStack_58 = *puVar6;
+      uStack_54 = puVar6[1];
+      uStack_50 = puVar6[2];
+      uStack_4c = puVar6[3];
+      uStack_48 = *(undefined8 *)(puVar6 + 4);
+      HammerHeavyAttackChargingStatus__SyncInitialize(param_1,uVar5 &amp; 0xffffffff,uVar3,&amp;uStack_58,0)
+      ;
+    }
+    *(undefined4 *)(param_1 + 0x2c) = uVar3;
+    *(int *)(param_1 + 0x28) = (int)uVar5;
+    FUN_180d29d30(param_1,0);
+  }
+  return 1;
+}
+
+
+/* HammerHeavyAttackChargingStatus__SyncInitialize_INVOKE | RVA 0xd819c0 */
+
+void HammerHeavyAttackChargingStatus__SyncInitialize_INVOKE
+               (longlong param_1,undefined4 param_2,undefined4 param_3,longlong param_4)
+
+{
+  undefined8 *puVar1;
+  code *pcVar2;
+  char cVar3;
+  undefined4 *puVar4;
+  undefined8 uStack_78;
+  undefined8 uStack_70;
+  undefined8 uStack_68;
+  undefined4 uStack_58;
+  undefined4 uStack_54;
+  undefined4 uStack_50;
+  undefined4 uStack_4c;
+  undefined8 uStack_48;
+  undefined1 auStack_38 [48];
+  
+  if (cRam00000001858d0438 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855c2fb0);
+    cRam00000001858d0438 = &#x27;\x01&#x27;;
+  }
+  uStack_68 = 0;
+  uStack_78 = 0;
+  uStack_70 = 0;
+  if (*(longlong *)(param_1 + 0x20) == 0) {
+    FUN_18063fe80();
+    pcVar2 = (code *)swi(3);
+    (*pcVar2)();
+    return;
+  }
+  cVar3 = func_0x00018121d280(*(longlong *)(param_1 + 0x20),0);
+  if (cVar3 != &#x27;\0&#x27;) {
+    if (*(int *)(lRam00000001855c2fb0 + 0xe0) == 0) {
+      func_0x0001806052a0(lRam00000001855c2fb0);
+    }
+    puVar1 = *(undefined8 **)(lRam00000001855c2fb0 + 0xb8);
+    uStack_78 = *puVar1;
+    uStack_70 = puVar1[1];
+    uStack_68 = puVar1[2];
+    puVar4 = (undefined4 *)FUN_1842a76b0(auStack_38,&amp;uStack_78,*(undefined1 *)(param_4 + 0x11),0);
+    uStack_58 = *puVar4;
+    uStack_54 = puVar4[1];
+    uStack_50 = puVar4[2];
+    uStack_4c = puVar4[3];
+    uStack_48 = *(undefined8 *)(puVar4 + 4);
+    HammerHeavyAttackChargingStatus__SyncInitialize(param_1,param_2,param_3,&amp;uStack_58,0);
+  }
+  *(undefined4 *)(param_1 + 0x2c) = param_3;
+  *(undefined4 *)(param_1 + 0x28) = param_2;
+  FUN_180d29d30(param_1,0);
+  return;
+}
+
+</code></pre></article></html>

@@ -1,0 +1,116 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>PotionAbility · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>PotionAbility</h1><details><summary>Callers (1)</summary><ul><li>PotionAbility__InitializeBehaviour · <a href="ParagonPotionAbility.c.html">ParagonPotionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><details><summary>Callees (1)</summary><ul><li>PotionAbility__CreateBehaviour · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* PotionAbility__CanRun | RVA 0x8a26b0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+bool PotionAbility__CanRun(undefined8 param_1,undefined8 param_2)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  undefined1 uVar3;
+  undefined4 uVar4;
+  int iVar5;
+  longlong lVar6;
+  
+  if (cRam00000001858cd8f0 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_185618898);
+    cRam00000001858cd8f0 = &#x27;\x01&#x27;;
+  }
+  lVar6 = FUN_1816abce0(param_2,_DAT_185618898);
+  if ((lVar6 == 0) || (*(longlong *)(lVar6 + 0x1a0) == 0)) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar3 = (*pcVar1)();
+    return (bool)uVar3;
+  }
+  uVar4 = func_0x0001809c8f60(*(longlong *)(lVar6 + 0x1a0),0);
+  uVar2 = FUN_180cf44d0(uVar4,0);
+  iVar5 = FUN_180cf2d00(uVar2,0);
+  return 0 &lt; iVar5;
+}
+
+
+/* PotionAbility__GetInvalidText | RVA 0x8a2770 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 PotionAbility__GetInvalidText(void)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  
+  if (DAT_1858d0e3a == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561bc18);
+    DAT_1858d0e3a = &#x27;\x01&#x27;;
+  }
+  if (**(longlong **)(_DAT_18561bc18 + 0xb8) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return *(undefined8 *)(**(longlong **)(_DAT_18561bc18 + 0xb8) + 0x38);
+}
+
+
+/* PotionAbility__CreateBehaviour | RVA 0x8a2720 */
+
+longlong PotionAbility__CreateBehaviour(void)
+
+{
+  longlong lVar1;
+  
+  if (cRam00000001858cd8f1 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855a79f8);
+    cRam00000001858cd8f1 = &#x27;\x01&#x27;;
+  }
+  lVar1 = func_0x00018063fe30(uRam00000001855a79f8);
+  *(undefined4 *)(lVar1 + 0xe0) = 0x7f7fffff;
+  BasicCompanionAbility__InitializeBehaviour(lVar1,0);
+  return lVar1;
+}
+
+
+/* PotionAbility__InitializeBehaviour | RVA 0x8a2780 */
+
+void PotionAbility__InitializeBehaviour(longlong param_1,longlong *param_2)
+
+{
+  undefined4 uVar1;
+  code *pcVar2;
+  longlong lVar3;
+  
+  if (cRam00000001858cd8f2 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855a79f8);
+    cRam00000001858cd8f2 = &#x27;\x01&#x27;;
+  }
+  if (param_2 != (longlong *)0x0) {
+    *(undefined1 *)(param_2 + 0x1b) = *(undefined1 *)(param_1 + 0x60);
+    *(undefined4 *)((longlong)param_2 + 0xdc) = *(undefined4 *)(param_1 + 100);
+    *(undefined4 *)(param_2 + 0x18) = *(undefined4 *)(param_1 + 0x4c);
+    *(undefined4 *)((longlong)param_2 + 0xc4) = *(undefined4 *)(param_1 + 0x50);
+    *(undefined4 *)(param_2 + 0x19) = *(undefined4 *)(param_1 + 0x54);
+    param_2[0x1a] = param_1;
+    func_0x00018063f060(param_2 + 0x1a,param_1);
+    if ((*(byte *)(lRam00000001855a79f8 + 0x130) &lt;= *(byte *)(*param_2 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_2 + 200) + -8 +
+         (ulonglong)*(byte *)(lRam00000001855a79f8 + 0x130) * 8) == lRam00000001855a79f8)) {
+      lVar3 = *(longlong *)(param_1 + 0x70);
+      param_2[0x1d] = *(longlong *)(param_1 + 0x68);
+      param_2[0x1e] = lVar3;
+      uVar1 = *(undefined4 *)(param_1 + 0x80);
+      param_2[0x1f] = *(longlong *)(param_1 + 0x78);
+      *(undefined4 *)(param_2 + 0x20) = uVar1;
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar2 = (code *)swi(3);
+  (*pcVar2)();
+  return;
+}
+
+</code></pre></article></html>

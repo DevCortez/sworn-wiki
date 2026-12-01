@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>ChainLightningDamagePerBounceBlessing · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>ChainLightningDamagePerBounceBlessing</h1><details><summary>Callees (1)</summary><ul><li>ChainLightningDamagePerBounceBlessing__GetDamagePerBounce · <a href="Blessing.c.html">Blessing__get_AsBlessingLevel</a> (0.5)</li></ul></details><pre><code>
+/* ChainLightningDamagePerBounceBlessing__GetDamagePerBounce | RVA 0xa7b820 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+float ChainLightningDamagePerBounceBlessing__GetDamagePerBounce
+                (longlong param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  code *pcVar1;
+  longlong lVar2;
+  float fVar3;
+  float fVar4;
+  
+  if (cRam00000001858ce95d == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855a6ec0);
+    FUN_18063fc00(&amp;DAT_1855bd770);
+    FUN_18063fc00(&amp;DAT_1855ca938);
+    cRam00000001858ce95d = &#x27;\x01&#x27;;
+  }
+  if (param_1 != 0) {
+    lVar2 = FUN_18157ad50(param_1,uRam00000001855a6ec0);
+    if ((lVar2 != 0) &amp;&amp; (*(longlong *)(lVar2 + 0x78) != 0)) {
+      fVar3 = (float)FUN_182988900(*(longlong *)(lVar2 + 0x78),param_3,_DAT_1855bd770);
+      lVar2 = Blessing__get_AsBlessingLevel(lVar2,0);
+      if (lVar2 != 0) {
+        fVar4 = (float)FUN_18001baf0(1,_DAT_1855ca938,lVar2,param_2);
+        return fVar4 * fVar3;
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  fVar3 = (float)(*pcVar1)();
+  return fVar3;
+}
+
+</code></pre></article></html>

@@ -1,0 +1,126 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>LightningPPPEntityAbilityBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>LightningPPPEntityAbilityBehaviour</h1><details><summary>Callees (3)</summary><ul><li>LightningPPPEntityAbilityBehaviour__OnAbilityUpdate · <a href="PostProcessingEntityAbilityBehaviour.c.html">PostProcessingEntityAbilityBehaviour__OnAbilityUpdate</a> (0.5)</li><li>LightningPPPEntityAbilityBehaviour__OnNotify · <a href="PostProcessingEntityAbilityBehaviour.c.html">PostProcessingEntityAbilityBehaviour__OnNotify</a> (0.5)</li><li>LightningPPPEntityAbilityBehaviour__OnPrepareData · <a href="PostProcessingEntityAbilityBehaviour.c.html">PostProcessingEntityAbilityBehaviour__OnPrepareData</a> (0.5)</li></ul></details><pre><code>
+/* LightningPPPEntityAbilityBehaviour__OnPrepareData | RVA 0xa70320 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+ulonglong LightningPPPEntityAbilityBehaviour__OnPrepareData(longlong param_1)
+
+{
+  ulonglong *puVar1;
+  ulonglong uVar2;
+  code *pcVar3;
+  ulonglong uVar4;
+  uint uVar5;
+  bool bVar6;
+  
+  if (cRam00000001858ce811 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x18559b740);
+    cRam00000001858ce811 = &#x27;\x01&#x27;;
+  }
+  PostProcessingEntityAbilityBehaviour__OnPrepareData(param_1,0);
+  if (*(longlong *)(param_1 + 0x28) == 0) {
+    FUN_18063fe80();
+    pcVar3 = (code *)swi(3);
+    uVar4 = (*pcVar3)();
+    return uVar4;
+  }
+  uVar4 = FUN_181581860(*(longlong *)(param_1 + 0x28),uRam000000018559b740);
+  *(ulonglong *)(param_1 + 0x98) = uVar4;
+  if (_DAT_1858f6558 != 0) {
+    uVar5 = (uint)(param_1 + 0x98U &gt;&gt; 0xc);
+    puVar1 = (ulonglong *)((ulonglong)((uVar5 &amp; 0x1fffff) &gt;&gt; 6) * 8 + 0x18593ece0);
+    do {
+      uVar4 = *puVar1;
+      LOCK();
+      uVar2 = *puVar1;
+      bVar6 = uVar4 == uVar2;
+      if (bVar6) {
+        *puVar1 = uVar4 | 1L &lt;&lt; (uVar5 &amp; 0x3f);
+      }
+      else {
+        uVar4 = uVar2;
+      }
+      UNLOCK();
+    } while (!bVar6);
+  }
+  return uVar4;
+}
+
+
+/* LightningPPPEntityAbilityBehaviour__OnAbilityUpdate | RVA 0xa70180 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void LightningPPPEntityAbilityBehaviour__OnAbilityUpdate(longlong param_1)
+
+{
+  code *pcVar1;
+  float fVar2;
+  float fVar3;
+  
+  PostProcessingEntityAbilityBehaviour__OnAbilityUpdate(param_1,0);
+  if (*(float *)(param_1 + 0x8c) == 0.0) {
+    return;
+  }
+  fVar2 = (float)FUN_183fdffa0(0);
+  fVar2 = (fVar2 - *(float *)(param_1 + 0x8c)) / *(float *)(param_1 + 0x90);
+  if (_DAT_18436d7c0 &lt;= fVar2) {
+    fVar2 = _DAT_18436d7c0;
+  }
+  if (*(longlong *)(param_1 + 0x80) != 0) {
+    fVar3 = (float)FUN_183f6b1d0(*(longlong *)(param_1 + 0x80),fVar2,0);
+    if (*(longlong *)(param_1 + 0x98) != 0) {
+      FUN_183f949e0(*(longlong *)(param_1 + 0x98),fVar3 * *(float *)(param_1 + 0x88),0);
+      if (fVar2 == _DAT_18436d7c0) {
+        *(undefined4 *)(param_1 + 0x8c) = 0;
+        if (*(longlong *)(param_1 + 0x98) == 0) goto DAT_180a70244;
+        FUN_183f949e0(*(longlong *)(param_1 + 0x98),0,0);
+      }
+      return;
+    }
+  }
+DAT_180a70244:
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+
+/* LightningPPPEntityAbilityBehaviour__OnNotify | RVA 0xa70250 */
+
+void LightningPPPEntityAbilityBehaviour__OnNotify
+               (longlong param_1,undefined4 *param_2,longlong *param_3,undefined8 param_4)
+
+{
+  undefined4 uVar1;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  if (cRam00000001858ce812 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855e5850);
+    cRam00000001858ce812 = &#x27;\x01&#x27;;
+  }
+  if (param_3 != (longlong *)0x0) {
+    if (((*(byte *)(lRam00000001855e5850 + 0x130) &lt;= *(byte *)(*param_3 + 0x130)) &amp;&amp;
+        (*(longlong *)
+          (*(longlong *)(*param_3 + 200) + -8 +
+          (ulonglong)*(byte *)(lRam00000001855e5850 + 0x130) * 8) == lRam00000001855e5850)) &amp;&amp;
+       (*(int *)((longlong)param_3 + 0x14) == 99)) {
+      uVar1 = FUN_183fdffa0(0);
+      *(undefined4 *)(param_1 + 0x8c) = uVar1;
+      *(float *)(param_1 + 0x90) = (float)(double)param_3[3];
+      return;
+    }
+  }
+  uStack_18 = *param_2;
+  uStack_14 = param_2[1];
+  uStack_10 = param_2[2];
+  uStack_c = param_2[3];
+  PostProcessingEntityAbilityBehaviour__OnNotify(param_1,&amp;uStack_18,param_3,param_4,0);
+  return;
+}
+
+</code></pre></article></html>

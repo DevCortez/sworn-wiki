@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>PlayerHitstunAbility · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>PlayerHitstunAbility</h1><details><summary>Callees (1)</summary><ul><li>PlayerHitstunAbility__CreateBehaviour · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* PlayerHitstunAbility__CreateBehaviour | RVA 0x8a16e0 */
+
+longlong PlayerHitstunAbility__CreateBehaviour(void)
+
+{
+  longlong lVar1;
+  
+  if (cRam00000001858cd8e0 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855a27f8);
+    cRam00000001858cd8e0 = &#x27;\x01&#x27;;
+  }
+  lVar1 = func_0x00018063fe30(uRam00000001855a27f8);
+  *(undefined4 *)(lVar1 + 0xe0) = 0x7f7fffff;
+  BasicCompanionAbility__InitializeBehaviour(lVar1,0);
+  return lVar1;
+}
+
+</code></pre></article></html>

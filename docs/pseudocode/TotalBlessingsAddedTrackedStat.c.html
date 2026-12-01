@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>TotalBlessingsAddedTrackedStat · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>TotalBlessingsAddedTrackedStat</h1><pre><code>
+/* TotalBlessingsAddedTrackedStat__OnBlessingAdded | RVA 0xe515a0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void TotalBlessingsAddedTrackedStat__OnBlessingAdded(undefined8 param_1,longlong *param_2)
+
+{
+  if (cRam00000001858d0c9b == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18559a520);
+    cRam00000001858d0c9b = &#x27;\x01&#x27;;
+  }
+  if (param_2 != (longlong *)0x0) {
+    if ((*(byte *)(_DAT_18559a520 + 0x130) &lt;= *(byte *)(*param_2 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_2 + 200) + -8 + (ulonglong)*(byte *)(_DAT_18559a520 + 0x130) * 8) ==
+        _DAT_18559a520)) {
+      FUN_180e566e0(param_1,1,0);
+      FUN_180e56640(param_1,1,0);
+      FUN_180e56540(param_1,1,0);
+    }
+  }
+  return;
+}
+
+</code></pre></article></html>

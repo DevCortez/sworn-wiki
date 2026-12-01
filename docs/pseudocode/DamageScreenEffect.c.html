@@ -1,0 +1,186 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>DamageScreenEffect · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>DamageScreenEffect</h1><pre><code>
+/* DamageScreenEffect__Awake | RVA 0xad9410 */
+
+/* WARNING: Possible PIC construction at 0x000180ad948f: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x000180ad9494) */
+/* WARNING: Removing unreachable block (ram,0x000180ad94a8) */
+/* WARNING: Removing unreachable block (ram,0x000180ad94ad) */
+/* WARNING: Removing unreachable block (ram,0x000180ad954e) */
+/* WARNING: Removing unreachable block (ram,0x000180ad9569) */
+/* WARNING: Removing unreachable block (ram,0x000180ad9578) */
+/* WARNING: Removing unreachable block (ram,0x000180ad9592) */
+/* WARNING: Removing unreachable block (ram,0x0001842a5c80) */
+/* WARNING: Removing unreachable block (ram,0x0001842a5c99) */
+/* WARNING: Removing unreachable block (ram,0x0001842a5cb8) */
+/* WARNING: Removing unreachable block (ram,0x0001842a5cc2) */
+/* WARNING: Removing unreachable block (ram,0x0001842a5cdd) */
+/* WARNING: Removing unreachable block (ram,0x0001842a5cf1) */
+/* WARNING: Removing unreachable block (ram,0x0001842a5cfe) */
+/* WARNING: Removing unreachable block (ram,0x0001842a5d3c) */
+/* WARNING: Removing unreachable block (ram,0x0001842a5d41) */
+/* WARNING: Removing unreachable block (ram,0x0001842a5d4a) */
+/* WARNING: Removing unreachable block (ram,0x0001842a5d69) */
+/* WARNING: Removing unreachable block (ram,0x0001842a5d7d) */
+/* WARNING: Removing unreachable block (ram,0x0001842a5d8c) */
+/* WARNING: Removing unreachable block (ram,0x0001842a5db5) */
+/* WARNING: Removing unreachable block (ram,0x0001842a5d9b) */
+/* WARNING: Removing unreachable block (ram,0x0001842a5daa) */
+/* WARNING: Removing unreachable block (ram,0x000180ad94c7) */
+/* WARNING: Removing unreachable block (ram,0x000180ad95b3) */
+/* WARNING: Removing unreachable block (ram,0x000180ad94d4) */
+/* WARNING: Removing unreachable block (ram,0x000180ad9522) */
+/* WARNING: Removing unreachable block (ram,0x000180ad9525) */
+/* WARNING: Removing unreachable block (ram,0x000180ad9529) */
+/* WARNING: Removing unreachable block (ram,0x000180ad95b9) */
+/* WARNING: Removing unreachable block (ram,0x000180ad9532) */
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+ulonglong DamageScreenEffect__Awake(longlong param_1)
+
+{
+  ulonglong *puVar1;
+  ulonglong uVar2;
+  ulonglong uVar3;
+  uint uVar4;
+  bool bVar5;
+  
+  if (cRam00000001858cec1e == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x18559d530);
+    FUN_18063fc00(&amp;DAT_18562b918);
+    FUN_18063fc00(0x1855c6498);
+    FUN_18063fc00(&amp;DAT_18562d370);
+    FUN_18063fc00(0x1855ca720);
+    FUN_18063fc00(&amp;DAT_1855d5570);
+    cRam00000001858cec1e = &#x27;\x01&#x27;;
+  }
+  uVar3 = FUN_181581ca0(param_1,uRam000000018559d530);
+  *(ulonglong *)(param_1 + 0x40) = uVar3;
+  if (_DAT_1858f6558 != 0) {
+    uVar4 = (uint)(param_1 + 0x40U &gt;&gt; 0xc);
+    puVar1 = (ulonglong *)((ulonglong)((uVar4 &amp; 0x1fffff) &gt;&gt; 6) * 8 + 0x18593ece0);
+    do {
+      uVar3 = *puVar1;
+      LOCK();
+      uVar2 = *puVar1;
+      bVar5 = uVar3 == uVar2;
+      if (bVar5) {
+        *puVar1 = uVar3 | 1L &lt;&lt; (uVar4 &amp; 0x3f);
+      }
+      else {
+        uVar3 = uVar2;
+      }
+      UNLOCK();
+    } while (!bVar5);
+  }
+  return uVar3;
+}
+
+
+/* DamageScreenEffect__OnDisable | RVA 0xad95f0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void DamageScreenEffect__OnDisable(longlong param_1)
+
+{
+  undefined8 uVar1;
+  longlong lVar2;
+  code *pcVar3;
+  char cVar4;
+  undefined8 uVar5;
+  longlong *plVar6;
+  longlong *plVar7;
+  
+  if (cRam00000001858cec1f == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18562b918);
+    FUN_18063fc00(0x1855c6498);
+    FUN_18063fc00(&amp;DAT_18562d370);
+    cRam00000001858cec1f = &#x27;\x01&#x27;;
+  }
+  uVar1 = *(undefined8 *)(param_1 + 0x40);
+  if (*(int *)(_DAT_18562d370 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  cVar4 = FUN_183fd4e90(uVar1,0,0);
+  if (cVar4 != &#x27;\0&#x27;) {
+    lVar2 = *(longlong *)(param_1 + 0x40);
+    if (lVar2 == 0) {
+      FUN_18063fe80();
+      pcVar3 = (code *)swi(3);
+      (*pcVar3)();
+      return;
+    }
+    uVar1 = *(undefined8 *)(lVar2 + 0x78);
+    uVar5 = func_0x00018063fe30(_DAT_18562b918);
+    FUN_180ab9b40(uVar5,param_1,uRam00000001855c6498,0);
+    plVar6 = (longlong *)FUN_183196410(uVar1,uVar5,0);
+    plVar7 = (longlong *)0x0;
+    if (plVar6 != (longlong *)0x0) {
+      if (*plVar6 == _DAT_18562b918) {
+        plVar7 = plVar6;
+      }
+      if (plVar7 == (longlong *)0x0) {
+        FUN_18063f0a0(plVar6,_DAT_18562b918);
+        pcVar3 = (code *)swi(3);
+        (*pcVar3)();
+        return;
+      }
+    }
+    *(longlong **)(lVar2 + 0x78) = plVar7;
+    func_0x00018063f060(lVar2 + 0x78);
+  }
+  return;
+}
+
+
+/* DamageScreenEffect__Update | RVA 0xad9700 */
+
+void DamageScreenEffect__Update(longlong param_1)
+
+{
+  longlong lVar1;
+  code *pcVar2;
+  float fVar3;
+  undefined4 uVar4;
+  float fVar5;
+  
+  fVar5 = *(float *)(param_1 + 0x48);
+  if (fVar5 != 0.0) {
+    fVar3 = (float)FUN_183fdfc10(0);
+    fVar5 = fVar5 - fVar3;
+    fVar3 = 0.0;
+    if (0.0 &lt;= fVar5) {
+      fVar3 = fVar5;
+    }
+    lVar1 = *(longlong *)(param_1 + 0x20);
+    *(float *)(param_1 + 0x48) = fVar3;
+    if ((*(longlong *)(param_1 + 0x28) == 0) ||
+       (uVar4 = FUN_183f6b1d0(*(longlong *)(param_1 + 0x28),fVar3 / *(float *)(param_1 + 0x30),0),
+       lVar1 == 0)) {
+      FUN_18063fe80();
+      pcVar2 = (code *)swi(3);
+      (*pcVar2)();
+      return;
+    }
+    FUN_184239f20(lVar1,uVar4,0);
+  }
+  return;
+}
+
+
+/* DamageScreenEffect__OnDamageResolved | RVA 0xad95d0 */
+
+void DamageScreenEffect__OnDamageResolved(longlong param_1)
+
+{
+  float *in_stack_00000028;
+  
+  if ((*(float *)(param_1 + 0x38) &lt;= *in_stack_00000028 &amp;&amp;
+       *in_stack_00000028 != *(float *)(param_1 + 0x38)) &amp;&amp;
+     (*in_stack_00000028 &lt;= *(float *)(param_1 + 0x34))) {
+    *(undefined4 *)(param_1 + 0x48) = *(undefined4 *)(param_1 + 0x30);
+  }
+  return;
+}
+
+</code></pre></article></html>

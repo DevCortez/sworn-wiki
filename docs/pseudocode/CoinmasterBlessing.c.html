@@ -1,0 +1,283 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>CoinmasterBlessing · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>CoinmasterBlessing</h1><details><summary>Callees (4)</summary><ul><li>CoinmasterBlessing__GetBlessingStatDescriptionInternal · <a href="Blessing.c.html">Blessing__get_AsBlessingLevel</a> (0.5)</li><li>CoinmasterBlessing__GetBuildupFactor · <a href="Blessing.c.html">Blessing__get_AsBlessingLevel</a> (0.5)</li><li>CoinmasterBlessing__OnAdd · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>CoinmasterBlessing__OnAdd · <a href="BlessingManager.c.html">BlessingManager__add_BlessingRemoved</a> (0.5)</li></ul></details><pre><code>
+/* CoinmasterBlessing__GetBlessingStatDescriptionInternal | RVA 0xa1ea10 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 *
+CoinmasterBlessing__GetBlessingStatDescriptionInternal
+          (undefined8 *param_1,undefined8 param_2,undefined8 param_3,longlong param_4,
+          undefined4 param_5,undefined4 param_6)
+
+{
+  code *pcVar1;
+  longlong lVar2;
+  undefined8 *puVar3;
+  float fVar4;
+  float fVar5;
+  undefined8 uStack_108;
+  undefined8 uStack_100;
+  undefined8 uStack_f8;
+  undefined8 uStack_f0;
+  undefined8 uStack_e8;
+  undefined8 uStack_d8;
+  undefined8 uStack_d0;
+  undefined8 uStack_c8;
+  undefined8 uStack_c0;
+  undefined8 uStack_b8;
+  undefined8 uStack_b0;
+  undefined8 uStack_a8;
+  undefined8 uStack_a0;
+  undefined8 uStack_98;
+  undefined8 uStack_90;
+  undefined8 uStack_88;
+  undefined8 uStack_80;
+  undefined8 uStack_78;
+  undefined8 uStack_70;
+  undefined8 uStack_68;
+  undefined8 uStack_60;
+  undefined8 uStack_58;
+  undefined8 uStack_50;
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  
+  if (cRam00000001858ce4cf == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855f62c8);
+    cRam00000001858ce4cf = &#x27;\x01&#x27;;
+  }
+  uStack_e8 = 0;
+  uStack_108 = 0;
+  uStack_100 = 0;
+  uStack_f8 = 0;
+  uStack_f0 = 0;
+  uStack_108 = FUN_180f2ea90(0);
+  func_0x00018063f060(&amp;uStack_108,uStack_108);
+  if (cRam00000001858ce4d0 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855a8ec0);
+    FUN_18063fc00(&amp;DAT_1855bd770);
+    FUN_18063fc00(&amp;DAT_1855ca938);
+    cRam00000001858ce4d0 = &#x27;\x01&#x27;;
+  }
+  if (param_4 != 0) {
+    lVar2 = FUN_18157ad50(param_4,uRam00000001855a8ec0);
+    if ((lVar2 != 0) &amp;&amp; (*(longlong *)(lVar2 + 0x78) != 0)) {
+      fVar4 = (float)FUN_182988900(*(longlong *)(lVar2 + 0x78),param_6,_DAT_1855bd770);
+      lVar2 = Blessing__get_AsBlessingLevel(lVar2,0);
+      if (lVar2 != 0) {
+        fVar5 = (float)FUN_18001baf0(1,_DAT_1855ca938,lVar2,param_5);
+        uStack_a8 = 0;
+        uStack_a0 = 0;
+        fVar4 = fVar5 * fVar4 * _DAT_18436d7c4;
+        uStack_98 = 0;
+        uStack_90 = 0;
+        uStack_88 = 0;
+        uStack_80 = 0;
+        uStack_c8 = uStack_f8;
+        uStack_c0 = uStack_f0;
+        uStack_100 = CONCAT44(uStack_100._4_4_,fVar4);
+        uStack_d8 = uStack_108;
+        uStack_d0 = CONCAT44(uStack_100._4_4_,fVar4);
+        uStack_b8 = uStack_e8;
+        FUN_181ef3110(&amp;uStack_a8,&amp;uStack_d8,uRam00000001855f62c8);
+        *param_1 = 0;
+        param_1[1] = 0;
+        param_1[2] = 0;
+        param_1[3] = 0;
+        param_1[4] = 0;
+        param_1[5] = 0;
+        param_1[6] = 0;
+        param_1[7] = 0;
+        param_1[8] = 0;
+        param_1[9] = 0;
+        param_1[10] = 0;
+        param_1[0xb] = 0;
+        param_1[0xc] = 0;
+        param_1[0xd] = 0;
+        param_1[0xe] = 0;
+        param_1[0xf] = 0;
+        param_1[0x10] = 0;
+        param_1[0x11] = 0;
+        uStack_d8 = 0;
+        uStack_d0 = 0;
+        uStack_48 = uStack_a8;
+        uStack_40 = uStack_a0;
+        uStack_c8 = 0;
+        uStack_c0 = 0;
+        uStack_b8 = 0;
+        uStack_b0 = 0;
+        uStack_78 = 0;
+        uStack_70 = 0;
+        uStack_68 = 0;
+        uStack_60 = 0;
+        uStack_58 = 0;
+        uStack_50 = 0;
+        uStack_28 = (undefined4)uStack_88;
+        uStack_24 = uStack_88._4_4_;
+        uStack_20 = (undefined4)uStack_80;
+        uStack_1c = uStack_80._4_4_;
+        uStack_38 = (undefined4)uStack_98;
+        uStack_34 = uStack_98._4_4_;
+        uStack_30 = (undefined4)uStack_90;
+        uStack_2c = uStack_90._4_4_;
+        FUN_1809f3cb0(param_1,&amp;uStack_48,&amp;uStack_78,&amp;uStack_d8,0);
+        return param_1;
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  puVar3 = (undefined8 *)(*pcVar1)();
+  return puVar3;
+}
+
+
+/* CoinmasterBlessing__GetBuildupFactor | RVA 0xa1ec30 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+float CoinmasterBlessing__GetBuildupFactor(longlong param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  code *pcVar1;
+  longlong lVar2;
+  float fVar3;
+  float fVar4;
+  
+  if (cRam00000001858ce4d0 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855a8ec0);
+    FUN_18063fc00(&amp;DAT_1855bd770);
+    FUN_18063fc00(&amp;DAT_1855ca938);
+    cRam00000001858ce4d0 = &#x27;\x01&#x27;;
+  }
+  if (param_1 != 0) {
+    lVar2 = FUN_18157ad50(param_1,uRam00000001855a8ec0);
+    if ((lVar2 != 0) &amp;&amp; (*(longlong *)(lVar2 + 0x78) != 0)) {
+      fVar3 = (float)FUN_182988900(*(longlong *)(lVar2 + 0x78),param_2,_DAT_1855bd770);
+      lVar2 = Blessing__get_AsBlessingLevel(lVar2,0);
+      if (lVar2 != 0) {
+        fVar4 = (float)FUN_18001baf0(1,_DAT_1855ca938,lVar2,param_3);
+        return fVar4 * fVar3;
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  fVar3 = (float)(*pcVar1)();
+  return fVar3;
+}
+
+
+/* CoinmasterBlessing__OnAdd | RVA 0xa1ed00 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void CoinmasterBlessing__OnAdd(undefined8 param_1,undefined1 param_2,undefined8 param_3)
+
+{
+  code *pcVar1;
+  longlong lVar2;
+  longlong lVar3;
+  undefined8 uVar4;
+  undefined4 uStack_28;
+  undefined2 uStack_24;
+  undefined4 uStack_18;
+  undefined2 uStack_14;
+  
+  if (cRam00000001858ce4d1 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_185621668);
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(&amp;DAT_18561cc98);
+    FUN_18063fc00(0x1855fc288);
+    FUN_18063fc00(0x18560d7f8);
+    FUN_18063fc00(0x1855c15a0);
+    cRam00000001858ce4d1 = &#x27;\x01&#x27;;
+  }
+  lVar2 = func_0x00018063fe30(uRam00000001855c15a0);
+  BasicCompanionAbility__InitializeBehaviour(lVar2,0);
+  if (lVar2 != 0) {
+    *(undefined8 *)(lVar2 + 0x10) = param_1;
+    func_0x00018063f060(lVar2 + 0x10,param_1);
+    *(undefined8 *)(lVar2 + 0x18) = param_3;
+    func_0x00018063f060(lVar2 + 0x18,param_3);
+    *(undefined1 *)(lVar2 + 0x28) = param_2;
+    lVar3 = FUN_1816abce0(*(undefined8 *)(lVar2 + 0x18),_DAT_185618898);
+    if (lVar3 != 0) {
+      FUN_180b41790(lVar3,*(undefined1 *)(lVar2 + 0x28),0);
+      *(undefined8 *)(lVar2 + 0x20) = 0;
+      func_0x00018063f060(lVar2 + 0x20,0);
+      uVar4 = func_0x00018063fe30(_DAT_185621668);
+      FUN_182cad590(uVar4,lVar2,uRam000000018560d7f8,0);
+      *(undefined8 *)(lVar2 + 0x20) = uVar4;
+      func_0x00018063f060(lVar2 + 0x20,uVar4);
+      lVar3 = FUN_1816abce0(*(undefined8 *)(lVar2 + 0x18),_DAT_18561cc98);
+      uStack_28 = 0;
+      uStack_24 = 0;
+      FUN_1809e1150(&amp;uStack_28,*(undefined1 *)(lVar2 + 0x28),0);
+      if (lVar3 != 0) {
+        uStack_18 = uStack_28;
+        uStack_14 = uStack_24;
+        lVar3 = FUN_18172c360(lVar3,&amp;uStack_18,uRam00000001855fc288);
+        if (lVar3 != 0) {
+          FUN_180d983e0(lVar3,0);
+          if (*(longlong *)(lVar2 + 0x18) != 0) {
+            BlessingManager__add_BlessingRemoved
+                      (*(longlong *)(lVar2 + 0x18),*(undefined8 *)(lVar2 + 0x20),0);
+            return;
+          }
+        }
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+
+/* CoinmasterBlessing__OnPlayerSpawned | RVA 0xa1eed0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void CoinmasterBlessing__OnPlayerSpawned(undefined8 param_1,undefined1 param_2,undefined8 param_3)
+
+{
+  code *pcVar1;
+  longlong lVar2;
+  undefined4 uStackX_18;
+  undefined2 uStackX_1c;
+  undefined4 uStack_18;
+  undefined2 uStack_14;
+  
+  if (cRam00000001858ce4d2 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561cc98);
+    FUN_18063fc00(0x1855fc288);
+    cRam00000001858ce4d2 = &#x27;\x01&#x27;;
+  }
+  lVar2 = FUN_1816abce0(param_3,_DAT_18561cc98);
+  uStackX_18 = 0;
+  uStackX_1c = 0;
+  FUN_1809e1150(&amp;uStackX_18,param_2,0);
+  if (lVar2 != 0) {
+    uStack_18 = uStackX_18;
+    uStack_14 = uStackX_1c;
+    lVar2 = FUN_18172c360(lVar2,&amp;uStack_18,uRam00000001855fc288);
+    if (lVar2 != 0) {
+      FUN_180d983e0(lVar2,0);
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+</code></pre></article></html>

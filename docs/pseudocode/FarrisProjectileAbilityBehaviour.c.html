@@ -1,0 +1,224 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>FarrisProjectileAbilityBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>FarrisProjectileAbilityBehaviour</h1><details><summary>Callers (1)</summary><ul><li>FarrisProjectileAbilityBehaviour__InitializeProjectile · <a href="FarrisProjectileAbilityBehaviour.c.html">FarrisProjectileAbilityBehaviour__OnNotify</a> (0.85)</li></ul></details><details><summary>Callees (3)</summary><ul><li>FarrisProjectileAbilityBehaviour__OnNotify · <a href="FarrisProjectileAbilityBehaviour.c.html">FarrisProjectileAbilityBehaviour__InitializeProjectile</a> (0.85)</li><li>FarrisProjectileAbilityBehaviour__OnNotify · <a href="MobAbilityBehaviour.c.html">MobAbilityBehaviour__OnNotify</a> (0.5)</li><li>FarrisProjectileAbilityBehaviour__OnPrepareData · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* FarrisProjectileAbilityBehaviour__OnPrepareData | RVA 0xdc9700 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+ulonglong FarrisProjectileAbilityBehaviour__OnPrepareData(longlong param_1)
+
+{
+  ulonglong *puVar1;
+  ulonglong uVar2;
+  ulonglong uVar3;
+  uint uVar4;
+  bool bVar5;
+  
+  if (cRam00000001858d079a == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561cc98);
+    cRam00000001858d079a = &#x27;\x01&#x27;;
+  }
+  BasicCompanionAbility__InitializeBehaviour(param_1,0);
+  uVar3 = FUN_1816abce0(*(undefined8 *)(param_1 + 0x28),_DAT_18561cc98);
+  *(ulonglong *)(param_1 + 0xd0) = uVar3;
+  if (_DAT_1858f6558 != 0) {
+    uVar4 = (uint)(param_1 + 0xd0U &gt;&gt; 0xc);
+    puVar1 = (ulonglong *)((ulonglong)((uVar4 &amp; 0x1fffff) &gt;&gt; 6) * 8 + 0x18593ece0);
+    do {
+      uVar3 = *puVar1;
+      LOCK();
+      uVar2 = *puVar1;
+      bVar5 = uVar3 == uVar2;
+      if (bVar5) {
+        *puVar1 = uVar3 | 1L &lt;&lt; (uVar4 &amp; 0x3f);
+      }
+      else {
+        uVar3 = uVar2;
+      }
+      UNLOCK();
+    } while (!bVar5);
+  }
+  return uVar3;
+}
+
+
+/* FarrisProjectileAbilityBehaviour__OnPrepareAbility | RVA 0xdc9630 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+ulonglong FarrisProjectileAbilityBehaviour__OnPrepareAbility(longlong param_1)
+
+{
+  ulonglong *puVar1;
+  ulonglong uVar2;
+  code *pcVar3;
+  ulonglong uVar4;
+  longlong lVar5;
+  uint uVar6;
+  bool bVar7;
+  undefined8 uStack_38;
+  undefined8 uStack_30;
+  undefined8 uStack_28;
+  undefined8 uStack_20;
+  undefined4 uStack_18;
+  
+  if (cRam00000001858d079b == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x18558ef60);
+    cRam00000001858d079b = &#x27;\x01&#x27;;
+  }
+  if (*(longlong *)(param_1 + 0x28) != 0) {
+    uVar4 = func_0x00018121d280();
+    if ((char)uVar4 == &#x27;\0&#x27;) {
+      return uVar4;
+    }
+    if (*(longlong *)(param_1 + 0x18) != 0) {
+      lVar5 = *(longlong *)(*(longlong *)(param_1 + 0x18) + 0x10);
+      if (lVar5 != 0) {
+        uStack_18 = 0;
+        uStack_28 = 0;
+        uStack_20 = 0;
+        uStack_38 = 0;
+        uStack_30 = 0;
+        lVar5 = FUN_184290f50(lVar5,*(undefined8 *)(param_1 + 0xc0),&amp;uStack_38,&amp;uStack_28,0,0);
+        if (lVar5 != 0) {
+          uVar4 = FUN_181581f40(lVar5,uRam000000018558ef60);
+          *(ulonglong *)(param_1 + 200) = uVar4;
+          if (_DAT_1858f6558 != 0) {
+            uVar6 = (uint)(param_1 + 200U &gt;&gt; 0xc);
+            puVar1 = (ulonglong *)((ulonglong)((uVar6 &amp; 0x1fffff) &gt;&gt; 6) * 8 + 0x18593ece0);
+            do {
+              uVar4 = *puVar1;
+              LOCK();
+              uVar2 = *puVar1;
+              bVar7 = uVar4 == uVar2;
+              if (bVar7) {
+                *puVar1 = uVar4 | 1L &lt;&lt; (uVar6 &amp; 0x3f);
+              }
+              else {
+                uVar4 = uVar2;
+              }
+              UNLOCK();
+            } while (!bVar7);
+          }
+          return uVar4;
+        }
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar3 = (code *)swi(3);
+  uVar4 = (*pcVar3)();
+  return uVar4;
+}
+
+
+/* FarrisProjectileAbilityBehaviour__OnNotify | RVA 0xdc9560 */
+
+void FarrisProjectileAbilityBehaviour__OnNotify
+               (longlong param_1,undefined4 *param_2,longlong *param_3,undefined8 param_4)
+
+{
+  code *pcVar1;
+  char cVar2;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  if (cRam00000001858d079c == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855e2e00);
+    cRam00000001858d079c = &#x27;\x01&#x27;;
+  }
+  uStack_18 = *param_2;
+  uStack_14 = param_2[1];
+  uStack_10 = param_2[2];
+  uStack_c = param_2[3];
+  MobAbilityBehaviour__OnNotify(param_1,&amp;uStack_18,param_3,param_4,0);
+  if (*(longlong *)(param_1 + 0x28) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    (*pcVar1)();
+    return;
+  }
+  cVar2 = func_0x00018121d280(*(longlong *)(param_1 + 0x28),0);
+  if ((cVar2 != &#x27;\0&#x27;) &amp;&amp; (param_3 != (longlong *)0x0)) {
+    if ((*(byte *)(lRam00000001855e2e00 + 0x130) &lt;= *(byte *)(*param_3 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_3 + 200) + -8 +
+         (ulonglong)*(byte *)(lRam00000001855e2e00 + 0x130) * 8) == lRam00000001855e2e00)) {
+      FarrisProjectileAbilityBehaviour__InitializeProjectile(param_1,0);
+    }
+  }
+  return;
+}
+
+
+/* FarrisProjectileAbilityBehaviour__InitializeProjectile | RVA 0xdc93d0 */
+
+void FarrisProjectileAbilityBehaviour__InitializeProjectile(longlong param_1)
+
+{
+  longlong *plVar1;
+  code *pcVar2;
+  char cVar3;
+  longlong lVar4;
+  undefined4 uStackX_8;
+  undefined2 uStackX_c;
+  undefined4 uStackX_18;
+  undefined2 uStackX_1c;
+  undefined4 uStack_18;
+  undefined2 uStack_14;
+  
+  if (cRam00000001858d079d == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855f9388);
+    cRam00000001858d079d = &#x27;\x01&#x27;;
+  }
+  if (*(longlong *)(param_1 + 0x28) == 0) {
+    FUN_18063fe80();
+    pcVar2 = (code *)swi(3);
+    (*pcVar2)();
+    return;
+  }
+  cVar3 = func_0x00018121d280(*(longlong *)(param_1 + 0x28),0);
+  if (cVar3 == &#x27;\0&#x27;) {
+    return;
+  }
+  if ((*(longlong *)(param_1 + 0x28) != 0) &amp;&amp;
+     (plVar1 = *(longlong **)(param_1 + 200), plVar1 != (longlong *)0x0)) {
+    (**(code **)(*plVar1 + 0x2b8))
+              (plVar1,*(undefined2 *)(*(longlong *)(param_1 + 0x28) + 0x50),
+               *(undefined8 *)(param_1 + 0xb8),*(undefined8 *)(*plVar1 + 0x2c0));
+    if (*(longlong *)(param_1 + 200) != 0) {
+      FUN_1807fdbf0(*(longlong *)(param_1 + 200),0);
+      lVar4 = *(longlong *)(param_1 + 0xd0);
+      uStackX_8 = 0;
+      uStackX_c = 0;
+      FUN_1809e1210(&amp;uStackX_8,*(undefined8 *)(param_1 + 0x28),0);
+      if (lVar4 != 0) {
+        uStack_18 = uStackX_8;
+        uStack_14 = uStackX_c;
+        lVar4 = FUN_18172c360(lVar4,&amp;uStack_18,uRam00000001855f9388);
+        if (lVar4 != 0) {
+          FUN_180d6fc50(lVar4,0);
+          lVar4 = *(longlong *)(param_1 + 0xd0);
+          uStackX_18 = 0;
+          uStackX_1c = 0;
+          FUN_1809e1210(&amp;uStackX_18,*(undefined8 *)(param_1 + 0x28),0);
+          if (lVar4 != 0) {
+            uStack_18 = uStackX_18;
+            uStack_14 = uStackX_1c;
+            lVar4 = FUN_18172c360(lVar4,&amp;uStack_18,uRam00000001855f9388);
+            if ((*(longlong *)(param_1 + 200) != 0) &amp;&amp; (lVar4 != 0)) {
+              FUN_180d6f980(lVar4,*(undefined2 *)(*(longlong *)(param_1 + 200) + 0x50),0);
+              return;
+            }
+          }
+        }
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar2 = (code *)swi(3);
+  (*pcVar2)();
+  return;
+}
+
+</code></pre></article></html>

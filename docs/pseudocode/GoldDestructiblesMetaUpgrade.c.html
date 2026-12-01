@@ -1,0 +1,110 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>GoldDestructiblesMetaUpgrade · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>GoldDestructiblesMetaUpgrade</h1><details><summary>Callees (2)</summary><ul><li>GoldDestructiblesMetaUpgrade__OnInitialize · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>GoldDestructiblesMetaUpgrade__OnInitialize · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__add_MetaUpgradeRemoved</a> (0.5)</li></ul></details><pre><code>
+/* GoldDestructiblesMetaUpgrade__OnInitialize | RVA 0xc87370 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void GoldDestructiblesMetaUpgrade__OnInitialize
+               (longlong param_1,undefined1 param_2,undefined8 param_3)
+
+{
+  code *pcVar1;
+  char cVar2;
+  longlong lVar3;
+  longlong lVar4;
+  undefined8 uVar5;
+  longlong lVar6;
+  longlong lVar7;
+  undefined8 uVar8;
+  
+  if (cRam00000001858cfb2b == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x18561d068);
+    FUN_18063fc00(&amp;DAT_185620668);
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(0x18559c598);
+    FUN_18063fc00(0x1855ebbc0);
+    FUN_18063fc00(0x18559c698);
+    FUN_18063fc00(0x1855ebcc0);
+    cRam00000001858cfb2b = &#x27;\x01&#x27;;
+  }
+  lVar3 = func_0x00018063fe30(uRam00000001855ebbc0);
+  BasicCompanionAbility__InitializeBehaviour(lVar3,0);
+  if (lVar3 != 0) {
+    *(undefined8 *)(lVar3 + 0x10) = param_3;
+    func_0x00018063f060(lVar3 + 0x10,param_3);
+    *(undefined1 *)(lVar3 + 0x18) = param_2;
+    *(longlong *)(lVar3 + 0x20) = param_1;
+    func_0x00018063f060(lVar3 + 0x20,param_1);
+    lVar4 = FUN_1816abce0(*(undefined8 *)(lVar3 + 0x10),_DAT_185618898);
+    if (*(longlong *)(lVar3 + 0x10) != 0) {
+      cVar2 = func_0x000183029600(*(longlong *)(lVar3 + 0x10),0);
+      if (cVar2 == &#x27;\0&#x27;) {
+        return;
+      }
+      if ((lVar4 != 0) &amp;&amp; (*(longlong *)(lVar4 + 0x1a0) != 0)) {
+        cVar2 = func_0x000180cd63c0(*(undefined1 *)(lVar3 + 0x18),
+                                    *(undefined1 *)(*(longlong *)(lVar4 + 0x1a0) + 0x18),0);
+        if (cVar2 == &#x27;\0&#x27;) {
+          return;
+        }
+        lVar4 = func_0x00018063fe30(uRam00000001855ebcc0);
+        BasicCompanionAbility__InitializeBehaviour(lVar4,0);
+        if (lVar4 != 0) {
+          *(longlong *)(lVar4 + 0x20) = lVar3;
+          func_0x00018063f060(lVar4 + 0x20,lVar3);
+          *(undefined8 *)(lVar4 + 0x10) = 0;
+          func_0x00018063f060(lVar4 + 0x10,0);
+          uVar8 = *(undefined8 *)(lVar4 + 0x20);
+          uVar5 = func_0x00018063fe30(uRam000000018561d068);
+          FUN_182caadf0(uVar5,uVar8,uRam000000018559c598,0);
+          *(undefined8 *)(lVar4 + 0x10) = uVar5;
+          func_0x00018063f060(lVar4 + 0x10,uVar5);
+          lVar3 = FUN_180c8b9f0(*(undefined8 *)(param_1 + 0x98),0);
+          if (lVar3 != 0) {
+            lVar6 = FUN_183193f40(*(undefined8 *)(lVar3 + 0x20),*(undefined8 *)(lVar4 + 0x10),0);
+            uVar8 = uRam000000018561d068;
+            if (lVar6 == 0) {
+              *(undefined8 *)(lVar3 + 0x20) = 0;
+              lVar7 = 0;
+            }
+            else {
+              lVar7 = func_0x00018063f080(lVar6,uRam000000018561d068);
+              if (lVar7 == 0) {
+                FUN_18063f0a0(lVar6,uVar8);
+                pcVar1 = (code *)swi(3);
+                (*pcVar1)();
+                return;
+              }
+              *(longlong *)(lVar3 + 0x20) = lVar7;
+              uVar8 = uRam000000018561d068;
+              lVar7 = func_0x00018063f080(lVar6,uRam000000018561d068);
+              if (lVar7 == 0) {
+                FUN_18063f0a0(lVar6,uVar8);
+                pcVar1 = (code *)swi(3);
+                (*pcVar1)();
+                return;
+              }
+            }
+            func_0x00018063f060(lVar3 + 0x20,lVar7);
+            *(undefined8 *)(lVar4 + 0x18) = 0;
+            func_0x00018063f060(lVar4 + 0x18,0);
+            uVar8 = func_0x00018063fe30(_DAT_185620668);
+            FUN_180c0e2a0(uVar8,lVar4,uRam000000018559c698,0);
+            *(undefined8 *)(lVar4 + 0x18) = uVar8;
+            func_0x00018063f060(lVar4 + 0x18,uVar8);
+            if ((*(longlong *)(lVar4 + 0x20) != 0) &amp;&amp;
+               (lVar3 = *(longlong *)(*(longlong *)(lVar4 + 0x20) + 0x10), lVar3 != 0)) {
+              MetaUpgradeManager__add_MetaUpgradeRemoved(lVar3,*(undefined8 *)(lVar4 + 0x18),0);
+              return;
+            }
+          }
+        }
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+</code></pre></article></html>

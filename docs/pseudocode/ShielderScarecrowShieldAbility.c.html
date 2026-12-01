@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>ShielderScarecrowShieldAbility · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>ShielderScarecrowShieldAbility</h1><details><summary>Callees (2)</summary><ul><li>ShielderScarecrowShieldAbility__CreateBehaviour · <a href="ArcaneBladeSecondaryAbilityBehaviour.c.html">ArcaneBladeSecondaryAbilityBehaviour__OnAbilityStart</a> (0.5)</li><li>ShielderScarecrowShieldAbility__InitializeBehaviour · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* ShielderScarecrowShieldAbility__CreateBehaviour | RVA 0xef6ea0 */
+
+longlong ShielderScarecrowShieldAbility__CreateBehaviour(void)
+
+{
+  longlong lVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858d1200 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855d81d8);
+    cRam00000001858d1200 = &#x27;\x01&#x27;;
+  }
+  lVar1 = func_0x00018063fe30(uRam00000001855d81d8);
+  if (cRam00000001858d1206 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855fc170);
+    FUN_18063fc00(0x185592290);
+    cRam00000001858d1206 = &#x27;\x01&#x27;;
+  }
+  uVar2 = func_0x00018063fe30(uRam0000000185592290);
+  FUN_181a3ece0(uVar2,uRam00000001855fc170);
+  *(undefined8 *)(lVar1 + 0xd8) = uVar2;
+  func_0x00018063f060(lVar1 + 0xd8,uVar2);
+  ArcaneBladeSecondaryAbilityBehaviour__OnAbilityStart(lVar1,0);
+  return lVar1;
+}
+
+
+/* ShielderScarecrowShieldAbility__InitializeBehaviour | RVA 0xef6f50 */
+
+void ShielderScarecrowShieldAbility__InitializeBehaviour(longlong param_1,longlong *param_2)
+
+{
+  code *pcVar1;
+  bool bVar2;
+  longlong *plVar3;
+  
+  if (cRam00000001858d1201 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855d81d8);
+    cRam00000001858d1201 = &#x27;\x01&#x27;;
+  }
+  BasicCompanionAbility__InitializeBehaviour(param_1,param_2,0);
+  if (param_2 != (longlong *)0x0) {
+    if ((*(byte *)(*param_2 + 0x130) &lt; *(byte *)(lRam00000001855d81d8 + 0x130)) ||
+       (bVar2 = true,
+       *(longlong *)
+        (*(longlong *)(*param_2 + 200) + -8 + (ulonglong)*(byte *)(lRam00000001855d81d8 + 0x130) * 8
+        ) != lRam00000001855d81d8)) {
+      bVar2 = false;
+    }
+    plVar3 = (longlong *)0x0;
+    if (bVar2) {
+      plVar3 = param_2;
+    }
+    if (plVar3 != (longlong *)0x0) {
+      plVar3[0x17] = *(longlong *)(param_1 + 0x38);
+      func_0x00018063f060(plVar3 + 0x17);
+      *(undefined4 *)(plVar3 + 0x18) = *(undefined4 *)(param_1 + 0x30);
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+</code></pre></article></html>

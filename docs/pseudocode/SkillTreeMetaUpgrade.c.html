@@ -1,0 +1,209 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>SkillTreeMetaUpgrade · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>SkillTreeMetaUpgrade</h1><details><summary>Callers (1)</summary><ul><li>SkillTreeMetaUpgrade__GetLevelCost · <a href="WeaponSkillTreeUI.c.html">WeaponSkillTreeUI__OnCompleteResettingAll</a> (0.5)</li></ul></details><details><summary>Callees (2)</summary><ul><li>SkillTreeMetaUpgrade__IsValid · <a href="MetaUpgrade.c.html">MetaUpgrade__IsValid</a> (0.5)</li><li>SkillTreeMetaUpgrade__IsValid · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__HasMetaUpgrade</a> (0.5)</li></ul></details><pre><code>
+/* SkillTreeMetaUpgrade__get_Hide | RVA 0x79f440 */
+
+undefined1 SkillTreeMetaUpgrade__get_Hide(longlong param_1)
+
+{
+  return *(undefined1 *)(param_1 + 0x50);
+}
+
+
+/* SkillTreeMetaUpgrade__get_MaxLevel | RVA 0xcca680 */
+
+ulonglong SkillTreeMetaUpgrade__get_MaxLevel(longlong param_1)
+
+{
+  code *pcVar1;
+  ulonglong uVar2;
+  
+  if (*(longlong *)(param_1 + 0x58) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar2 = (*pcVar1)();
+    return uVar2;
+  }
+  return (ulonglong)*(uint *)(*(longlong *)(param_1 + 0x58) + 0x18);
+}
+
+
+/* SkillTreeMetaUpgrade__get_TreeIndex | RVA 0x9cabb0 */
+
+undefined4 SkillTreeMetaUpgrade__get_TreeIndex(longlong param_1)
+
+{
+  return *(undefined4 *)(param_1 + 0x54);
+}
+
+
+/* SkillTreeMetaUpgrade__set_TreeIndex | RVA 0xcca6a0 */
+
+void SkillTreeMetaUpgrade__set_TreeIndex(longlong param_1,undefined4 param_2)
+
+{
+  *(undefined4 *)(param_1 + 0x54) = param_2;
+  return;
+}
+
+
+/* SkillTreeMetaUpgrade__set_SkillType | RVA 0x9cac70 */
+
+void SkillTreeMetaUpgrade__set_SkillType(longlong param_1,undefined4 param_2)
+
+{
+  *(undefined4 *)(param_1 + 0x60) = param_2;
+  return;
+}
+
+
+/* SkillTreeMetaUpgrade__GetLevelCost | RVA 0xcca2e0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+ulonglong SkillTreeMetaUpgrade__GetLevelCost(longlong *param_1,int param_2)
+
+{
+  code *pcVar1;
+  longlong lVar2;
+  undefined8 uVar3;
+  undefined8 uVar4;
+  ulonglong uVar5;
+  int aiStackX_10 [2];
+  
+  if (cRam00000001858cfc6b == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855f03f0);
+    FUN_18063fc00(&amp;DAT_1856024e8);
+    cRam00000001858cfc6b = &#x27;\x01&#x27;;
+  }
+  if (0 &lt; param_2) {
+    lVar2 = param_1[0xb];
+    if (lVar2 == 0) {
+      FUN_18063fe80();
+      pcVar1 = (code *)swi(3);
+      uVar5 = (*pcVar1)();
+      return uVar5;
+    }
+    if (param_2 &lt;= *(int *)(lVar2 + 0x18)) {
+      if ((uint)((longlong)param_2 + -1) &lt; *(uint *)(lVar2 + 0x18)) {
+        return (ulonglong)*(uint *)(lVar2 + 0x20 + ((longlong)param_2 + -1) * 4);
+      }
+      FUN_18063fe70();
+      pcVar1 = (code *)swi(3);
+      uVar5 = (*pcVar1)();
+      return uVar5;
+    }
+  }
+  lVar2 = FUN_1811e1f90(0,0);
+  uVar3 = (**(code **)(*param_1 + 0x188))(param_1,*(undefined8 *)(*param_1 + 400));
+  aiStackX_10[0] = param_2;
+  uVar4 = func_0x000180605ac0(_DAT_1855f03f0,aiStackX_10);
+  uVar3 = FUN_182f7e8c0(_DAT_1856024e8,uVar3,uVar4,0);
+  if (lVar2 == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar5 = (*pcVar1)();
+    return uVar5;
+  }
+  FUN_1842a5c80(lVar2,uVar3,0);
+  return 0;
+}
+
+
+/* SkillTreeMetaUpgrade__SetLevelCost | RVA 0xcca500 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void SkillTreeMetaUpgrade__SetLevelCost(longlong *param_1,int param_2,undefined4 param_3)
+
+{
+  code *pcVar1;
+  longlong lVar2;
+  undefined8 uVar3;
+  undefined8 uVar4;
+  int aiStackX_10 [2];
+  
+  if (cRam00000001858cfc6c == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855f03f0);
+    FUN_18063fc00(&amp;DAT_1856024e8);
+    cRam00000001858cfc6c = &#x27;\x01&#x27;;
+  }
+  if (-1 &lt; param_2) {
+    lVar2 = param_1[0xb];
+    if (lVar2 == 0) {
+      FUN_18063fe80();
+      pcVar1 = (code *)swi(3);
+      (*pcVar1)();
+      return;
+    }
+    if (param_2 &lt;= *(int *)(lVar2 + 0x18)) {
+      if ((uint)((longlong)param_2 + -1) &lt; *(uint *)(lVar2 + 0x18)) {
+        *(undefined4 *)(lVar2 + 0x20 + ((longlong)param_2 + -1) * 4) = param_3;
+        return;
+      }
+      FUN_18063fe70();
+      pcVar1 = (code *)swi(3);
+      (*pcVar1)();
+      return;
+    }
+  }
+  lVar2 = FUN_1811e1f90(0,0);
+  uVar3 = (**(code **)(*param_1 + 0x188))(param_1,*(undefined8 *)(*param_1 + 400));
+  aiStackX_10[0] = param_2;
+  uVar4 = func_0x000180605ac0(_DAT_1855f03f0,aiStackX_10);
+  uVar3 = FUN_182f7e8c0(_DAT_1856024e8,uVar3,uVar4,0);
+  if (lVar2 == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    (*pcVar1)();
+    return;
+  }
+  FUN_1842a5c80(lVar2,uVar3,0);
+  return;
+}
+
+
+/* SkillTreeMetaUpgrade__IsValid | RVA 0xcca3e0 */
+
+longlong SkillTreeMetaUpgrade__IsValid
+                   (longlong param_1,undefined1 param_2,longlong param_3,undefined4 param_4,
+                   undefined1 param_5)
+
+{
+  code *pcVar1;
+  char cVar2;
+  int iVar3;
+  longlong lVar4;
+  undefined8 uVar5;
+  int iVar6;
+  
+  if (cRam00000001858cfc6d == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x18558f9a8);
+    FUN_18063fc00();
+    cRam00000001858cfc6d = &#x27;\x01&#x27;;
+  }
+  lVar4 = *(longlong *)(param_1 + 0x68);
+  iVar6 = 0;
+  if (lVar4 == 0) {
+code_r0x000180cca4ef:
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    lVar4 = (*pcVar1)();
+    return lVar4;
+  }
+  for (; iVar6 &lt; *(int *)(lVar4 + 0x18); iVar6 = iVar6 + 1) {
+    if (((*(longlong *)(param_1 + 0x68) == 0) ||
+        (lVar4 = FUN_181c12460(*(longlong *)(param_1 + 0x68),iVar6,uRam000000018558faa8), lVar4 == 0
+        )) || (uVar5 = func_0x00018319dae0(lVar4,0), param_3 == 0)) goto code_r0x000180cca4ef;
+    cVar2 = MetaUpgradeManager__HasMetaUpgrade(param_3,param_2,uVar5,0);
+    if (cVar2 != &#x27;\0&#x27;) break;
+    if (*(longlong *)(param_1 + 0x68) == 0) goto code_r0x000180cca4ef;
+    iVar3 = *(int *)(*(longlong *)(param_1 + 0x68) + 0x18) + -1;
+    if (iVar6 == iVar3) {
+      return (ulonglong)(uint3)((uint)iVar3 &gt;&gt; 8) &lt;&lt; 8;
+    }
+    lVar4 = *(longlong *)(param_1 + 0x68);
+  }
+  lVar4 = MetaUpgrade__IsValid(param_1,param_2,param_3,param_4,param_5,0);
+  return lVar4;
+}
+
+</code></pre></article></html>

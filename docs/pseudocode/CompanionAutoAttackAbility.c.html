@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>CompanionAutoAttackAbility · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>CompanionAutoAttackAbility</h1><details><summary>Callees (1)</summary><ul><li>CompanionAutoAttackAbility__CreateBehaviour · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* CompanionAutoAttackAbility__CreateBehaviour | RVA 0x821070 */
+
+undefined8 CompanionAutoAttackAbility__CreateBehaviour(void)
+
+{
+  undefined8 uVar1;
+  
+  if (cRam00000001858cd5a9 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x18561c918);
+    cRam00000001858cd5a9 = &#x27;\x01&#x27;;
+  }
+  uVar1 = func_0x00018063fe30(uRam000000018561c918);
+  BasicCompanionAbility__InitializeBehaviour(uVar1,0);
+  return uVar1;
+}
+
+
+/* CompanionAutoAttackAbility__InitializeBehaviour | RVA 0x8210c0 */
+
+void CompanionAutoAttackAbility__InitializeBehaviour(longlong param_1,longlong *param_2)
+
+{
+  code *pcVar1;
+  bool bVar2;
+  undefined4 uVar3;
+  longlong *plVar4;
+  
+  if (cRam00000001858cd5aa == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x18561c918);
+    cRam00000001858cd5aa = &#x27;\x01&#x27;;
+  }
+  if (param_2 == (longlong *)0x0) {
+    FUN_1811e68a0(*(undefined4 *)(param_1 + 0x30),0);
+  }
+  else {
+    if ((*(byte *)(*param_2 + 0x130) &lt; *(byte *)(lRam000000018561c918 + 0x130)) ||
+       (bVar2 = true,
+       *(longlong *)
+        (*(longlong *)(*param_2 + 200) + -8 + (ulonglong)*(byte *)(lRam000000018561c918 + 0x130) * 8
+        ) != lRam000000018561c918)) {
+      bVar2 = false;
+    }
+    plVar4 = (longlong *)0x0;
+    if (bVar2) {
+      plVar4 = param_2;
+    }
+    uVar3 = FUN_1811e68a0(*(undefined4 *)(param_1 + 0x30),0);
+    if (plVar4 != (longlong *)0x0) {
+      *(undefined4 *)(plVar4 + 0x16) = uVar3;
+      *(undefined4 *)((longlong)plVar4 + 0xb4) = *(undefined4 *)(param_1 + 0x34);
+      *(undefined4 *)((longlong)plVar4 + 0xbc) = *(undefined4 *)(param_1 + 0x38);
+      *(undefined4 *)(plVar4 + 0x18) = *(undefined4 *)(param_1 + 0x3c);
+      *(undefined4 *)(plVar4 + 0x17) = *(undefined4 *)(param_1 + 0x40);
+      *(undefined1 *)((longlong)plVar4 + 0xc4) = *(undefined1 *)(param_1 + 0x44);
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+</code></pre></article></html>

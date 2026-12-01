@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>ClawsHeavyAttackBurstAbility · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>ClawsHeavyAttackBurstAbility</h1><details><summary>Callees (1)</summary><ul><li>ClawsHeavyAttackBurstAbility__GetCooldown · <a href="PlayerAbility.c.html">PlayerAbility__GetCooldown</a> (0.5)</li></ul></details><pre><code>
+/* ClawsHeavyAttackBurstAbility__GetCooldown | RVA 0x99adb0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+float ClawsHeavyAttackBurstAbility__GetCooldown(undefined8 param_1,longlong param_2)
+
+{
+  code *pcVar1;
+  char cVar2;
+  longlong lVar3;
+  longlong lVar4;
+  float fVar5;
+  float fVar6;
+  
+  if (cRam00000001858cdfe6 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855a81c0);
+    FUN_18063fc00(0x1855e15e0);
+    FUN_18063fc00(&amp;DAT_18562d370);
+    cRam00000001858cdfe6 = &#x27;\x01&#x27;;
+  }
+  fVar6 = _DAT_18436d7c0;
+  if (*(int *)(_DAT_18562d370 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  cVar2 = FUN_183fd4cf0(param_2,0,0);
+  if (cVar2 != &#x27;\0&#x27;) {
+code_r0x00018099aea3:
+    fVar6 = (float)PlayerAbility__GetCooldown(param_1,param_2,0);
+    return fVar6;
+  }
+  if (param_2 != 0) {
+    lVar4 = FUN_180ce0f90(param_2,0);
+    if (lVar4 == 0) goto code_r0x00018099aea3;
+    lVar4 = *(longlong *)(param_2 + 0xc0);
+    lVar3 = FUN_180ce0f90(param_2,0);
+    if ((lVar3 != 0) &amp;&amp; (lVar4 != 0)) {
+      cVar2 = FUN_18157ae10(lVar4,*(undefined1 *)(lVar3 + 0x18),uRam00000001855e15e0);
+      if (cVar2 != &#x27;\0&#x27;) {
+        lVar4 = FUN_18157ad50(lVar4,uRam00000001855a81c0);
+        if (lVar4 == 0) goto code_r0x00018099aec6;
+        fVar6 = *(float *)(lVar4 + 0x70);
+      }
+      fVar5 = (float)PlayerAbility__GetCooldown(param_1,param_2,0);
+      return fVar5 * fVar6;
+    }
+  }
+code_r0x00018099aec6:
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  fVar6 = (float)(*pcVar1)();
+  return fVar6;
+}
+
+
+/* ClawsHeavyAttackBurstAbility__CreateBehaviour | RVA 0x99ad60 */
+
+undefined8 ClawsHeavyAttackBurstAbility__CreateBehaviour(void)
+
+{
+  undefined8 uVar1;
+  
+  if (cRam00000001858cdfe7 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185617818);
+    cRam00000001858cdfe7 = &#x27;\x01&#x27;;
+  }
+  uVar1 = func_0x00018063fe30(uRam0000000185617818);
+  FUN_18088dc80(uVar1,0);
+  return uVar1;
+}
+
+</code></pre></article></html>

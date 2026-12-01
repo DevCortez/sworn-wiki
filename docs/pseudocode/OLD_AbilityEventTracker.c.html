@@ -1,0 +1,224 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>OLD_AbilityEventTracker · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>OLD_AbilityEventTracker</h1><pre><code>
+/* OLD_AbilityEventTracker__Run | RVA 0xf530c0 */
+
+undefined8 *
+OLD_AbilityEventTracker__Run
+          (undefined8 *param_1,undefined8 param_2,undefined8 param_3,undefined8 param_4,
+          undefined8 param_5)
+
+{
+  undefined8 uVar1;
+  longlong lVar2;
+  undefined8 *puVar3;
+  undefined1 auStack_68 [16];
+  undefined8 uStack_58;
+  undefined8 uStack_50;
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  undefined8 uStack_38;
+  undefined8 uStack_30;
+  undefined8 uStack_28;
+  undefined8 uStack_20;
+  undefined8 uStack_18;
+  
+  if (cRam00000001858d1628 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855eee10);
+    cRam00000001858d1628 = &#x27;\x01&#x27;;
+  }
+  uStack_58 = 0;
+  uStack_40 = 0;
+  uStack_38 = 0;
+  uStack_30 = 0;
+  uStack_28 = 0;
+  uStack_20 = 0;
+  uStack_18 = 0;
+  uStack_50 = 0;
+  uStack_48 = 0;
+  func_0x00018063f060(&amp;uStack_50,0);
+  uStack_38 = param_2;
+  func_0x00018063f060(&amp;uStack_38,param_2);
+  uStack_30 = param_3;
+  func_0x00018063f060(&amp;uStack_30,param_3);
+  uStack_40 = param_4;
+  func_0x00018063f060(&amp;uStack_40,param_4);
+  uStack_28 = param_5;
+  func_0x00018063f060(&amp;uStack_28,0);
+  lVar2 = lRam00000001855eee10;
+  uStack_58 = CONCAT44(uStack_58._4_4_,0xffffffff);
+  if (*(longlong *)(lRam00000001855eee10 + 0x38) == 0) {
+    FUN_1805fd940(lRam00000001855eee10);
+  }
+  FUN_180f5de80(&amp;uStack_58,*(undefined8 *)(*(longlong *)(lVar2 + 0x38) + 0x10));
+  puVar3 = (undefined8 *)FUN_1807f66b0(auStack_68,&amp;uStack_50,0);
+  uVar1 = puVar3[1];
+  *param_1 = *puVar3;
+  param_1[1] = uVar1;
+  return param_1;
+}
+
+
+/* OLD_AbilityEventTracker__SendCompletionEventToServer | RVA 0xf53370 */
+
+void OLD_AbilityEventTracker__SendCompletionEventToServer(undefined8 param_1)
+
+{
+  int iVar1;
+  undefined8 auStackX_18 [2];
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  undefined8 uStack_38;
+  undefined8 uStack_18;
+  
+  if (cRam00000001858d1629 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185607010);
+    cRam00000001858d1629 = &#x27;\x01&#x27;;
+  }
+  auStackX_18[0] = 0;
+  FUN_1816f7c10(auStackX_18,0,uRam0000000185607010);
+  uStack_18 = 0;
+  uStack_48 = 0;
+  uStack_40 = 0;
+  uStack_38 = 0;
+  iVar1 = func_0x000180710b30(param_1,0);
+  FUN_184290c90(param_1,iVar1 + 1,auStackX_18[0],&amp;uStack_48,0);
+  func_0x0001842a67b0(auStackX_18,0);
+  return;
+}
+
+
+/* OLD_AbilityEventTracker__SendCompletionEventToProxys | RVA 0xf53210 */
+
+void OLD_AbilityEventTracker__SendCompletionEventToProxys(undefined8 param_1)
+
+{
+  int iVar1;
+  undefined8 auStackX_18 [2];
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  undefined8 uStack_38;
+  undefined8 uStack_18;
+  
+  if (cRam00000001858d162a == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185606f10);
+    cRam00000001858d162a = &#x27;\x01&#x27;;
+  }
+  auStackX_18[0] = 0;
+  FUN_1816f7c10(auStackX_18,0,uRam0000000185606f10);
+  uStack_18 = 0;
+  uStack_48 = 0;
+  uStack_40 = 0;
+  uStack_38 = 0;
+  iVar1 = func_0x000180710b30(param_1,0);
+  FUN_184290c90(param_1,iVar1 + 2,auStackX_18[0],&amp;uStack_48,0);
+  func_0x0001842a67b0(auStackX_18,0);
+  return;
+}
+
+
+/* OLD_AbilityEventTracker__HandleRpc | RVA 0xf52f40 */
+
+undefined8
+OLD_AbilityEventTracker__HandleRpc
+          (longlong param_1,char param_2,undefined8 param_3,undefined8 *param_4)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined1 uStackX_10;
+  undefined8 uStackX_18;
+  undefined8 uStackX_20;
+  undefined8 uStack_58;
+  undefined8 uStack_50;
+  undefined8 uStack_48;
+  undefined8 uStack_28;
+  
+  uStackX_18 = param_3;
+  if (cRam00000001858d162b == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855c4838);
+    FUN_18063fc00(0x1855c4940);
+    cRam00000001858d162b = &#x27;\x01&#x27;;
+  }
+  uStack_58 = *param_4;
+  uStack_50 = param_4[1];
+  uStack_48 = param_4[2];
+  cVar1 = func_0x000180710b30(param_1,param_2,uStackX_18,&amp;uStack_58,0);
+  if (cVar1 == &#x27;\0&#x27;) {
+    cVar1 = func_0x000180710b30(param_1,0);
+    if ((char)(param_2 - cVar1) == &#x27;\x01&#x27;) {
+      FUN_1816b38f0(&amp;uStackX_18,uRam00000001855c4940);
+      if (cRam00000001858d162a == &#x27;\0&#x27;) {
+        FUN_18063fc00(0x185606f10);
+        cRam00000001858d162a = &#x27;\x01&#x27;;
+      }
+      uStackX_20 = 0;
+      FUN_1816f7c10(&amp;uStackX_20,uStackX_10,uRam0000000185606f10);
+      uStack_28 = 0;
+      uStack_58 = 0;
+      uStack_50 = 0;
+      uStack_48 = 0;
+      iVar2 = func_0x000180710b30(param_1,0);
+      FUN_184290c90(param_1,iVar2 + 2,uStackX_20,&amp;uStack_58,0);
+      func_0x0001842a67b0(&amp;uStackX_20,0);
+      *(undefined1 *)(param_1 + 0x60) = 1;
+    }
+    else {
+      if ((char)(param_2 - cVar1) != &#x27;\x02&#x27;) {
+        return 0;
+      }
+      FUN_1816b38f0(&amp;uStackX_18,uRam00000001855c4838);
+      cVar1 = FUN_184291390(param_1,0);
+      if (cVar1 == &#x27;\0&#x27;) {
+        *(undefined1 *)(param_1 + 0x60) = 1;
+        return 1;
+      }
+    }
+  }
+  return 1;
+}
+
+
+/* OLD_AbilityEventTracker__SendCompletionEventToServer_INVOKE | RVA 0xf532c0 */
+
+void OLD_AbilityEventTracker__SendCompletionEventToServer_INVOKE(longlong param_1)
+
+{
+  int iVar1;
+  undefined8 auStackX_8 [4];
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  undefined8 uStack_38;
+  undefined8 uStack_18;
+  
+  if (cRam00000001858d162a == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185606f10);
+    cRam00000001858d162a = &#x27;\x01&#x27;;
+  }
+  auStackX_8[0] = 0;
+  FUN_1816f7c10(auStackX_8,0,uRam0000000185606f10);
+  uStack_18 = 0;
+  uStack_48 = 0;
+  uStack_40 = 0;
+  uStack_38 = 0;
+  iVar1 = func_0x000180710b30(param_1,0);
+  FUN_184290c90(param_1,iVar1 + 2,auStackX_8[0],&amp;uStack_48,0);
+  func_0x0001842a67b0(auStackX_8,0);
+  *(undefined1 *)(param_1 + 0x60) = 1;
+  return;
+}
+
+
+/* OLD_AbilityEventTracker__SendCompletionEventToProxys_INVOKE | RVA 0xf531f0 */
+
+void OLD_AbilityEventTracker__SendCompletionEventToProxys_INVOKE(longlong param_1)
+
+{
+  char cVar1;
+  
+  cVar1 = FUN_184291390(param_1,0);
+  if (cVar1 == &#x27;\0&#x27;) {
+    *(undefined1 *)(param_1 + 0x60) = 1;
+  }
+  return;
+}
+
+</code></pre></article></html>

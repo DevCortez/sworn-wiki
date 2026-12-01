@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>CrossBowLightAttackAbility · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>CrossBowLightAttackAbility</h1><details><summary>Callees (1)</summary><ul><li>CrossBowLightAttackAbility__InitializeBehaviour · <a href="BranchingPlayerAbility.c.html">BranchingPlayerAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* CrossBowLightAttackAbility__CreateBehaviour | RVA 0x990f70 */
+
+undefined8 CrossBowLightAttackAbility__CreateBehaviour(void)
+
+{
+  undefined8 uVar1;
+  
+  if (cRam00000001858cdf6f == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855c59a8);
+    cRam00000001858cdf6f = &#x27;\x01&#x27;;
+  }
+  uVar1 = func_0x00018063fe30(uRam00000001855c59a8);
+  func_0x00018081e210(uVar1,0);
+  return uVar1;
+}
+
+
+/* CrossBowLightAttackAbility__InitializeBehaviour | RVA 0x990fc0 */
+
+void CrossBowLightAttackAbility__InitializeBehaviour(longlong param_1,longlong *param_2)
+
+{
+  longlong lVar1;
+  code *pcVar2;
+  longlong lVar3;
+  longlong lVar4;
+  longlong lVar5;
+  
+  if (cRam00000001858cdf70 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855c59a8);
+    cRam00000001858cdf70 = &#x27;\x01&#x27;;
+  }
+  BranchingPlayerAbility__InitializeBehaviour(param_1,param_2,0);
+  if (param_2 != (longlong *)0x0) {
+    if ((*(byte *)(lRam00000001855c59a8 + 0x130) &lt;= *(byte *)(*param_2 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_2 + 200) + -8 +
+         (ulonglong)*(byte *)(lRam00000001855c59a8 + 0x130) * 8) == lRam00000001855c59a8)) {
+      *(undefined4 *)(param_2 + 0x26) = *(undefined4 *)(param_1 + 0xb4);
+      *(undefined4 *)((longlong)param_2 + 0x134) = *(undefined4 *)(param_1 + 0xb8);
+      lVar3 = *(longlong *)(param_1 + 0x88);
+      lVar4 = *(longlong *)(param_1 + 0x90);
+      lVar5 = *(longlong *)(param_1 + 0x98);
+      lVar1 = *(longlong *)(param_1 + 0xa0);
+      param_2[0x21] = *(longlong *)(param_1 + 0x80);
+      param_2[0x22] = lVar3;
+      param_2[0x23] = lVar4;
+      param_2[0x24] = lVar5;
+      param_2[0x25] = lVar1;
+      *(undefined4 *)(param_2 + 0x27) = *(undefined4 *)(param_1 + 0xa8);
+      *(undefined4 *)((longlong)param_2 + 0x13c) = *(undefined4 *)(param_1 + 0xac);
+      *(undefined4 *)(param_2 + 0x28) = *(undefined4 *)(param_1 + 0xb0);
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar2 = (code *)swi(3);
+  (*pcVar2)();
+  return;
+}
+
+</code></pre></article></html>

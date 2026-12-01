@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>PlayerReviveAbility · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>PlayerReviveAbility</h1><details><summary>Callees (1)</summary><ul><li>PlayerReviveAbility__CreateBehaviour · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* PlayerReviveAbility__CreateBehaviour | RVA 0x8a1e70 */
+
+longlong PlayerReviveAbility__CreateBehaviour(void)
+
+{
+  longlong lVar1;
+  
+  if (cRam00000001858cd96b == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855a33f8);
+    cRam00000001858cd96b = &#x27;\x01&#x27;;
+  }
+  lVar1 = func_0x00018063fe30(uRam00000001855a33f8);
+  *(undefined4 *)(lVar1 + 0xe0) = 0x7f7fffff;
+  BasicCompanionAbility__InitializeBehaviour(lVar1,0);
+  return lVar1;
+}
+
+
+/* PlayerReviveAbility__InitializeBehaviour | RVA 0x8a1ec0 */
+
+void PlayerReviveAbility__InitializeBehaviour(longlong param_1,longlong *param_2)
+
+{
+  code *pcVar1;
+  longlong *plVar2;
+  
+  if (cRam00000001858cd96c == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855a33f8);
+    cRam00000001858cd96c = &#x27;\x01&#x27;;
+  }
+  if (param_2 != (longlong *)0x0) {
+    *(undefined1 *)(param_2 + 0x1b) = *(undefined1 *)(param_1 + 0x60);
+    *(undefined4 *)((longlong)param_2 + 0xdc) = *(undefined4 *)(param_1 + 100);
+    *(undefined4 *)(param_2 + 0x18) = *(undefined4 *)(param_1 + 0x4c);
+    *(undefined4 *)((longlong)param_2 + 0xc4) = *(undefined4 *)(param_1 + 0x50);
+    *(undefined4 *)(param_2 + 0x19) = *(undefined4 *)(param_1 + 0x54);
+    param_2[0x1a] = param_1;
+    func_0x00018063f060(param_2 + 0x1a,param_1);
+    if ((*(byte *)(lRam00000001855a33f8 + 0x130) &lt;= *(byte *)(*param_2 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_2 + 200) + -8 +
+         (ulonglong)*(byte *)(lRam00000001855a33f8 + 0x130) * 8) == lRam00000001855a33f8)) {
+      plVar2 = (longlong *)0x0;
+      if (*(longlong *)
+           (*(longlong *)(*param_2 + 200) + -8 +
+           (ulonglong)*(byte *)(lRam00000001855a33f8 + 0x130) * 8) == lRam00000001855a33f8) {
+        plVar2 = param_2;
+      }
+      *(undefined4 *)(plVar2 + 0x1d) = *(undefined4 *)(param_1 + 0x68);
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+</code></pre></article></html>

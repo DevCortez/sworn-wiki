@@ -1,0 +1,115 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>BlessingStatsDescription · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>BlessingStatsDescription</h1><pre><code>
+/* BlessingStatsDescription__TryAddBlessingEntry | RVA 0x9f3b20 */
+
+undefined1 BlessingStatsDescription__TryAddBlessingEntry(char *param_1,undefined8 *param_2)
+
+{
+  char *pcVar1;
+  undefined8 uStack_68;
+  undefined8 uStack_60;
+  undefined4 uStack_58;
+  undefined4 uStack_54;
+  undefined4 uStack_50;
+  undefined4 uStack_4c;
+  undefined8 uStack_48;
+  undefined8 uStack_38;
+  undefined8 uStack_30;
+  undefined8 uStack_28;
+  undefined8 uStack_20;
+  undefined8 uStack_18;
+  undefined8 uStack_10;
+  
+  if (cRam00000001858ce2c2 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855f62c8);
+    FUN_18063fc00(0x1855f63c8);
+    cRam00000001858ce2c2 = &#x27;\x01&#x27;;
+  }
+  if (*param_1 == &#x27;\0&#x27;) {
+    uStack_58 = *(undefined4 *)(param_2 + 2);
+    uStack_54 = *(undefined4 *)((longlong)param_2 + 0x14);
+    uStack_50 = *(undefined4 *)(param_2 + 3);
+    uStack_4c = *(undefined4 *)((longlong)param_2 + 0x1c);
+    uStack_38 = 0;
+    uStack_30 = 0;
+    uStack_28 = 0;
+    uStack_20 = 0;
+    uStack_18 = 0;
+    uStack_10 = 0;
+    uStack_68 = *param_2;
+    uStack_60 = param_2[1];
+    uStack_48 = param_2[4];
+    FUN_181ef3110(&amp;uStack_38,&amp;uStack_68,uRam00000001855f62c8);
+    pcVar1 = param_1 + 8;
+    *(undefined8 *)param_1 = uStack_38;
+    *(undefined8 *)(param_1 + 8) = uStack_30;
+    *(undefined4 *)(param_1 + 0x10) = (undefined4)uStack_28;
+    *(undefined4 *)(param_1 + 0x14) = uStack_28._4_4_;
+    *(undefined4 *)(param_1 + 0x18) = (undefined4)uStack_20;
+    *(undefined4 *)(param_1 + 0x1c) = uStack_20._4_4_;
+    *(undefined4 *)(param_1 + 0x20) = (undefined4)uStack_18;
+    *(undefined4 *)(param_1 + 0x24) = uStack_18._4_4_;
+    *(undefined4 *)(param_1 + 0x28) = (undefined4)uStack_10;
+    *(undefined4 *)(param_1 + 0x2c) = uStack_10._4_4_;
+  }
+  else if (param_1[0x30] == &#x27;\0&#x27;) {
+    uStack_58 = *(undefined4 *)(param_2 + 2);
+    uStack_54 = *(undefined4 *)((longlong)param_2 + 0x14);
+    uStack_50 = *(undefined4 *)(param_2 + 3);
+    uStack_4c = *(undefined4 *)((longlong)param_2 + 0x1c);
+    uStack_38 = 0;
+    uStack_30 = 0;
+    uStack_28 = 0;
+    uStack_20 = 0;
+    uStack_18 = 0;
+    uStack_10 = 0;
+    uStack_68 = *param_2;
+    uStack_60 = param_2[1];
+    uStack_48 = param_2[4];
+    FUN_181ef3110(&amp;uStack_38,&amp;uStack_68,uRam00000001855f62c8);
+    pcVar1 = param_1 + 0x38;
+    *(undefined8 *)(param_1 + 0x30) = uStack_38;
+    *(undefined8 *)(param_1 + 0x38) = uStack_30;
+    *(undefined4 *)(param_1 + 0x40) = (undefined4)uStack_28;
+    *(undefined4 *)(param_1 + 0x44) = uStack_28._4_4_;
+    *(undefined4 *)(param_1 + 0x48) = (undefined4)uStack_20;
+    *(undefined4 *)(param_1 + 0x4c) = uStack_20._4_4_;
+    *(undefined4 *)(param_1 + 0x50) = (undefined4)uStack_18;
+    *(undefined4 *)(param_1 + 0x54) = uStack_18._4_4_;
+    *(undefined4 *)(param_1 + 0x58) = (undefined4)uStack_10;
+    *(undefined4 *)(param_1 + 0x5c) = uStack_10._4_4_;
+  }
+  else {
+    if (param_1[0x60] != &#x27;\0&#x27;) {
+      return 0;
+    }
+    uStack_58 = *(undefined4 *)(param_2 + 2);
+    uStack_54 = *(undefined4 *)((longlong)param_2 + 0x14);
+    uStack_50 = *(undefined4 *)(param_2 + 3);
+    uStack_4c = *(undefined4 *)((longlong)param_2 + 0x1c);
+    uStack_38 = 0;
+    uStack_30 = 0;
+    uStack_28 = 0;
+    uStack_20 = 0;
+    uStack_18 = 0;
+    uStack_10 = 0;
+    uStack_68 = *param_2;
+    uStack_60 = param_2[1];
+    uStack_48 = param_2[4];
+    FUN_181ef3110(&amp;uStack_38,&amp;uStack_68,uRam00000001855f62c8);
+    pcVar1 = param_1 + 0x68;
+    *(undefined8 *)(param_1 + 0x60) = uStack_38;
+    *(undefined8 *)(param_1 + 0x68) = uStack_30;
+    *(undefined4 *)(param_1 + 0x70) = (undefined4)uStack_28;
+    *(undefined4 *)(param_1 + 0x74) = uStack_28._4_4_;
+    *(undefined4 *)(param_1 + 0x78) = (undefined4)uStack_20;
+    *(undefined4 *)(param_1 + 0x7c) = uStack_20._4_4_;
+    *(undefined4 *)(param_1 + 0x80) = (undefined4)uStack_18;
+    *(undefined4 *)(param_1 + 0x84) = uStack_18._4_4_;
+    *(undefined4 *)(param_1 + 0x88) = (undefined4)uStack_10;
+    *(undefined4 *)(param_1 + 0x8c) = uStack_10._4_4_;
+  }
+  func_0x00018063f060(pcVar1,0);
+  return 1;
+}
+
+</code></pre></article></html>

@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>DynamicBlessingDescriptionEntry · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>DynamicBlessingDescriptionEntry</h1><pre><code>
+/* DynamicBlessingDescriptionEntry__get_FormattedValue | RVA 0x9f54f0 */
+
+void DynamicBlessingDescriptionEntry__get_FormattedValue(longlong param_1)
+
+{
+  undefined8 uVar1;
+  undefined8 uVar2;
+  
+  if (cRam00000001858ce2c3 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1856006e0);
+    FUN_18063fc00(0x1855b61a8);
+    cRam00000001858ce2c3 = &#x27;\x01&#x27;;
+  }
+  uVar1 = *(undefined8 *)(param_1 + 0x10);
+  uVar2 = FUN_18315aec0(param_1 + 8,uRam00000001855b61a8,0);
+  FUN_182f7a180(uVar1,uVar2,*(undefined8 *)(param_1 + 0x18),uRam00000001856006e0,0);
+  return;
+}
+
+</code></pre></article></html>

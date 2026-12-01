@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>DamageShieldRoundtable · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>DamageShieldRoundtable</h1><details><summary>Callees (1)</summary><ul><li>DamageShieldRoundtable__OnPlayerSpawned · <a href="DamageShieldStatus.c.html">DamageShieldStatus__AddStacks</a> (0.5)</li></ul></details><pre><code>
+/* DamageShieldRoundtable__OnPlayerSpawned | RVA 0xa24730 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void DamageShieldRoundtable__OnPlayerSpawned(undefined8 param_1,undefined1 param_2,longlong param_3)
+
+{
+  code *pcVar1;
+  char cVar2;
+  longlong lVar3;
+  undefined4 uStackX_18;
+  undefined2 uStackX_1c;
+  undefined4 uStack_18;
+  undefined2 uStack_14;
+  
+  if (cRam00000001858ce528 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(&amp;DAT_18561cc98);
+    FUN_18063fc00(0x1855f8588);
+    cRam00000001858ce528 = &#x27;\x01&#x27;;
+  }
+  if (param_3 == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    (*pcVar1)();
+    return;
+  }
+  cVar2 = FUN_184291390(param_3,0);
+  if (cVar2 == &#x27;\0&#x27;) {
+    return;
+  }
+  FUN_1816abce0(param_3,_DAT_185618898);
+  lVar3 = FUN_1816abce0(param_3,_DAT_18561cc98);
+  uStackX_18 = 0;
+  uStackX_1c = 0;
+  FUN_1809e1150(&amp;uStackX_18,param_2,0);
+  if (lVar3 != 0) {
+    uStack_18 = uStackX_18;
+    uStack_14 = uStackX_1c;
+    lVar3 = FUN_18172c360(lVar3,&amp;uStack_18,uRam00000001855f8588);
+    if (lVar3 != 0) {
+      DamageShieldStatus__AddStacks(lVar3,1,0,1,0);
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+</code></pre></article></html>

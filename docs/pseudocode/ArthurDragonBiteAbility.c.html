@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>ArthurDragonBiteAbility · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>ArthurDragonBiteAbility</h1><details><summary>Callees (1)</summary><ul><li>ArthurDragonBiteAbility__CreateBehaviour · <a href="ArcaneBladeSecondaryAbilityBehaviour.c.html">ArcaneBladeSecondaryAbilityBehaviour__OnAbilityStart</a> (0.5)</li></ul></details><pre><code>
+/* ArthurDragonBiteAbility__CreateBehaviour | RVA 0xc9e7a0 */
+
+longlong ArthurDragonBiteAbility__CreateBehaviour(void)
+
+{
+  longlong lVar1;
+  
+  if (cRam00000001858cfc55 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855f3bb0);
+    cRam00000001858cfc55 = &#x27;\x01&#x27;;
+  }
+  lVar1 = func_0x00018063fe30(uRam00000001855f3bb0);
+  *(undefined4 *)(lVar1 + 0xbc) = 0x3f800000;
+  ArcaneBladeSecondaryAbilityBehaviour__OnAbilityStart(lVar1,0);
+  return lVar1;
+}
+
+</code></pre></article></html>

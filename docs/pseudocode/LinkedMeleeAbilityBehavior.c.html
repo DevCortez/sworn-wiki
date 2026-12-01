@@ -1,0 +1,147 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>LinkedMeleeAbilityBehavior · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>LinkedMeleeAbilityBehavior</h1><details><summary>Callees (2)</summary><ul><li>LinkedMeleeAbilityBehavior__OnAbilityUpdate · <a href="PlayerStateMachine.c.html">PlayerStateMachine__SetIgnoreCompleteCallback</a> (0.5)</li><li>LinkedMeleeAbilityBehavior__OnNotify · <a href="PlayerAbilityBehaviour.c.html">PlayerAbilityBehaviour__OnNotify</a> (0.5)</li></ul></details><pre><code>
+/* LinkedMeleeAbilityBehavior__OnAbilityUpdate | RVA 0x88b530 */
+
+void LinkedMeleeAbilityBehavior__OnAbilityUpdate(longlong *param_1)
+
+{
+  code *pcVar1;
+  char cVar2;
+  longlong lVar3;
+  
+  if (param_1[6] == 0) goto code_r0x00018088b6ba;
+  cVar2 = FUN_184291390(param_1[6],0);
+  if (cVar2 == &#x27;\0&#x27;) {
+    return;
+  }
+  switch((int)param_1[0x33]) {
+  default:
+    goto code_r0x00018088b638;
+  case 1:
+    lVar3 = param_1[0x11];
+    if ((lVar3 == 0) || (*(longlong *)(lVar3 + 0x100) == 0)) goto code_r0x00018088b6ba;
+    if (*(char *)(*(longlong *)(lVar3 + 0x100) + 0x50) == &#x27;\0&#x27;) {
+      lVar3 = *(longlong *)(lVar3 + 0x118);
+      break;
+    }
+    goto code_r0x00018088b65e;
+  case 2:
+    lVar3 = param_1[0x11];
+    if ((lVar3 == 0) || (*(longlong *)(lVar3 + 0x108) == 0)) goto code_r0x00018088b6ba;
+    if (*(char *)(*(longlong *)(lVar3 + 0x108) + 0x50) != &#x27;\0&#x27;) goto code_r0x00018088b65e;
+    lVar3 = *(longlong *)(lVar3 + 0x120);
+    break;
+  case 3:
+    if (param_1[0x11] == 0) goto code_r0x00018088b6ba;
+    lVar3 = *(longlong *)(param_1[0x11] + 0x138);
+    break;
+  case 4:
+    if (param_1[0x11] == 0) goto code_r0x00018088b6ba;
+    lVar3 = *(longlong *)(param_1[0x11] + 0x110);
+    break;
+  case 5:
+    if (param_1[0x11] == 0) goto code_r0x00018088b6ba;
+    lVar3 = *(longlong *)(param_1[0x11] + 0x140);
+  }
+  if (lVar3 != 0) {
+    if (*(char *)(lVar3 + 0x50) == &#x27;\0&#x27;) {
+code_r0x00018088b638:
+      if (*(char *)((longlong)param_1 + 0x1a9) == &#x27;\0&#x27;) {
+        *(undefined1 *)((longlong)param_1 + 0x1a9) = 1;
+        (**(code **)(*param_1 + 0x218))(param_1,*(undefined8 *)(*param_1 + 0x220));
+      }
+    }
+code_r0x00018088b65e:
+    if (((char)param_1[0x35] == &#x27;\0&#x27;) || (*(char *)((longlong)param_1 + 0x1a9) == &#x27;\0&#x27;)) {
+      return;
+    }
+    if (param_1[0x11] != 0) {
+      PlayerStateMachine__SetIgnoreCompleteCallback(param_1[0x11],0);
+      if ((param_1[0x34] != 0) &amp;&amp; (param_1[6] != 0)) {
+        FUN_1811df1d0(param_1[6],0,*(undefined8 *)(param_1[0x34] + 0x18),0,0,0);
+        return;
+      }
+    }
+  }
+code_r0x00018088b6ba:
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+
+/* LinkedMeleeAbilityBehavior__OnNotify | RVA 0x88b6e0 */
+
+void LinkedMeleeAbilityBehavior__OnNotify
+               (longlong param_1,undefined4 *param_2,longlong *param_3,undefined8 param_4)
+
+{
+  int iVar1;
+  longlong lVar2;
+  code *pcVar3;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  if (cRam00000001858cd873 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855e2e00);
+    FUN_18063fc00(0x1855e30f8);
+    cRam00000001858cd873 = &#x27;\x01&#x27;;
+  }
+  if (param_3 != (longlong *)0x0) {
+    if ((*(byte *)(lRam00000001855e2e00 + 0x130) &lt;= *(byte *)(*param_3 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_3 + 200) + -8 +
+         (ulonglong)*(byte *)(lRam00000001855e2e00 + 0x130) * 8) == lRam00000001855e2e00)) {
+      *(undefined1 *)(param_1 + 0x1a8) = 1;
+    }
+    if ((*(byte *)(lRam00000001855e30f8 + 0x130) &lt;= *(byte *)(*param_3 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_3 + 200) + -8 +
+         (ulonglong)*(byte *)(lRam00000001855e30f8 + 0x130) * 8) == lRam00000001855e30f8)) {
+      *(undefined1 *)(param_1 + 0x1a9) = 1;
+    }
+  }
+  if (cRam00000001858cd883 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185617c18);
+    FUN_18063fc00(0x1855ebcd0);
+    FUN_18063fc00(0x1855f5118);
+    cRam00000001858cd883 = &#x27;\x01&#x27;;
+  }
+  if (param_3 != (longlong *)0x0) {
+    if ((*(byte *)(lRam0000000185617c18 + 0x130) &lt;= *(byte *)(*param_3 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_3 + 200) + -8 +
+         (ulonglong)*(byte *)(lRam0000000185617c18 + 0x130) * 8) == lRam0000000185617c18)) {
+      lVar2 = *(longlong *)(param_1 + 0x120);
+      if (lVar2 != 0) {
+        iVar1 = *(int *)(lVar2 + 0x18);
+        *(int *)(lVar2 + 0x1c) = *(int *)(lVar2 + 0x1c) + 1;
+        *(undefined4 *)(lVar2 + 0x18) = 0;
+        if (0 &lt; iVar1) {
+          FUN_18314eec0(*(undefined8 *)(lVar2 + 0x10),0,iVar1,0);
+        }
+        lVar2 = *(longlong *)(param_1 + 0x128);
+        if (lVar2 != 0) {
+          *(int *)(lVar2 + 0x1c) = *(int *)(lVar2 + 0x1c) + 1;
+          *(undefined4 *)(lVar2 + 0x18) = 0;
+          goto code_r0x00018088b838;
+        }
+      }
+      FUN_18063fe80();
+      pcVar3 = (code *)swi(3);
+      (*pcVar3)();
+      return;
+    }
+  }
+code_r0x00018088b838:
+  uStack_18 = *param_2;
+  uStack_14 = param_2[1];
+  uStack_10 = param_2[2];
+  uStack_c = param_2[3];
+  PlayerAbilityBehaviour__OnNotify(param_1,&amp;uStack_18,param_3,param_4,0);
+  return;
+}
+
+</code></pre></article></html>

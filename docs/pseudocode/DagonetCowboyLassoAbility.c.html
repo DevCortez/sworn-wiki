@@ -1,0 +1,88 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>DagonetCowboyLassoAbility · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>DagonetCowboyLassoAbility</h1><details><summary>Callees (1)</summary><ul><li>DagonetCowboyLassoAbility__InitializeBehaviour · <a href="BasicMobAbility.c.html">BasicMobAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* DagonetCowboyLassoAbility__CreateBehaviour | RVA 0xdc1770 */
+
+undefined8 DagonetCowboyLassoAbility__CreateBehaviour(void)
+
+{
+  undefined8 uVar1;
+  
+  if (cRam00000001858d073b == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x18562af18);
+    cRam00000001858d073b = &#x27;\x01&#x27;;
+  }
+  uVar1 = func_0x00018063fe30(uRam000000018562af18);
+  func_0x000180c9e780(uVar1,0);
+  return uVar1;
+}
+
+
+/* DagonetCowboyLassoAbility__InitializeBehaviour | RVA 0xdc17c0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+ulonglong DagonetCowboyLassoAbility__InitializeBehaviour(longlong param_1,longlong *param_2)
+
+{
+  ulonglong *puVar1;
+  ulonglong uVar2;
+  code *pcVar3;
+  longlong *plVar4;
+  ulonglong uVar5;
+  uint uVar6;
+  bool bVar7;
+  
+  if (cRam00000001858d073c == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x18562af18);
+    cRam00000001858d073c = &#x27;\x01&#x27;;
+  }
+  BasicMobAbility__InitializeBehaviour(param_1,param_2,0);
+  if (param_2 != (longlong *)0x0) {
+    if ((*(byte *)(lRam000000018562af18 + 0x130) &lt;= *(byte *)(*param_2 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_2 + 200) + -8 +
+         (ulonglong)*(byte *)(lRam000000018562af18 + 0x130) * 8) == lRam000000018562af18)) {
+      plVar4 = (longlong *)0x0;
+      if (*(longlong *)
+           (*(longlong *)(*param_2 + 200) + -8 +
+           (ulonglong)*(byte *)(lRam000000018562af18 + 0x130) * 8) == lRam000000018562af18) {
+        plVar4 = param_2;
+      }
+      plVar4[0x1b] = *(longlong *)(param_1 + 0x40);
+      if ((*(byte *)(*param_2 + 0x130) &lt; *(byte *)(lRam000000018562af18 + 0x130)) ||
+         (uVar5 = 1,
+         *(longlong *)
+          (*(longlong *)(*param_2 + 200) + -8 +
+          (ulonglong)*(byte *)(lRam000000018562af18 + 0x130) * 8) != lRam000000018562af18)) {
+        uVar5 = 0;
+      }
+      plVar4 = (longlong *)0x0;
+      if ((int)uVar5 != 0) {
+        plVar4 = param_2;
+      }
+      if (_DAT_1858f6558 != 0) {
+        uVar6 = (uint)((ulonglong)(plVar4 + 0x1b) &gt;&gt; 0xc);
+        puVar1 = (ulonglong *)((ulonglong)((uVar6 &amp; 0x1fffff) &gt;&gt; 6) * 8 + 0x18593ece0);
+        do {
+          uVar5 = *puVar1;
+          LOCK();
+          uVar2 = *puVar1;
+          bVar7 = uVar5 == uVar2;
+          if (bVar7) {
+            *puVar1 = uVar5 | 1L &lt;&lt; (uVar6 &amp; 0x3f);
+          }
+          else {
+            uVar5 = uVar2;
+          }
+          UNLOCK();
+        } while (!bVar7);
+      }
+      return uVar5;
+    }
+  }
+  FUN_18063fe80();
+  pcVar3 = (code *)swi(3);
+  uVar5 = (*pcVar3)();
+  return uVar5;
+}
+
+</code></pre></article></html>

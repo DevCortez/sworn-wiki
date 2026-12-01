@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>SyncSpawnDamageNumber_MSG · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>SyncSpawnDamageNumber_MSG</h1><pre><code>
+/* SyncSpawnDamageNumber_MSG__Serialize | RVA 0xce1c20 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void SyncSpawnDamageNumber_MSG__Serialize(longlong param_1,longlong *param_2)
+
+{
+  longlong lVar1;
+  code *pcVar2;
+  undefined8 *puVar3;
+  ushort uVar4;
+  
+  if (cRam00000001858cfd1f == &#x27;\0&#x27;) {
+    FUN_18063fc00();
+    cRam00000001858cfd1f = &#x27;\x01&#x27;;
+  }
+  if (param_2 == (longlong *)0x0) {
+    FUN_18063fe80();
+    pcVar2 = (code *)swi(3);
+    (*pcVar2)();
+    return;
+  }
+  lVar1 = *param_2;
+  uVar4 = 0;
+  if (*(ushort *)(lVar1 + 0x12e) != 0) {
+    do {
+      if (*(longlong *)(*(longlong *)(lVar1 + 0xb0) + (ulonglong)uVar4 * 0x10) == _DAT_1855e0be8) {
+        puVar3 = (undefined8 *)
+                 ((longlong)
+                  (*(int *)(*(longlong *)(lVar1 + 0xb0) + 8 + (ulonglong)uVar4 * 0x10) + 0x31) *
+                  0x10 + 0x138 + lVar1);
+        goto FUN_180005270;
+      }
+      uVar4 = uVar4 + 1;
+    } while (uVar4 &lt; *(ushort *)(lVar1 + 0x12e));
+  }
+  puVar3 = (undefined8 *)FUN_1805fd1c0(param_2,_DAT_1855e0be8,0x31);
+FUN_180005270:
+  (*(code *)*puVar3)(param_2,param_1,puVar3[1]);
+  uVar4 = 0;
+  lVar1 = *param_2;
+  if (*(ushort *)(lVar1 + 0x12e) != 0) {
+    do {
+      if (*(longlong *)(*(longlong *)(lVar1 + 0xb0) + (ulonglong)uVar4 * 0x10) == _DAT_1855e0be8) {
+        puVar3 = (undefined8 *)
+                 ((longlong)
+                  (*(int *)(*(longlong *)(lVar1 + 0xb0) + 8 + (ulonglong)uVar4 * 0x10) + 0x11) *
+                  0x10 + 0x138 + lVar1);
+        goto LAB_1800052bd;
+      }
+      uVar4 = uVar4 + 1;
+    } while (uVar4 &lt; *(ushort *)(lVar1 + 0x12e));
+  }
+  puVar3 = (undefined8 *)FUN_1805fd1c0(param_2);
+LAB_1800052bd:
+                    /* WARNING: Could not recover jumptable at 0x0001800052d4. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*(code *)*puVar3)(param_2,param_1 + 0xc,puVar3[1],(code *)*puVar3);
+  return;
+}
+
+</code></pre></article></html>
