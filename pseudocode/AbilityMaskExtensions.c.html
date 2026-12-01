@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>AbilityMaskExtensions · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>AbilityMaskExtensions</h1><pre><code>
+/* AbilityMaskExtensions__IsAttackOrSpell | RVA 0xce5260 */
+
+ulonglong AbilityMaskExtensions__IsAttackOrSpell(uint param_1)
+
+{
+  ulonglong in_RAX;
+  
+  if (param_1 &lt; 0xb) {
+    in_RAX = (ulonglong)(int)param_1;
+    switch(param_1) {
+    case 1:
+    case 2:
+    case 3:
+      return CONCAT71((int7)(int3)(param_1 &gt;&gt; 8),1);
+    }
+  }
+  return in_RAX &amp; 0xffffffffffffff00;
+}
+
+
+/* AbilityMaskExtensions__ContainsSlot | RVA 0xce51c0 */
+
+byte AbilityMaskExtensions__ContainsSlot(uint param_1,undefined4 param_2)
+
+{
+  switch(param_2) {
+  default:
+    return 0;
+  case 1:
+    return (byte)(param_1 &gt;&gt; 1) &amp; 1;
+  case 2:
+    return (byte)(param_1 &gt;&gt; 2) &amp; 1;
+  case 3:
+    return (byte)(param_1 &gt;&gt; 3) &amp; 1;
+  case 4:
+    return (byte)(param_1 &gt;&gt; 4) &amp; 1;
+  case 5:
+    return (byte)(param_1 &gt;&gt; 5) &amp; 1;
+  case 6:
+    return (byte)(param_1 &gt;&gt; 6) &amp; 1;
+  case 10:
+    return (byte)(param_1 &gt;&gt; 7) &amp; 1;
+  }
+}
+
+</code></pre></article></html>

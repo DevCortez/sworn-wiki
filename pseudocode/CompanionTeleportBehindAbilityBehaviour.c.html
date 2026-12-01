@@ -1,0 +1,145 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>CompanionTeleportBehindAbilityBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>CompanionTeleportBehindAbilityBehaviour</h1><details><summary>Callers (2)</summary><ul><li>CompanionTeleportBehindAbilityBehaviour__Teleport · <a href="CompanionTeleportBehindAbilityBehaviour.c.html">CompanionTeleportBehindAbilityBehaviour__OnNotify</a> (0.85)</li><li>CompanionTeleportBehindAbilityBehaviour__Teleport · <a href="CompanionTeleportStabAbilityBehaviour.c.html">CompanionTeleportStabAbilityBehaviour__OnNotify</a> (0.5)</li></ul></details><details><summary>Callees (2)</summary><ul><li>CompanionTeleportBehindAbilityBehaviour__OnNotify · <a href="CompanionTeleportBehindAbilityBehaviour.c.html">CompanionTeleportBehindAbilityBehaviour__Teleport</a> (0.85)</li><li>CompanionTeleportBehindAbilityBehaviour__OnPrepareData · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* CompanionTeleportBehindAbilityBehaviour__OnPrepareData | RVA 0x93cdc0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void CompanionTeleportBehindAbilityBehaviour__OnPrepareData(longlong param_1)
+
+{
+  code *pcVar1;
+  undefined8 *puVar2;
+  char cVar3;
+  undefined1 auStack_18 [16];
+  
+  BasicCompanionAbility__InitializeBehaviour(param_1,0);
+  if (*(longlong *)(param_1 + 0x28) == 0) {
+code_r0x00018093ce2e:
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    (*pcVar1)();
+    return;
+  }
+  cVar3 = func_0x00018121d280(*(longlong *)(param_1 + 0x28),0);
+  if (cVar3 != &#x27;\0&#x27;) {
+    if (*(longlong *)(param_1 + 0x48) == 0) goto code_r0x00018093ce2e;
+    puVar2 = (undefined8 *)
+             FUN_180ad8480(auStack_18,*(longlong *)(param_1 + 0x48),*(undefined4 *)(param_1 + 0xb4),
+                           0,_UNK_18436d8f8,0);
+    *(undefined8 *)(param_1 + 0x40) = *puVar2;
+    func_0x00018063f060(param_1 + 0x40);
+  }
+  return;
+}
+
+
+/* CompanionTeleportBehindAbilityBehaviour__OnNotify | RVA 0x93cd30 */
+
+void CompanionTeleportBehindAbilityBehaviour__OnNotify
+               (longlong param_1,undefined8 param_2,longlong *param_3)
+
+{
+  code *pcVar1;
+  char cVar2;
+  
+  if (cRam00000001858cdd0c == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855e2e00);
+    cRam00000001858cdd0c = &#x27;\x01&#x27;;
+  }
+  if (param_3 != (longlong *)0x0) {
+    if ((*(byte *)(lRam00000001855e2e00 + 0x130) &lt;= *(byte *)(*param_3 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_3 + 200) + -8 +
+         (ulonglong)*(byte *)(lRam00000001855e2e00 + 0x130) * 8) == lRam00000001855e2e00)) {
+      if (*(longlong *)(param_1 + 0x28) == 0) {
+        FUN_18063fe80();
+        pcVar1 = (code *)swi(3);
+        (*pcVar1)();
+        return;
+      }
+      cVar2 = func_0x00018121d280(*(longlong *)(param_1 + 0x28),0);
+      if (cVar2 != &#x27;\0&#x27;) {
+        CompanionTeleportBehindAbilityBehaviour__Teleport(param_1,0);
+      }
+    }
+  }
+  return;
+}
+
+
+/* CompanionTeleportBehindAbilityBehaviour__Teleport | RVA 0x93ce40 */
+
+void CompanionTeleportBehindAbilityBehaviour__Teleport(longlong param_1)
+
+{
+  undefined8 uVar1;
+  float fVar2;
+  code *pcVar3;
+  longlong lVar4;
+  undefined8 *puVar5;
+  longlong lVar6;
+  float fVar7;
+  float fVar8;
+  float fVar9;
+  undefined8 uStack_38;
+  undefined4 uStack_30;
+  undefined8 uStack_28;
+  float fStack_20;
+  undefined1 auStack_18 [16];
+  
+  if (*(longlong *)(param_1 + 0x40) != 0) {
+    lVar4 = FUN_183fd0f90(*(longlong *)(param_1 + 0x40),0);
+    if (lVar4 != 0) {
+      puVar5 = (undefined8 *)FUN_183fe5ad0(&amp;uStack_38,lVar4,0);
+      uStack_28 = *puVar5;
+      fVar2 = *(float *)(puVar5 + 1);
+      if (*(longlong *)(param_1 + 0x40) != 0) {
+        lVar4 = FUN_183fd0f90(*(longlong *)(param_1 + 0x40),0);
+        if (lVar4 != 0) {
+          puVar5 = (undefined8 *)FUN_183fe54f0(auStack_18,lVar4,0);
+          uStack_38 = *puVar5;
+          uStack_30 = *(undefined4 *)(puVar5 + 1);
+          puVar5 = (undefined8 *)FUN_1807bd940(auStack_18,&amp;uStack_38,0);
+          fVar7 = *(float *)(param_1 + 0xb0);
+          fVar8 = (float)uStack_28 - fVar7 * (float)*puVar5;
+          fVar9 = uStack_28._4_4_ - fVar7 * (float)((ulonglong)*puVar5 &gt;&gt; 0x20);
+          if (*(longlong *)(param_1 + 0x88) != 0) {
+            uStack_28 = CONCAT44(fVar9,fVar8);
+            fStack_20 = fVar2 - fVar7 * *(float *)(puVar5 + 1);
+            FUN_180ad0080(*(longlong *)(param_1 + 0x88),&amp;uStack_28,0,0);
+            lVar4 = *(longlong *)(param_1 + 0x88);
+            if (*(longlong *)(param_1 + 0x40) != 0) {
+              lVar6 = FUN_183fd0f90(*(longlong *)(param_1 + 0x40),0);
+              if (lVar6 != 0) {
+                puVar5 = (undefined8 *)FUN_183fe5ad0(auStack_18,lVar6,0);
+                uStack_28 = *puVar5;
+                fVar2 = *(float *)(puVar5 + 1);
+                if (*(longlong *)(param_1 + 0x28) != 0) {
+                  lVar6 = FUN_183fca160(*(longlong *)(param_1 + 0x28),0);
+                  if (lVar6 != 0) {
+                    puVar5 = (undefined8 *)FUN_183fe5ad0(auStack_18,lVar6,0);
+                    uVar1 = *puVar5;
+                    fVar7 = (float)uStack_28 - (float)uVar1;
+                    fVar8 = uStack_28._4_4_ - (float)((ulonglong)uVar1 &gt;&gt; 0x20);
+                    uStack_28 = uVar1;
+                    if (lVar4 != 0) {
+                      uStack_28 = CONCAT44(fVar8,fVar7);
+                      fStack_20 = fVar2 - *(float *)(puVar5 + 1);
+                      FUN_180acfee0(lVar4,&amp;uStack_28,0);
+                      return;
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar3 = (code *)swi(3);
+  (*pcVar3)();
+  return;
+}
+
+</code></pre></article></html>

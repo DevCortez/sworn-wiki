@@ -1,0 +1,305 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>VulnerableDamageShieldStatus · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>VulnerableDamageShieldStatus</h1><details><summary>Callers (3)</summary><ul><li>VulnerableDamageShieldStatus__Initialize · <a href="DamageShieldStatus.c.html">DamageShieldStatus__OnBeforeDamageApplied</a> (0.5)</li><li>VulnerableDamageShieldStatus__SyncInitialize · <a href="VulnerableDamageShieldStatus.c.html">VulnerableDamageShieldStatus__HandleRpc</a> (0.85)</li><li>VulnerableDamageShieldStatus__SyncInitialize · <a href="VulnerableDamageShieldStatus.c.html">VulnerableDamageShieldStatus__SyncInitialize_INVOKE</a> (0.85)</li></ul></details><details><summary>Callees (2)</summary><ul><li>VulnerableDamageShieldStatus__HandleRpc · <a href="VulnerableDamageShieldStatus.c.html">VulnerableDamageShieldStatus__SyncInitialize</a> (0.85)</li><li>VulnerableDamageShieldStatus__SyncInitialize_INVOKE · <a href="VulnerableDamageShieldStatus.c.html">VulnerableDamageShieldStatus__SyncInitialize</a> (0.85)</li></ul></details><pre><code>
+/* VulnerableDamageShieldStatus__get_Icon | RVA 0xdfe8c0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 VulnerableDamageShieldStatus__get_Icon(longlong *param_1)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  longlong lVar3;
+  
+  if (cRam00000001858d092e == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855c04d8);
+    FUN_18063fc00(&amp;DAT_185618698);
+    cRam00000001858d092e = &#x27;\x01&#x27;;
+  }
+  uVar2 = (**(code **)(*param_1 + 0x1a8))(param_1,*(undefined8 *)(*param_1 + 0x1b0));
+  lVar3 = FUN_1816abce0(uVar2,_DAT_185618698);
+  if (lVar3 != 0) {
+    lVar3 = FUN_18157ad50(lVar3,uRam00000001855c04d8);
+    if (lVar3 != 0) {
+      return *(undefined8 *)(lVar3 + 0x38);
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  uVar2 = (*pcVar1)();
+  return uVar2;
+}
+
+
+/* VulnerableDamageShieldStatus__get_IsVisible | RVA 0xa10200 */
+
+undefined1 VulnerableDamageShieldStatus__get_IsVisible(longlong param_1)
+
+{
+  return *(undefined1 *)(param_1 + 0x30);
+}
+
+
+/* VulnerableDamageShieldStatus__Initialize | RVA 0xdfe590 */
+
+void VulnerableDamageShieldStatus__Initialize(longlong param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined8 auStackX_8 [4];
+  undefined8 uStack_68;
+  undefined8 uStack_60;
+  undefined8 uStack_58;
+  undefined8 uStack_38;
+  
+  *(undefined4 *)(param_1 + 0x28) = param_2;
+  *(undefined4 *)(param_1 + 0x2c) = param_2;
+  *(undefined1 *)(param_1 + 0x30) = 1;
+  FUN_180d29d30(param_1,0);
+  uStack_38 = 0;
+  if (cRam00000001858d092f == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x18561b2f0);
+    cRam00000001858d092f = &#x27;\x01&#x27;;
+  }
+  auStackX_8[0] = 0;
+  FUN_18170a370(auStackX_8,param_2,uRam000000018561b2f0);
+  uStack_58 = uStack_38;
+  uStack_68 = 0;
+  uStack_60 = 0;
+  iVar1 = func_0x000180710b30(param_1,0);
+  FUN_180d32440(param_1,iVar1 + 1,auStackX_8[0],&amp;uStack_68,0);
+  func_0x0001842a67b0(auStackX_8,0);
+  return;
+}
+
+
+/* VulnerableDamageShieldStatus__OnUpdate | RVA 0xdfe670 */
+
+void VulnerableDamageShieldStatus__OnUpdate(longlong param_1)
+
+{
+  code *pcVar1;
+  char cVar2;
+  float fVar3;
+  float fVar4;
+  
+  if (*(longlong *)(param_1 + 0x20) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    (*pcVar1)();
+    return;
+  }
+  cVar2 = FUN_184291390(*(longlong *)(param_1 + 0x20),0);
+  if ((cVar2 != &#x27;\0&#x27;) &amp;&amp; (*(char *)(param_1 + 0x30) != &#x27;\0&#x27;)) {
+    fVar4 = *(float *)(param_1 + 0x2c);
+    fVar3 = (float)FUN_183fdfc10(0);
+    fVar4 = fVar4 - fVar3;
+    if (fVar4 &lt; 0.0) {
+      fVar4 = 0.0;
+    }
+    else if (*(float *)(param_1 + 0x28) &lt; fVar4) {
+      fVar4 = *(float *)(param_1 + 0x28);
+    }
+    *(float *)(param_1 + 0x2c) = fVar4;
+    if (fVar4 &lt;= 0.0) {
+      *(undefined1 *)(param_1 + 0x30) = 0;
+    }
+  }
+  return;
+}
+
+
+/* VulnerableDamageShieldStatus__InitializeInternal | RVA 0xdfe570 */
+
+void VulnerableDamageShieldStatus__InitializeInternal(longlong *param_1,undefined4 param_2)
+
+{
+  *(undefined4 *)(param_1 + 5) = param_2;
+  *(undefined4 *)((longlong)param_1 + 0x2c) = param_2;
+  *(undefined1 *)(param_1 + 6) = 1;
+  if (*(char *)((longlong)param_1 + 0x1e) == &#x27;\0&#x27;) {
+    (**(code **)(*param_1 + 0x1e8))(param_1,*(undefined8 *)(*param_1 + 0x1f0));
+    *(undefined1 *)((longlong)param_1 + 0x1e) = 1;
+  }
+  return;
+}
+
+
+/* VulnerableDamageShieldStatus__SyncInitialize | RVA 0xdfe800 */
+
+void VulnerableDamageShieldStatus__SyncInitialize
+               (undefined8 param_1,undefined4 param_2,undefined4 *param_3)
+
+{
+  int iVar1;
+  undefined8 auStackX_18 [2];
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  undefined8 uStack_28;
+  
+  if (cRam00000001858d092f == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x18561b2f0);
+    cRam00000001858d092f = &#x27;\x01&#x27;;
+  }
+  auStackX_18[0] = 0;
+  FUN_18170a370(auStackX_18,param_2,uRam000000018561b2f0);
+  uStack_38 = *param_3;
+  uStack_34 = param_3[1];
+  uStack_30 = param_3[2];
+  uStack_2c = param_3[3];
+  uStack_28 = *(undefined8 *)(param_3 + 4);
+  iVar1 = func_0x000180710b30(param_1,0);
+  FUN_180d32440(param_1,iVar1 + 1,auStackX_18[0],&amp;uStack_38,0);
+  func_0x0001842a67b0(auStackX_18,0);
+  return;
+}
+
+
+/* VulnerableDamageShieldStatus__HandleRpc | RVA 0xdfe3a0 */
+
+undefined8
+VulnerableDamageShieldStatus__HandleRpc
+          (longlong param_1,char param_2,undefined8 param_3,undefined8 *param_4)
+
+{
+  undefined8 *puVar1;
+  code *pcVar2;
+  char cVar3;
+  undefined4 uVar4;
+  undefined4 *puVar5;
+  undefined8 uVar6;
+  undefined8 auStackX_18 [2];
+  undefined8 uStack_78;
+  undefined8 uStack_70;
+  undefined8 uStack_68;
+  undefined4 uStack_58;
+  undefined4 uStack_54;
+  undefined4 uStack_50;
+  undefined4 uStack_4c;
+  undefined8 uStack_48;
+  undefined1 auStack_38 [48];
+  
+  auStackX_18[0] = param_3;
+  if (cRam00000001858d0930 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855d9130);
+    cRam00000001858d0930 = &#x27;\x01&#x27;;
+  }
+  uStack_78 = *param_4;
+  uStack_70 = param_4[1];
+  uStack_68 = param_4[2];
+  cVar3 = func_0x000180710b30(param_1,param_2,auStackX_18[0],&amp;uStack_78,0);
+  if (cVar3 == &#x27;\0&#x27;) {
+    cVar3 = func_0x000180710b30(param_1,0);
+    if ((char)(param_2 - cVar3) == &#x27;\x01&#x27;) {
+      uVar4 = FUN_1816f4140(auStackX_18,uRam00000001855d9130);
+      uStack_58 = *(undefined4 *)param_4;
+      uStack_54 = *(undefined4 *)((longlong)param_4 + 4);
+      uStack_50 = *(undefined4 *)(param_4 + 1);
+      uStack_4c = *(undefined4 *)((longlong)param_4 + 0xc);
+      uStack_48 = param_4[2];
+      if (cRam00000001858d0931 == &#x27;\0&#x27;) {
+        FUN_18063fc00(0x1855c2fb0);
+        cRam00000001858d0931 = &#x27;\x01&#x27;;
+      }
+      uStack_68 = 0;
+      uStack_78 = 0;
+      uStack_70 = 0;
+      if (*(longlong *)(param_1 + 0x20) == 0) {
+        FUN_18063fe80();
+        pcVar2 = (code *)swi(3);
+        uVar6 = (*pcVar2)();
+        return uVar6;
+      }
+      cVar3 = func_0x00018121d280(*(longlong *)(param_1 + 0x20),0);
+      if (cVar3 != &#x27;\0&#x27;) {
+        if (*(int *)(lRam00000001855c2fb0 + 0xe0) == 0) {
+          func_0x0001806052a0(lRam00000001855c2fb0);
+        }
+        puVar1 = *(undefined8 **)(lRam00000001855c2fb0 + 0xb8);
+        uStack_78 = *puVar1;
+        uStack_70 = puVar1[1];
+        uStack_68 = puVar1[2];
+        puVar5 = (undefined4 *)FUN_1842a76b0(auStack_38,&amp;uStack_78,uStack_48._1_1_,0);
+        uStack_48 = *(undefined8 *)(puVar5 + 4);
+        uStack_58 = *puVar5;
+        uStack_54 = puVar5[1];
+        uStack_50 = puVar5[2];
+        uStack_4c = puVar5[3];
+        VulnerableDamageShieldStatus__SyncInitialize(param_1,uVar4,&amp;uStack_58,0);
+      }
+      *(undefined4 *)(param_1 + 0x28) = uVar4;
+      *(undefined4 *)(param_1 + 0x2c) = uVar4;
+      *(undefined1 *)(param_1 + 0x30) = 1;
+      FUN_180d29d30(param_1,0);
+      uVar6 = 1;
+    }
+    else {
+      uVar6 = 0;
+    }
+  }
+  else {
+    uVar6 = 1;
+  }
+  return uVar6;
+}
+
+
+/* VulnerableDamageShieldStatus__SyncInitialize_INVOKE | RVA 0xdfe6f0 */
+
+void VulnerableDamageShieldStatus__SyncInitialize_INVOKE
+               (longlong param_1,undefined8 param_2,longlong param_3)
+
+{
+  undefined8 *puVar1;
+  code *pcVar2;
+  char cVar3;
+  undefined4 *puVar4;
+  undefined8 uStack_78;
+  undefined8 uStack_70;
+  undefined8 uStack_68;
+  undefined4 uStack_58;
+  undefined4 uStack_54;
+  undefined4 uStack_50;
+  undefined4 uStack_4c;
+  undefined8 uStack_48;
+  undefined1 auStack_38 [48];
+  
+  if (cRam00000001858d0931 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855c2fb0);
+    cRam00000001858d0931 = &#x27;\x01&#x27;;
+  }
+  uStack_68 = 0;
+  uStack_78 = 0;
+  uStack_70 = 0;
+  if (*(longlong *)(param_1 + 0x20) == 0) {
+    FUN_18063fe80();
+    pcVar2 = (code *)swi(3);
+    (*pcVar2)();
+    return;
+  }
+  cVar3 = func_0x00018121d280(*(longlong *)(param_1 + 0x20),0);
+  if (cVar3 != &#x27;\0&#x27;) {
+    if (*(int *)(lRam00000001855c2fb0 + 0xe0) == 0) {
+      func_0x0001806052a0(lRam00000001855c2fb0);
+    }
+    puVar1 = *(undefined8 **)(lRam00000001855c2fb0 + 0xb8);
+    uStack_78 = *puVar1;
+    uStack_70 = puVar1[1];
+    uStack_68 = puVar1[2];
+    puVar4 = (undefined4 *)FUN_1842a76b0(auStack_38,&amp;uStack_78,*(undefined1 *)(param_3 + 0x11),0);
+    uStack_48 = *(undefined8 *)(puVar4 + 4);
+    uStack_58 = *puVar4;
+    uStack_54 = puVar4[1];
+    uStack_50 = puVar4[2];
+    uStack_4c = puVar4[3];
+    VulnerableDamageShieldStatus__SyncInitialize(param_1,param_2,&amp;uStack_58,0);
+  }
+  *(int *)(param_1 + 0x28) = (int)param_2;
+  *(int *)(param_1 + 0x2c) = (int)param_2;
+  *(undefined1 *)(param_1 + 0x30) = 1;
+  FUN_180d29d30(param_1,0);
+  return;
+}
+
+</code></pre></article></html>

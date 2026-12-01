@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>SkyDropTargetingAbility · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>SkyDropTargetingAbility</h1><pre><code>
+/* SkyDropTargetingAbility__CreateBehaviour | RVA 0x873820 */
+
+longlong SkyDropTargetingAbility__CreateBehaviour(longlong param_1)
+
+{
+  code *pcVar1;
+  longlong lVar2;
+  
+  if (cRam00000001858cd7c5 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855db698);
+    cRam00000001858cd7c5 = &#x27;\x01&#x27;;
+  }
+  lVar2 = func_0x00018063fe30(uRam00000001855db698);
+  func_0x00018081e210(lVar2,0);
+  if (lVar2 == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    lVar2 = (*pcVar1)();
+    return lVar2;
+  }
+  *(undefined8 *)(lVar2 + 0x198) = *(undefined8 *)(param_1 + 0xc0);
+  func_0x00018063f060(lVar2 + 0x198);
+  return lVar2;
+}
+
+</code></pre></article></html>

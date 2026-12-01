@@ -1,0 +1,229 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>HiltOfTheSellSwordWeaponUpgrade · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>HiltOfTheSellSwordWeaponUpgrade</h1><details><summary>Callees (1)</summary><ul><li>HiltOfTheSellSwordWeaponUpgrade__OnResolveOutgoingDamage · <a href="WeaponMetaUpgrade.c.html">WeaponMetaUpgrade__GetValue</a> (0.5)</li></ul></details><pre><code>
+/* HiltOfTheSellSwordWeaponUpgrade__OnWeaponMetaUpgradeActivated | RVA 0xcb92f0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+longlong *
+HiltOfTheSellSwordWeaponUpgrade__OnWeaponMetaUpgradeActivated
+          (undefined8 param_1,undefined1 param_2,undefined8 param_3)
+
+{
+  ulonglong *puVar1;
+  undefined8 uVar2;
+  code *pcVar3;
+  longlong lVar4;
+  longlong *plVar5;
+  undefined8 uVar6;
+  longlong *plVar7;
+  uint uVar8;
+  bool bVar9;
+  
+  if (cRam00000001858cfc73 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18562bd18);
+    FUN_18063fc00(&amp;DAT_1855d4768);
+    FUN_18063fc00(0x185626640);
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(&amp;DAT_1855f2738);
+    cRam00000001858cfc73 = &#x27;\x01&#x27;;
+  }
+  lVar4 = FUN_1816abce0(param_3,_DAT_185618898);
+  if (lVar4 != 0) {
+    lVar4 = FUN_180b41790(lVar4,param_2,0);
+    if (lVar4 != 0) {
+      lVar4 = FUN_180b4df60(lVar4,0);
+      if (lVar4 != 0) {
+        plVar5 = (longlong *)FUN_1815fb3d0(lVar4,_DAT_1855d4768);
+        if (plVar5 != (longlong *)0x0) {
+          lVar4 = func_0x00018063f930(*(undefined8 *)
+                                       (*plVar5 +
+                                       ((ulonglong)*(ushort *)(_DAT_1855f2738 + 0x50) + 0x14) * 0x10
+                                       ));
+          lVar4 = (**(code **)(lVar4 + 8))(plVar5,lVar4);
+          if (lVar4 != 0) {
+            uVar2 = *(undefined8 *)(lVar4 + 0x10);
+            uVar6 = func_0x00018063fe30(_DAT_18562bd18);
+            FUN_180ab9de0(uVar6,param_1,uRam0000000185626640,0);
+            plVar5 = (longlong *)FUN_183193f40(uVar2,uVar6,0);
+            plVar7 = (longlong *)0x0;
+            if (plVar5 != (longlong *)0x0) {
+              if (*plVar5 == _DAT_18562bd18) {
+                plVar7 = plVar5;
+              }
+              if (plVar7 == (longlong *)0x0) {
+                FUN_18063f0a0(plVar5,_DAT_18562bd18);
+                pcVar3 = (code *)swi(3);
+                plVar5 = (longlong *)(*pcVar3)();
+                return plVar5;
+              }
+            }
+            *(longlong **)(lVar4 + 0x10) = plVar7;
+            if (_DAT_1858f6558 != 0) {
+              uVar8 = (uint)(lVar4 + 0x10U &gt;&gt; 0xc);
+              puVar1 = (ulonglong *)((ulonglong)((uVar8 &amp; 0x1fffff) &gt;&gt; 6) * 8 + 0x18593ece0);
+              do {
+                plVar5 = (longlong *)*puVar1;
+                LOCK();
+                plVar7 = (longlong *)*puVar1;
+                bVar9 = plVar5 == plVar7;
+                if (bVar9) {
+                  *puVar1 = (ulonglong)plVar5 | 1L &lt;&lt; (uVar8 &amp; 0x3f);
+                }
+                else {
+                  plVar5 = plVar7;
+                }
+                UNLOCK();
+              } while (!bVar9);
+            }
+            return plVar5;
+          }
+        }
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar3 = (code *)swi(3);
+  plVar5 = (longlong *)(*pcVar3)();
+  return plVar5;
+}
+
+
+/* HiltOfTheSellSwordWeaponUpgrade__OnWeaponMetaUpgradeDeactivated | RVA 0xcb9470 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+longlong *
+HiltOfTheSellSwordWeaponUpgrade__OnWeaponMetaUpgradeDeactivated
+          (undefined8 param_1,undefined1 param_2,undefined8 param_3)
+
+{
+  ulonglong *puVar1;
+  undefined8 uVar2;
+  code *pcVar3;
+  longlong lVar4;
+  longlong *plVar5;
+  undefined8 uVar6;
+  longlong *plVar7;
+  uint uVar8;
+  bool bVar9;
+  
+  if (cRam00000001858cfc74 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18562bd18);
+    FUN_18063fc00(&amp;DAT_1855d4768);
+    FUN_18063fc00(0x185626640);
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(&amp;DAT_1855f2738);
+    cRam00000001858cfc74 = &#x27;\x01&#x27;;
+  }
+  lVar4 = FUN_1816abce0(param_3,_DAT_185618898);
+  if (lVar4 != 0) {
+    lVar4 = FUN_180b41790(lVar4,param_2,0);
+    if (lVar4 != 0) {
+      lVar4 = FUN_180b4df60(lVar4,0);
+      if (lVar4 != 0) {
+        plVar5 = (longlong *)FUN_1815fb3d0(lVar4,_DAT_1855d4768);
+        if (plVar5 != (longlong *)0x0) {
+          lVar4 = func_0x00018063f930(*(undefined8 *)
+                                       (*plVar5 +
+                                       ((ulonglong)*(ushort *)(_DAT_1855f2738 + 0x50) + 0x14) * 0x10
+                                       ));
+          lVar4 = (**(code **)(lVar4 + 8))(plVar5,lVar4);
+          if (lVar4 != 0) {
+            uVar2 = *(undefined8 *)(lVar4 + 0x10);
+            uVar6 = func_0x00018063fe30(_DAT_18562bd18);
+            FUN_180ab9de0(uVar6,param_1,uRam0000000185626640,0);
+            plVar5 = (longlong *)FUN_183196410(uVar2,uVar6,0);
+            plVar7 = (longlong *)0x0;
+            if (plVar5 != (longlong *)0x0) {
+              if (*plVar5 == _DAT_18562bd18) {
+                plVar7 = plVar5;
+              }
+              if (plVar7 == (longlong *)0x0) {
+                FUN_18063f0a0(plVar5,_DAT_18562bd18);
+                pcVar3 = (code *)swi(3);
+                plVar5 = (longlong *)(*pcVar3)();
+                return plVar5;
+              }
+            }
+            *(longlong **)(lVar4 + 0x10) = plVar7;
+            if (_DAT_1858f6558 != 0) {
+              uVar8 = (uint)(lVar4 + 0x10U &gt;&gt; 0xc);
+              puVar1 = (ulonglong *)((ulonglong)((uVar8 &amp; 0x1fffff) &gt;&gt; 6) * 8 + 0x18593ece0);
+              do {
+                plVar5 = (longlong *)*puVar1;
+                LOCK();
+                plVar7 = (longlong *)*puVar1;
+                bVar9 = plVar5 == plVar7;
+                if (bVar9) {
+                  *puVar1 = (ulonglong)plVar5 | 1L &lt;&lt; (uVar8 &amp; 0x3f);
+                }
+                else {
+                  plVar5 = plVar7;
+                }
+                UNLOCK();
+              } while (!bVar9);
+            }
+            return plVar5;
+          }
+        }
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar3 = (code *)swi(3);
+  plVar5 = (longlong *)(*pcVar3)();
+  return plVar5;
+}
+
+
+/* HiltOfTheSellSwordWeaponUpgrade__OnResolveOutgoingDamage | RVA 0xcb9160 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void HiltOfTheSellSwordWeaponUpgrade__OnResolveOutgoingDamage
+               (undefined8 param_1,longlong param_2,undefined8 param_3,longlong param_4,
+               float *param_5)
+
+{
+  float fVar1;
+  code *pcVar2;
+  longlong lVar3;
+  longlong lVar4;
+  char cVar5;
+  int iVar6;
+  undefined4 uVar7;
+  longlong lVar8;
+  float fVar9;
+  
+  if (cRam00000001858cfc75 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855f61d8);
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(&amp;DAT_185619698);
+    FUN_18063fc00(&amp;DAT_18561b298);
+    cRam00000001858cfc75 = &#x27;\x01&#x27;;
+  }
+  if (param_2 != 0) {
+    cVar5 = FUN_184291390(param_2,0);
+    if ((cVar5 == &#x27;\0&#x27;) || ((*(int *)(param_4 + 0x18) != 1 &amp;&amp; (*(int *)(param_4 + 0x18) != 2)))) {
+      return;
+    }
+    lVar3 = FUN_1816abce0(param_2,_DAT_185619698);
+    lVar8 = FUN_1816abce0(param_2,_DAT_185618898);
+    lVar4 = FUN_1816abce0(param_2,_DAT_18561b298);
+    if ((((lVar8 != 0) &amp;&amp;
+         (lVar8 = FUN_180b41af0(lVar8,*(undefined2 *)(param_2 + 0x50),0), lVar8 != 0)) &amp;&amp;
+        (lVar3 != 0)) &amp;&amp; (iVar6 = FUN_180b0c320(lVar3,*(undefined1 *)(lVar8 + 0x18),0), lVar4 != 0))
+    {
+      uVar7 = FUN_1816a5fc0(lVar4,*(undefined1 *)(lVar8 + 0x18),uRam00000001855f61d8);
+      fVar1 = *param_5;
+      fVar9 = (float)WeaponMetaUpgrade__GetValue(param_1,uVar7,0);
+      *param_5 = fVar9 * (float)iVar6 + fVar1;
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar2 = (code *)swi(3);
+  (*pcVar2)();
+  return;
+}
+
+</code></pre></article></html>

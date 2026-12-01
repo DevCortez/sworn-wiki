@@ -1,0 +1,2379 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>MetaUpgradeManager · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>MetaUpgradeManager</h1><details><summary>Callers (96)</summary><ul><li>MetaUpgradeManager__AddMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__OnNewPlayerJoined</a> (0.85)</li><li>MetaUpgradeManager__AddMetaUpgrade · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__Flip</a> (0.5)</li><li>MetaUpgradeManager__AddMetaUpgrade · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__OnAdd</a> (0.5)</li><li>MetaUpgradeManager__AddMetaUpgrade · <a href="SkillTreeMetaUpgradeLevelUp.c.html">SkillTreeMetaUpgradeLevelUp__OnAdd</a> (0.5)</li><li>MetaUpgradeManager__AddMetaUpgradeInternal · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__AddMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__AddMetaUpgradeInternal · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__AddOrOverrideMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__AddMetaUpgradeInternal · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__HandleRpc</a> (0.85)</li><li>MetaUpgradeManager__AddMetaUpgradeInternal · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__SyncAddMetaUpgrade_INVOKE</a> (0.85)</li><li>MetaUpgradeManager__AddMetaUpgradeInternal · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__SyncAddOrOverrideMetaUpgrade_INVOKE</a> (0.85)</li><li>MetaUpgradeManager__AddMetaUpgradeInternal · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__SyncOnPlayerJoinedServer_INVOKE</a> (0.85)</li><li>MetaUpgradeManager__AddOrOverrideMetaUpgrade · <a href="SkillTreeMetaUpgradeLevelUp.c.html">SkillTreeMetaUpgradeLevelUp__OnAdd</a> (0.5)</li><li>MetaUpgradeManager__AddOrOverrideMetaUpgrade · <a href="SkillTreeMetaUpgradeLevelUp.c.html">SkillTreeMetaUpgradeLevelUp__OnRemove</a> (0.5)</li><li>MetaUpgradeManager__AddOrOverrideMetaUpgrade · <a href="SpellSelectPedestal.c.html">SpellSelectPedestal__PurchaseSpell</a> (0.5)</li><li>MetaUpgradeManager__AddOrOverrideMetaUpgrade · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__PurchaseWeapon</a> (0.5)</li><li>MetaUpgradeManager__GetMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__AddMetaUpgradeInternal</a> (0.85)</li><li>MetaUpgradeManager__GetMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__AddOrOverrideMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__GetMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__RemoveMetaUpgradeInternal</a> (0.85)</li><li>MetaUpgradeManager__GetMetaUpgradeLevel · <a href="CharacterMetaUpgradeCreativeUIModule.c.html">CharacterMetaUpgradeCreativeUIModule__OnOpened</a> (0.5)</li><li>MetaUpgradeManager__GetMetaUpgradeLevel · <a href="CharacterMetaUpgradeCreativeUIModule.c.html">CharacterMetaUpgradeCreativeUIModule__UpdateMetaUpgradeIcons</a> (0.5)</li><li>MetaUpgradeManager__GetMetaUpgradeLevel · <a href="MetaUpgrade.c.html">MetaUpgrade__IsValid</a> (0.5)</li><li>MetaUpgradeManager__GetMetaUpgradeLevel · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__RemoveInvalidMetaUpgrades</a> (0.85)</li><li>MetaUpgradeManager__GetMetaUpgradeLevel · <a href="SkillTreeMetaUpgradeLevelUp.c.html">SkillTreeMetaUpgradeLevelUp__OnAdd</a> (0.5)</li><li>MetaUpgradeManager__GetMetaUpgradeLevel · <a href="SkillTreeMetaUpgradeLevelUp.c.html">SkillTreeMetaUpgradeLevelUp__OnRemove</a> (0.5)</li><li>MetaUpgradeManager__GetMetaUpgradeLevel · <a href="WeaponSkillTreeUI.c.html">WeaponSkillTreeUI__PrepareDescriptionEntries</a> (0.5)</li><li>MetaUpgradeManager__GetMetaUpgradeSaveId · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__AddMetaUpgradeInternal</a> (0.85)</li><li>MetaUpgradeManager__GetMetaUpgradeSaveId · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__OnNewPlayerJoined</a> (0.85)</li><li>MetaUpgradeManager__GetMetaUpgradeSaveId · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__RemoveMetaUpgradeInternal</a> (0.85)</li><li>MetaUpgradeManager__GetMetaUpgrades · <a href="CharacterMetaUpgradeCreativeUIModule.c.html">CharacterMetaUpgradeCreativeUIModule__OnOpened</a> (0.5)</li><li>MetaUpgradeManager__GetMetaUpgrades · <a href="CharacterMetaUpgradeCreativeUIModule.c.html">CharacterMetaUpgradeCreativeUIModule__UpdateMetaUpgradeIcons</a> (0.5)</li><li>MetaUpgradeManager__GetMetaUpgrades · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__OnPlayerSpawned</a> (0.85)</li><li>MetaUpgradeManager__GetMetaUpgrades · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__RemoveInvalidMetaUpgrades</a> (0.85)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="AllSkillTreeUpgradesTrackedStat.c.html">AllSkillTreeUpgradesTrackedStat__CheckForCompletion</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="AllSkillTreeUpgradesTrackedStat.c.html">AllSkillTreeUpgradesTrackedStat__OnMetaUpgradeAdded</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="AllWeaponUpgradesTrackedStat.c.html">AllWeaponUpgradesTrackedStat__CheckForCompletion</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="AllWeaponUpgradesTrackedStat.c.html">AllWeaponUpgradesTrackedStat__OnMetaUpgradeAdded</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="CharacterMetaUpgradeCreativeUIModule.c.html">CharacterMetaUpgradeCreativeUIModule__OnOpened</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="CharacterMetaUpgradeCreativeUIModule.c.html">CharacterMetaUpgradeCreativeUIModule__UpdateMetaUpgradeIcons</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="FullConstellationUpgradeTrackedStat.c.html">FullConstellationUpgradeTrackedStat__CheckForCompletion</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="FullConstellationUpgradeTrackedStat.c.html">FullConstellationUpgradeTrackedStat__OnMetaUpgradeAdded</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="FullWeaponUpgradeTrackedStat.c.html">FullWeaponUpgradeTrackedStat__CheckForCompletion</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="FullWeaponUpgradeTrackedStat.c.html">FullWeaponUpgradeTrackedStat__OnMetaUpgradeAdded</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="MetaUpgrade.c.html">MetaUpgrade__IsValid</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__AddMetaUpgradeInternal</a> (0.85)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__AddOrOverrideMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__RemoveInvalidMetaUpgrades</a> (0.85)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__RemoveMetaUpgradeInternal</a> (0.85)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="PlayerStateMachine.c.html">PlayerStateMachine__SetCrestIndexInternal</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="PlayerWeapon.c.html">PlayerWeapon__ApplyBlessingsInternal</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="PlayerWeapon.c.html">PlayerWeapon__ApplyLoadout</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="PlayerWeapon.c.html">PlayerWeapon__ApplyStatusInternal</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="PlayerWeapon.c.html">PlayerWeapon__Start</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__Flip</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="SkillTreeMetaUpgrade.c.html">SkillTreeMetaUpgrade__IsValid</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="SkillTreeMetaUpgradeLevelUp.c.html">SkillTreeMetaUpgradeLevelUp__OnAdd</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="SkillTreeMetaUpgradeLevelUp.c.html">SkillTreeMetaUpgradeLevelUp__OnRemove</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="SpellSelectPedestal.c.html">SpellSelectPedestal__OnCharacterChanged</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="SpellSelectPedestal.c.html">SpellSelectPedestal__OnPlayerLoadoutUpdated</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="SpellSelectPedestal.c.html">SpellSelectPedestal__UpdateVisuals</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="WeaponBlessing.c.html">WeaponBlessing__IsValid</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="WeaponPanelController.c.html">WeaponPanelController__Initialize</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__OnCharacterChanged</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__OnPlayerLoadoutUpdated</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__UpdateVisuals</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="WeaponSkillTreeUI.c.html">WeaponSkillTreeUI__OnCompleteResettingAll</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="WeaponSkillTreeUI.c.html">WeaponSkillTreeUI__PrepareDescriptionEntries</a> (0.5)</li><li>MetaUpgradeManager__HasMetaUpgrade · <a href="WeaponSkillTreeUI.c.html">WeaponSkillTreeUI__PrepareSpecials</a> (0.5)</li><li>MetaUpgradeManager__RemoveInvalidMetaUpgrades · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__AddOrOverrideMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__RemoveInvalidMetaUpgrades · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__HandleRpc</a> (0.85)</li><li>MetaUpgradeManager__RemoveInvalidMetaUpgrades · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__RemoveMetaUpgradeInternal</a> (0.85)</li><li>MetaUpgradeManager__RemoveInvalidMetaUpgrades · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__SyncAddOrOverrideMetaUpgrade_INVOKE</a> (0.85)</li><li>MetaUpgradeManager__RemoveMetaUpgrade · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__Flip</a> (0.5)</li><li>MetaUpgradeManager__RemoveMetaUpgrade · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__OnRemove</a> (0.5)</li><li>MetaUpgradeManager__RemoveMetaUpgrade · <a href="SkillTreeMetaUpgradeLevelUp.c.html">SkillTreeMetaUpgradeLevelUp__OnRemove</a> (0.5)</li><li>MetaUpgradeManager__RemoveMetaUpgrade · <a href="WeaponSkillTreeUI.c.html">WeaponSkillTreeUI__OnCompleteResettingAll</a> (0.5)</li><li>MetaUpgradeManager__RemoveMetaUpgradeInternal · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__AddOrOverrideMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__RemoveMetaUpgradeInternal · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__HandleRpc</a> (0.85)</li><li>MetaUpgradeManager__RemoveMetaUpgradeInternal · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__RemoveInvalidMetaUpgrades</a> (0.85)</li><li>MetaUpgradeManager__RemoveMetaUpgradeInternal · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__RemoveMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__RemoveMetaUpgradeInternal · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__SyncAddOrOverrideMetaUpgrade_INVOKE</a> (0.85)</li><li>MetaUpgradeManager__RemoveMetaUpgradeInternal · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__SyncRemoveMetaUpgrade_INVOKE</a> (0.85)</li><li>MetaUpgradeManager__SyncAddMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__AddMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__SyncAddMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__HandleRpc</a> (0.85)</li><li>MetaUpgradeManager__SyncAddMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__SyncAddMetaUpgrade_INVOKE</a> (0.85)</li><li>MetaUpgradeManager__SyncAddOrOverrideMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__AddOrOverrideMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__SyncAddOrOverrideMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__HandleRpc</a> (0.85)</li><li>MetaUpgradeManager__SyncAddOrOverrideMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__SyncAddOrOverrideMetaUpgrade_INVOKE</a> (0.85)</li><li>MetaUpgradeManager__SyncOnPlayerJoinedServer · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__OnPlayerJoinedServer</a> (0.85)</li><li>MetaUpgradeManager__SyncRemoveMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__HandleRpc</a> (0.85)</li><li>MetaUpgradeManager__SyncRemoveMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__RemoveMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__SyncRemoveMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__SyncRemoveMetaUpgrade_INVOKE</a> (0.85)</li><li>MetaUpgradeManager__add_MetaUpgradeAdded · <a href="CharacterMetaUpgradeCreativeUIModule.c.html">CharacterMetaUpgradeCreativeUIModule__OnOpened</a> (0.5)</li><li>MetaUpgradeManager__add_MetaUpgradeRemoved · <a href="BaseDamageSkillTreeUnlock.c.html">BaseDamageSkillTreeUnlock__AddMetaUpgrade</a> (0.5)</li><li>MetaUpgradeManager__add_MetaUpgradeRemoved · <a href="BaseDamageSkillTreeUnlock.c.html">BaseDamageSkillTreeUnlock__OnInitialize</a> (0.5)</li><li>MetaUpgradeManager__add_MetaUpgradeRemoved · <a href="CharacterMetaUpgradeCreativeUIModule.c.html">CharacterMetaUpgradeCreativeUIModule__OnOpened</a> (0.5)</li><li>MetaUpgradeManager__add_MetaUpgradeRemoved · <a href="GoldDestructiblesMetaUpgrade.c.html">GoldDestructiblesMetaUpgrade__OnInitialize</a> (0.5)</li><li>MetaUpgradeManager__remove_MetaUpgradeAdded · <a href="CharacterMetaUpgradeCreativeUIModule.c.html">CharacterMetaUpgradeCreativeUIModule__OnClosed</a> (0.5)</li></ul></details><details><summary>Callees (43)</summary><ul><li>MetaUpgradeManager__AddMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__AddMetaUpgradeInternal</a> (0.85)</li><li>MetaUpgradeManager__AddMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__SyncAddMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__AddMetaUpgradeInternal · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__GetMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__AddMetaUpgradeInternal · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__GetMetaUpgradeSaveId</a> (0.85)</li><li>MetaUpgradeManager__AddMetaUpgradeInternal · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__HasMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__AddOrOverrideMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__AddMetaUpgradeInternal</a> (0.85)</li><li>MetaUpgradeManager__AddOrOverrideMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__GetMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__AddOrOverrideMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__HasMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__AddOrOverrideMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__RemoveInvalidMetaUpgrades</a> (0.85)</li><li>MetaUpgradeManager__AddOrOverrideMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__RemoveMetaUpgradeInternal</a> (0.85)</li><li>MetaUpgradeManager__AddOrOverrideMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__SyncAddOrOverrideMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__GetMetaUpgrades · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>MetaUpgradeManager__HandleRpc · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__AddMetaUpgradeInternal</a> (0.85)</li><li>MetaUpgradeManager__HandleRpc · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__RemoveInvalidMetaUpgrades</a> (0.85)</li><li>MetaUpgradeManager__HandleRpc · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__RemoveMetaUpgradeInternal</a> (0.85)</li><li>MetaUpgradeManager__HandleRpc · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__SyncAddMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__HandleRpc · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__SyncAddOrOverrideMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__HandleRpc · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__SyncRemoveMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__OnNewPlayerJoined · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__AddMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__OnNewPlayerJoined · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__GetMetaUpgradeSaveId</a> (0.85)</li><li>MetaUpgradeManager__OnPlayerJoinedServer · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>MetaUpgradeManager__OnPlayerJoinedServer · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__SyncOnPlayerJoinedServer</a> (0.85)</li><li>MetaUpgradeManager__OnPlayerSpawned · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>MetaUpgradeManager__OnPlayerSpawned · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__GetMetaUpgrades</a> (0.85)</li><li>MetaUpgradeManager__RemoveInvalidMetaUpgrades · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__GetMetaUpgradeLevel</a> (0.85)</li><li>MetaUpgradeManager__RemoveInvalidMetaUpgrades · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__GetMetaUpgrades</a> (0.85)</li><li>MetaUpgradeManager__RemoveInvalidMetaUpgrades · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__HasMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__RemoveInvalidMetaUpgrades · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__RemoveMetaUpgradeInternal</a> (0.85)</li><li>MetaUpgradeManager__RemoveMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__RemoveMetaUpgradeInternal</a> (0.85)</li><li>MetaUpgradeManager__RemoveMetaUpgrade · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__SyncRemoveMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__RemoveMetaUpgradeInternal · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__GetMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__RemoveMetaUpgradeInternal · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__GetMetaUpgradeSaveId</a> (0.85)</li><li>MetaUpgradeManager__RemoveMetaUpgradeInternal · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__HasMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__RemoveMetaUpgradeInternal · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__RemoveInvalidMetaUpgrades</a> (0.85)</li><li>MetaUpgradeManager__SyncAddMetaUpgrade_INVOKE · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__AddMetaUpgradeInternal</a> (0.85)</li><li>MetaUpgradeManager__SyncAddMetaUpgrade_INVOKE · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__SyncAddMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__SyncAddOrOverrideMetaUpgrade_INVOKE · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__AddMetaUpgradeInternal</a> (0.85)</li><li>MetaUpgradeManager__SyncAddOrOverrideMetaUpgrade_INVOKE · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__RemoveInvalidMetaUpgrades</a> (0.85)</li><li>MetaUpgradeManager__SyncAddOrOverrideMetaUpgrade_INVOKE · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__RemoveMetaUpgradeInternal</a> (0.85)</li><li>MetaUpgradeManager__SyncAddOrOverrideMetaUpgrade_INVOKE · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__SyncAddOrOverrideMetaUpgrade</a> (0.85)</li><li>MetaUpgradeManager__SyncOnPlayerJoinedServer_INVOKE · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__AddMetaUpgradeInternal</a> (0.85)</li><li>MetaUpgradeManager__SyncRemoveMetaUpgrade_INVOKE · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__RemoveMetaUpgradeInternal</a> (0.85)</li><li>MetaUpgradeManager__SyncRemoveMetaUpgrade_INVOKE · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__SyncRemoveMetaUpgrade</a> (0.85)</li></ul></details><pre><code>
+/* MetaUpgradeManager__get_CATEGORY_ID | RVA 0xc90fe0 */
+
+undefined8 MetaUpgradeManager__get_CATEGORY_ID(void)
+
+{
+  if (cRam00000001858cfb30 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855f9950);
+    cRam00000001858cfb30 = &#x27;\x01&#x27;;
+  }
+  return uRam00000001855f9950;
+}
+
+
+/* MetaUpgradeManager__add_MetaUpgradeAdded | RVA 0xc90e60 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void MetaUpgradeManager__add_MetaUpgradeAdded(longlong param_1,undefined8 param_2)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  longlong lVar3;
+  longlong lVar4;
+  longlong lVar5;
+  bool bVar6;
+  
+  if (cRam00000001858cfb31 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_185620668);
+    cRam00000001858cfb31 = &#x27;\x01&#x27;;
+  }
+  lVar5 = *(longlong *)(param_1 + 0x98);
+  do {
+    lVar3 = FUN_183193f40(lVar5,param_2,0);
+    uVar2 = _DAT_185620668;
+    lVar4 = 0;
+    if (lVar3 != 0) {
+      lVar4 = func_0x00018063f080(lVar3,_DAT_185620668);
+      if (lVar4 == 0) {
+        FUN_18063f0a0(lVar3,uVar2);
+        pcVar1 = (code *)swi(3);
+        (*pcVar1)();
+        return;
+      }
+    }
+    lVar4 = FUN_18066d030(param_1 + 0x98,lVar4);
+    bVar6 = lVar4 != lVar5;
+    lVar5 = lVar4;
+  } while (bVar6);
+  return;
+}
+
+
+/* MetaUpgradeManager__remove_MetaUpgradeAdded | RVA 0xc91010 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void MetaUpgradeManager__remove_MetaUpgradeAdded(longlong param_1,undefined8 param_2)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  longlong lVar3;
+  longlong lVar4;
+  longlong lVar5;
+  bool bVar6;
+  
+  if (cRam00000001858cfb32 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_185620668);
+    cRam00000001858cfb32 = &#x27;\x01&#x27;;
+  }
+  lVar5 = *(longlong *)(param_1 + 0x98);
+  do {
+    lVar3 = FUN_183196410(lVar5,param_2,0);
+    uVar2 = _DAT_185620668;
+    lVar4 = 0;
+    if (lVar3 != 0) {
+      lVar4 = func_0x00018063f080(lVar3,_DAT_185620668);
+      if (lVar4 == 0) {
+        FUN_18063f0a0(lVar3,uVar2);
+        pcVar1 = (code *)swi(3);
+        (*pcVar1)();
+        return;
+      }
+    }
+    lVar4 = FUN_18066d030(param_1 + 0x98,lVar4);
+    bVar6 = lVar4 != lVar5;
+    lVar5 = lVar4;
+  } while (bVar6);
+  return;
+}
+
+
+/* MetaUpgradeManager__add_MetaUpgradeRemoved | RVA 0xc90f20 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void MetaUpgradeManager__add_MetaUpgradeRemoved(longlong param_1,undefined8 param_2)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  longlong lVar3;
+  longlong lVar4;
+  longlong lVar5;
+  bool bVar6;
+  
+  if (DAT_1858cfb33 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_185620668);
+    DAT_1858cfb33 = &#x27;\x01&#x27;;
+  }
+  lVar5 = *(longlong *)(param_1 + 0xa0);
+  do {
+    lVar3 = FUN_183193f40(lVar5,param_2,0);
+    uVar2 = _DAT_185620668;
+    lVar4 = 0;
+    if (lVar3 != 0) {
+      lVar4 = func_0x00018063f080(lVar3,_DAT_185620668);
+      if (lVar4 == 0) {
+        FUN_18063f0a0(lVar3,uVar2);
+        pcVar1 = (code *)swi(3);
+        (*pcVar1)();
+        return;
+      }
+    }
+    lVar4 = FUN_18066d030(param_1 + 0xa0,lVar4);
+    bVar6 = lVar4 != lVar5;
+    lVar5 = lVar4;
+  } while (bVar6);
+  return;
+}
+
+
+/* MetaUpgradeManager__remove_MetaUpgradeRemoved | RVA 0xc910d0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void MetaUpgradeManager__remove_MetaUpgradeRemoved(longlong param_1,undefined8 param_2)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  longlong lVar3;
+  longlong lVar4;
+  longlong lVar5;
+  bool bVar6;
+  
+  if (cRam00000001858cfb34 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_185620668);
+    cRam00000001858cfb34 = &#x27;\x01&#x27;;
+  }
+  lVar5 = *(longlong *)(param_1 + 0xa0);
+  do {
+    lVar3 = FUN_183196410(lVar5,param_2,0);
+    uVar2 = _DAT_185620668;
+    lVar4 = 0;
+    if (lVar3 != 0) {
+      lVar4 = func_0x00018063f080(lVar3,_DAT_185620668);
+      if (lVar4 == 0) {
+        FUN_18063f0a0(lVar3,uVar2);
+        pcVar1 = (code *)swi(3);
+        (*pcVar1)();
+        return;
+      }
+    }
+    lVar4 = FUN_18066d030(param_1 + 0xa0,lVar4);
+    bVar6 = lVar4 != lVar5;
+    lVar5 = lVar4;
+  } while (bVar6);
+  return;
+}
+
+
+/* MetaUpgradeManager__AddOrOverrideMetaUpgrade | RVA 0xc8e030 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+ulonglong MetaUpgradeManager__AddOrOverrideMetaUpgrade
+                    (longlong param_1,undefined1 param_2,longlong *param_3,undefined4 param_4,
+                    undefined1 param_5)
+
+{
+  code *pcVar1;
+  char cVar2;
+  byte bVar3;
+  undefined4 uVar4;
+  undefined8 uVar5;
+  longlong *plVar6;
+  ulonglong uVar7;
+  longlong lVar8;
+  byte bVar9;
+  undefined8 uStack_58;
+  undefined8 uStack_50;
+  undefined8 uStack_48;
+  undefined8 uStack_28;
+  
+  if (cRam00000001858cfb35 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855e2b20);
+    FUN_18063fc00(&amp;DAT_1855e7138);
+    FUN_18063fc00(&amp;DAT_185606be8);
+    FUN_18063fc00(&amp;DAT_1855c5420);
+    cRam00000001858cfb35 = &#x27;\x01&#x27;;
+  }
+  uVar5 = _DAT_1855e7138;
+  if (*(int *)(_DAT_185606be8 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  uVar5 = FUN_1831656d0(uVar5,0);
+  if (param_3 != (longlong *)0x0) {
+    cVar2 = (**(code **)(*param_3 + 0x2e8))(param_3,uVar5,*(undefined8 *)(*param_3 + 0x2f0));
+    if (cVar2 == &#x27;\0&#x27;) {
+      lVar8 = FUN_1811e1f90(0,0);
+      uVar5 = FUN_182f7e610(_DAT_1855c5420,param_3,0);
+      if (lVar8 != 0) {
+        uVar7 = FUN_1842a5c80(lVar8,uVar5,0);
+code_r0x000180c8e26f:
+        return uVar7 &amp; 0xffffffffffffff00;
+      }
+    }
+    else {
+      plVar6 = (longlong *)MetaUpgradeManager__GetMetaUpgrade(param_1,param_3,0);
+      if (plVar6 != (longlong *)0x0) {
+        uVar7 = (**(code **)(*plVar6 + 0x288))
+                          (plVar6,param_2,param_1,param_4,1,*(undefined8 *)(*plVar6 + 0x290));
+        if ((char)uVar7 == &#x27;\0&#x27;) goto code_r0x000180c8e26f;
+        if (*(longlong *)(param_1 + 0x78) != 0) {
+          uVar4 = FUN_182ca9420(*(longlong *)(param_1 + 0x78),param_3,uRam00000001855e2b20);
+          uStack_28 = 0;
+          uStack_58 = 0;
+          uStack_50 = 0;
+          uStack_48 = 0;
+          MetaUpgradeManager__SyncAddOrOverrideMetaUpgrade
+                    (param_1,param_2,uVar4,param_4,param_5,&amp;uStack_58,0);
+          *(undefined1 *)(param_1 + 0x90) = 1;
+          cVar2 = MetaUpgradeManager__HasMetaUpgrade(param_1,param_2,param_3,0);
+          bVar9 = 1;
+          if (cVar2 != &#x27;\0&#x27;) {
+            cVar2 = MetaUpgradeManager__RemoveMetaUpgradeInternal(param_1,param_2,param_3,0);
+            bVar9 = 1;
+            if (cVar2 == &#x27;\0&#x27;) {
+              bVar9 = 0;
+            }
+          }
+          bVar3 = MetaUpgradeManager__AddMetaUpgradeInternal
+                            (param_1,param_2,param_3,param_4,param_5,0);
+          MetaUpgradeManager__RemoveInvalidMetaUpgrades(param_1,param_2,0);
+          *(undefined1 *)(param_1 + 0x90) = 0;
+          return (ulonglong)(bVar3 &amp; bVar9);
+        }
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  uVar7 = (*pcVar1)();
+  return uVar7;
+}
+
+
+/* MetaUpgradeManager__AddMetaUpgrade | RVA 0xc8de90 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+uint MetaUpgradeManager__AddMetaUpgrade
+               (longlong param_1,undefined1 param_2,longlong *param_3,undefined4 param_4,
+               undefined1 param_5)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  longlong lVar3;
+  char cVar4;
+  undefined4 uVar5;
+  uint uVar6;
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  undefined8 uStack_38;
+  undefined8 uStack_18;
+  
+  if (cRam00000001858cfb36 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855e2b20);
+    FUN_18063fc00(&amp;DAT_1855e7138);
+    FUN_18063fc00(&amp;DAT_185606be8);
+    FUN_18063fc00(&amp;DAT_1855c5420);
+    cRam00000001858cfb36 = &#x27;\x01&#x27;;
+  }
+  uVar2 = _DAT_1855e7138;
+  if (*(int *)(_DAT_185606be8 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  uVar2 = FUN_1831656d0(uVar2,0);
+  if (param_3 == (longlong *)0x0) {
+code_r0x000180c8e020:
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar6 = (*pcVar1)();
+    return uVar6;
+  }
+  cVar4 = (**(code **)(*param_3 + 0x2e8))(param_3,uVar2,*(undefined8 *)(*param_3 + 0x2f0));
+  if (cVar4 == &#x27;\0&#x27;) {
+    lVar3 = FUN_1811e1f90(0,0);
+    uVar2 = FUN_182f7e610(_DAT_1855c5420,param_3,0);
+    if (lVar3 == 0) goto code_r0x000180c8e020;
+    uVar6 = FUN_1842a5c80(lVar3,uVar2,0);
+    uVar6 = uVar6 &amp; 0xffffff00;
+  }
+  else {
+    if (*(longlong *)(param_1 + 0x78) == 0) goto code_r0x000180c8e020;
+    uVar5 = FUN_182ca9420(*(longlong *)(param_1 + 0x78),param_3,uRam00000001855e2b20);
+    uStack_18 = 0;
+    uStack_48 = 0;
+    uStack_40 = 0;
+    uStack_38 = 0;
+    MetaUpgradeManager__SyncAddMetaUpgrade(param_1,param_2,uVar5,param_4,param_5,&amp;uStack_48,0);
+    uVar6 = MetaUpgradeManager__AddMetaUpgradeInternal(param_1,param_2,param_3,param_4,param_5,0);
+  }
+  return uVar6;
+}
+
+
+/* MetaUpgradeManager__RemoveMetaUpgrade | RVA 0xc901e0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+uint MetaUpgradeManager__RemoveMetaUpgrade(longlong param_1,undefined1 param_2,longlong *param_3)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  longlong lVar3;
+  char cVar4;
+  undefined4 uVar5;
+  uint uVar6;
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  undefined8 uStack_38;
+  undefined8 uStack_18;
+  
+  if (cRam00000001858cfb37 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855e2b20);
+    FUN_18063fc00(&amp;DAT_1855e7138);
+    FUN_18063fc00(&amp;DAT_185606be8);
+    FUN_18063fc00(&amp;DAT_1855c5420);
+    cRam00000001858cfb37 = &#x27;\x01&#x27;;
+  }
+  uVar2 = _DAT_1855e7138;
+  if (*(int *)(_DAT_185606be8 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  uVar2 = FUN_1831656d0(uVar2,0);
+  if (param_3 == (longlong *)0x0) {
+code_r0x000180c90337:
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar6 = (*pcVar1)();
+    return uVar6;
+  }
+  cVar4 = (**(code **)(*param_3 + 0x2e8))(param_3,uVar2,*(undefined8 *)(*param_3 + 0x2f0));
+  if (cVar4 == &#x27;\0&#x27;) {
+    lVar3 = FUN_1811e1f90(0,0);
+    uVar2 = FUN_182f7e610(_DAT_1855c5420,param_3,0);
+    if (lVar3 == 0) goto code_r0x000180c90337;
+    uVar6 = FUN_1842a5c80(lVar3,uVar2,0);
+    uVar6 = uVar6 &amp; 0xffffff00;
+  }
+  else {
+    if (*(longlong *)(param_1 + 0x78) == 0) goto code_r0x000180c90337;
+    uVar5 = FUN_182ca9420(*(longlong *)(param_1 + 0x78),param_3,uRam00000001855e2b20);
+    uStack_18 = 0;
+    uStack_48 = 0;
+    uStack_40 = 0;
+    uStack_38 = 0;
+    MetaUpgradeManager__SyncRemoveMetaUpgrade(param_1,param_2,uVar5,&amp;uStack_48,0);
+    uVar6 = MetaUpgradeManager__RemoveMetaUpgradeInternal(param_1,param_2,param_3,0);
+  }
+  return uVar6;
+}
+
+
+/* MetaUpgradeManager__HasMetaUpgrade | RVA 0xc8f130 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined1 MetaUpgradeManager__HasMetaUpgrade(longlong param_1,undefined1 param_2,longlong *param_3)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  char cVar3;
+  undefined1 uVar4;
+  longlong lVar5;
+  
+  if (DAT_1858cfb38 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855abe50);
+    FUN_18063fc00(&amp;DAT_185604da0);
+    FUN_18063fc00(&amp;DAT_1855e7138);
+    FUN_18063fc00(&amp;DAT_185606be8);
+    FUN_18063fc00(&amp;DAT_1855c5420);
+    DAT_1858cfb38 = &#x27;\x01&#x27;;
+  }
+  uVar2 = _DAT_1855e7138;
+  if (*(int *)(_DAT_185606be8 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  uVar2 = FUN_1831656d0(uVar2,0);
+  if (param_3 != (longlong *)0x0) {
+    cVar3 = (**(code **)(*param_3 + 0x2e8))(param_3,uVar2,*(undefined8 *)(*param_3 + 0x2f0));
+    if (cVar3 == &#x27;\0&#x27;) {
+      lVar5 = FUN_1811e1f90(0,0);
+      uVar2 = FUN_182f7e610(_DAT_1855c5420,param_3,0);
+      if (lVar5 != 0) {
+        FUN_1842a5c80(lVar5,uVar2,0);
+        return 0;
+      }
+    }
+    else if ((*(longlong *)(param_1 + 0x80) != 0) &amp;&amp;
+            (lVar5 = FUN_182d0f0c0(*(longlong *)(param_1 + 0x80),param_2,_DAT_1855abe50), lVar5 != 0
+            )) {
+      uVar4 = FUN_181ad9710(lVar5,param_3,_DAT_185604da0);
+      return uVar4;
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  uVar4 = (*pcVar1)();
+  return uVar4;
+}
+
+
+/* MetaUpgradeManager__GetMetaUpgradeLevel | RVA 0xc8e4e0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8
+MetaUpgradeManager__GetMetaUpgradeLevel(longlong param_1,undefined1 param_2,longlong *param_3)
+
+{
+  code *pcVar1;
+  char cVar2;
+  undefined8 uVar3;
+  longlong lVar4;
+  undefined8 uStack_28;
+  undefined8 uStack_20;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  if (DAT_1858cfb39 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855f0c28);
+    FUN_18063fc00(&amp;DAT_1855e7138);
+    FUN_18063fc00(&amp;DAT_185606be8);
+    FUN_18063fc00(&amp;DAT_185616de0);
+    FUN_18063fc00(&amp;DAT_1855c5420);
+    DAT_1858cfb39 = &#x27;\x01&#x27;;
+  }
+  uVar3 = _DAT_1855e7138;
+  if (*(int *)(_DAT_185606be8 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  uVar3 = FUN_1831656d0(uVar3,0);
+  if (param_3 == (longlong *)0x0) {
+LAB_180c8e62e:
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar3 = (*pcVar1)();
+    return uVar3;
+  }
+  cVar2 = (**(code **)(*param_3 + 0x2e8))(param_3,uVar3,*(undefined8 *)(*param_3 + 0x2f0));
+  if (cVar2 == &#x27;\0&#x27;) {
+    lVar4 = FUN_1811e1f90(0,0);
+    uVar3 = FUN_182f7e610(_DAT_1855c5420,param_3,0);
+    if (lVar4 == 0) goto LAB_180c8e62e;
+    FUN_1842a5c80(lVar4,uVar3,0);
+    uVar3 = 1;
+  }
+  else {
+    lVar4 = *(longlong *)(param_1 + 0x88);
+    uStack_28 = 0;
+    uStack_20 = 0;
+    func_0x000180fa2910(&amp;uStack_28,param_2,param_3,_DAT_185616de0);
+    if (lVar4 == 0) {
+      FUN_18063fe80();
+      pcVar1 = (code *)swi(3);
+      uVar3 = (*pcVar1)();
+      return uVar3;
+    }
+    uStack_18 = (undefined4)uStack_28;
+    uStack_14 = uStack_28._4_4_;
+    uStack_10 = (undefined4)uStack_20;
+    uStack_c = uStack_20._4_4_;
+    uVar3 = FUN_182ba75b0(lVar4,&amp;uStack_18,_DAT_1855f0c28);
+  }
+  return uVar3;
+}
+
+
+/* MetaUpgradeManager__GetMetaUpgrade | RVA 0xc8e900 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 MetaUpgradeManager__GetMetaUpgrade(longlong param_1,longlong *param_2)
+
+{
+  code *pcVar1;
+  char cVar2;
+  uint uVar3;
+  undefined8 uVar4;
+  longlong lVar5;
+  
+  if (cRam00000001858cfb3a == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855e2f10);
+    FUN_18063fc00(&amp;DAT_1855e7138);
+    FUN_18063fc00(&amp;DAT_185606be8);
+    FUN_18063fc00(&amp;DAT_1855c5420);
+    cRam00000001858cfb3a = &#x27;\x01&#x27;;
+  }
+  uVar4 = _DAT_1855e7138;
+  if (*(int *)(_DAT_185606be8 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  uVar4 = FUN_1831656d0(uVar4,0);
+  if (param_2 != (longlong *)0x0) {
+    cVar2 = (**(code **)(*param_2 + 0x2e8))(param_2,uVar4,*(undefined8 *)(*param_2 + 0x2f0));
+    if (cVar2 == &#x27;\0&#x27;) {
+      lVar5 = FUN_1811e1f90(0,0);
+      uVar4 = FUN_182f7e610(_DAT_1855c5420,param_2,0);
+      if (lVar5 != 0) {
+        FUN_1842a5c80(lVar5,uVar4,0);
+        return 0;
+      }
+    }
+    else {
+      lVar5 = *(longlong *)(param_1 + 0x68);
+      if (lVar5 != 0) {
+        uVar3 = FUN_182c63d30(lVar5,param_2,
+                              *(undefined8 *)
+                               (*(longlong *)(*(longlong *)(lRam00000001855e2f10 + 0x20) + 0xc0) +
+                               0x108));
+        if ((int)uVar3 &lt; 0) {
+          FUN_18315f790(param_2,0);
+          return 0;
+        }
+        lVar5 = *(longlong *)(lVar5 + 0x18);
+        if (lVar5 == 0) {
+          FUN_18063fe80();
+          pcVar1 = (code *)swi(3);
+          uVar4 = (*pcVar1)();
+          return uVar4;
+        }
+        if (uVar3 &lt; *(uint *)(lVar5 + 0x18)) {
+          return *(undefined8 *)(lVar5 + ((longlong)(int)uVar3 + 2) * 0x18);
+        }
+        FUN_18063fe70();
+        pcVar1 = (code *)swi(3);
+        uVar4 = (*pcVar1)();
+        return uVar4;
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  uVar4 = (*pcVar1)();
+  return uVar4;
+}
+
+
+/* MetaUpgradeManager__GetMetaUpgrades | RVA 0xc8ea70 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 MetaUpgradeManager__GetMetaUpgrades(longlong param_1,undefined1 param_2)
+
+{
+  longlong lVar1;
+  code *pcVar2;
+  longlong *plVar3;
+  longlong lVar4;
+  longlong lVar5;
+  longlong lVar6;
+  undefined8 uVar7;
+  undefined8 uVar8;
+  
+  if (DAT_1858cfb3b == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855abe50);
+    FUN_18063fc00(&amp;DAT_18562b3e8);
+    FUN_18063fc00(&amp;DAT_1855d6560);
+    FUN_18063fc00(&amp;DAT_1855fd8d8);
+    DAT_1858cfb3b = &#x27;\x01&#x27;;
+  }
+  if (*(longlong *)(param_1 + 0x80) == 0) {
+    FUN_18063fe80();
+    pcVar2 = (code *)swi(3);
+    uVar7 = (*pcVar2)();
+    return uVar7;
+  }
+  plVar3 = (longlong *)FUN_182d0f0c0(*(longlong *)(param_1 + 0x80),param_2,_DAT_1855abe50);
+  lVar4 = func_0x00018063fe30(_DAT_1855d6560);
+  FUN_181a56f70(lVar4,param_1,_DAT_1855fd8d8,0);
+  lVar6 = _DAT_18562b3e8;
+  if (*(longlong *)(_DAT_18562b3e8 + 0x38) == 0) {
+    FUN_1805fd940(_DAT_18562b3e8);
+  }
+  if (plVar3 == (longlong *)0x0) {
+    uVar7 = func_0x00018063fc20(0x185618610);
+    uVar7 = FUN_18337a1b0(uVar7,0);
+    FUN_18063fe40(uVar7,lVar6);
+    pcVar2 = (code *)swi(3);
+    uVar7 = (*pcVar2)();
+    return uVar7;
+  }
+  if (lVar4 == 0) {
+    uVar7 = func_0x00018063fc20(0x18560e210);
+    uVar7 = FUN_18337a1b0(uVar7,0);
+    FUN_18063fe40(uVar7,lVar6);
+    pcVar2 = (code *)swi(3);
+    uVar7 = (*pcVar2)();
+    return uVar7;
+  }
+  lVar5 = *(longlong *)(*(longlong *)(lVar6 + 0x38) + 0x10);
+  if ((*(byte *)(lVar5 + 0x135) &amp; 1) == 0) {
+    lVar5 = FUN_1805fd8c0(lVar5);
+  }
+  if ((*(byte *)(*plVar3 + 0x130) &lt; *(byte *)(lVar5 + 0x130)) ||
+     (*(longlong *)(*(longlong *)(*plVar3 + 200) + -8 + (ulonglong)*(byte *)(lVar5 + 0x130) * 8) !=
+      lVar5)) {
+    lVar5 = *(longlong *)(*(longlong *)(lVar6 + 0x38) + 0x28);
+    if ((*(byte *)(lVar5 + 0x135) &amp; 1) == 0) {
+      lVar5 = FUN_1805fd8c0(lVar5);
+    }
+    lVar5 = func_0x00018063f080(plVar3,lVar5);
+    if (lVar5 == 0) {
+      lVar5 = *(longlong *)(*(longlong *)(lVar6 + 0x38) + 0x48);
+      if ((*(byte *)(lVar5 + 0x135) &amp; 1) == 0) {
+        lVar5 = FUN_1805fd8c0(lVar5);
+      }
+      if ((*(byte *)(*plVar3 + 0x130) &lt; *(byte *)(lVar5 + 0x130)) ||
+         (*(longlong *)(*(longlong *)(*plVar3 + 200) + -8 + (ulonglong)*(byte *)(lVar5 + 0x130) * 8)
+          != lVar5)) {
+        lVar5 = *(longlong *)(*(longlong *)(lVar6 + 0x38) + 0x60);
+        if ((*(byte *)(lVar5 + 0x135) &amp; 1) == 0) {
+          lVar5 = FUN_1805fd8c0(lVar5);
+        }
+        uVar8 = func_0x00018063fe30(lVar5);
+        FUN_1827813d0(uVar8,plVar3,0,lVar4,*(undefined8 *)(*(longlong *)(lVar6 + 0x38) + 0x68));
+      }
+      else {
+        lVar5 = *(longlong *)(*(longlong *)(lVar6 + 0x38) + 0x50);
+        if ((*(byte *)(lVar5 + 0x135) &amp; 1) == 0) {
+          lVar5 = FUN_1805fd8c0(lVar5);
+        }
+        uVar8 = func_0x00018063fe30(lVar5);
+        lVar5 = *(longlong *)(*(longlong *)(lVar6 + 0x38) + 0x48);
+        uVar7 = *(undefined8 *)(*(longlong *)(lVar6 + 0x38) + 0x58);
+        if ((*(byte *)(lVar5 + 0x135) &amp; 1) == 0) {
+          lVar5 = FUN_1805fd8c0(lVar5);
+        }
+        if ((*(byte *)(*plVar3 + 0x130) &lt; *(byte *)(lVar5 + 0x130)) ||
+           (*(longlong *)
+             (*(longlong *)(*plVar3 + 200) + -8 + (ulonglong)*(byte *)(lVar5 + 0x130) * 8) != lVar5)
+           ) {
+          FUN_18063f0a0(plVar3,lVar5);
+          pcVar2 = (code *)swi(3);
+          uVar7 = (*pcVar2)();
+          return uVar7;
+        }
+        FUN_1827813d0(uVar8,plVar3,0,lVar4,uVar7);
+      }
+    }
+    else {
+      lVar5 = *(longlong *)(*(longlong *)(lVar6 + 0x38) + 0x30);
+      if ((*(byte *)(lVar5 + 0x135) &amp; 1) == 0) {
+        lVar5 = FUN_1805fd8c0(lVar5);
+      }
+      uVar8 = func_0x00018063fe30(lVar5);
+      lVar5 = *(longlong *)(*(longlong *)(lVar6 + 0x38) + 0x28);
+      uVar7 = *(undefined8 *)(*(longlong *)(lVar6 + 0x38) + 0x38);
+      if ((*(byte *)(lVar5 + 0x135) &amp; 1) == 0) {
+        lVar5 = FUN_1805fd8c0(lVar5);
+      }
+      lVar6 = func_0x00018063f080(plVar3,lVar5);
+      if (lVar6 == 0) {
+        FUN_18063f0a0(plVar3,lVar5);
+        pcVar2 = (code *)swi(3);
+        uVar7 = (*pcVar2)();
+        return uVar7;
+      }
+      FUN_1827813d0(uVar8,lVar6,0,lVar4,uVar7);
+    }
+    return uVar8;
+  }
+  lVar5 = *(longlong *)(*(longlong *)(lVar6 + 0x38) + 0x10);
+  if ((*(byte *)(lVar5 + 0x135) &amp; 1) == 0) {
+    lVar5 = FUN_1805fd8c0(lVar5);
+  }
+  if ((*(byte *)(*plVar3 + 0x130) &lt; *(byte *)(lVar5 + 0x130)) ||
+     (*(longlong *)(*(longlong *)(*plVar3 + 200) + -8 + (ulonglong)*(byte *)(lVar5 + 0x130) * 8) !=
+      lVar5)) {
+    FUN_18063f0a0(plVar3,lVar5);
+    pcVar2 = (code *)swi(3);
+    uVar7 = (*pcVar2)();
+    return uVar7;
+  }
+  lVar5 = *(longlong *)(*(longlong *)(lVar6 + 0x38) + 0x10);
+  if ((*(byte *)(lVar5 + 0x135) &amp; 1) == 0) {
+    lVar5 = FUN_1805fd8c0(lVar5);
+  }
+  lVar1 = *plVar3;
+  if ((*(byte *)(lVar1 + 0x130) &lt; *(byte *)(lVar5 + 0x130)) ||
+     (*(longlong *)(*(longlong *)(lVar1 + 200) + -8 + (ulonglong)*(byte *)(lVar5 + 0x130) * 8) !=
+      lVar5)) {
+    FUN_18063f0a0(plVar3,lVar5);
+    pcVar2 = (code *)swi(3);
+    uVar7 = (*pcVar2)();
+    return uVar7;
+  }
+  lVar6 = func_0x00018063f930(*(undefined8 *)
+                               (lVar1 + ((ulonglong)
+                                         *(ushort *)
+                                          (*(longlong *)(*(longlong *)(lVar6 + 0x38) + 0x18) + 0x50)
+                                        + 0x14) * 0x10));
+                    /* WARNING: Could not recover jumptable at 0x0001815e4b23. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  uVar7 = (**(code **)(lVar6 + 8))(plVar3,lVar4,lVar6,*(code **)(lVar6 + 8));
+  return uVar7;
+}
+
+
+/* MetaUpgradeManager__GetMetaUpgrades | RVA 0xc8ea20 */
+
+void MetaUpgradeManager__GetMetaUpgrades(longlong param_1)
+
+{
+  uint uVar1;
+  longlong lVar2;
+  longlong lVar3;
+  longlong lVar4;
+  code *pcVar5;
+  longlong lVar6;
+  char cVar7;
+  longlong lVar8;
+  undefined8 uVar9;
+  longlong lVar10;
+  longlong unaff_RSI;
+  longlong unaff_R14;
+  undefined8 uStack_60;
+  undefined8 *puStack_58;
+  undefined8 uStack_50;
+  undefined8 uStack_48;
+  undefined8 *puStack_40;
+  undefined8 uStack_38;
+  undefined *puStack_30;
+  
+  if (cRam00000001858cfb3c == &#x27;\0&#x27;) {
+    puStack_30 = &amp;UNK_180c8ea3e;
+    FUN_18063fc00(0x1855f12c0);
+    cRam00000001858cfb3c = &#x27;\x01&#x27;;
+  }
+  lVar6 = lRam00000001855f12c0;
+  lVar2 = *(longlong *)(param_1 + 0x60);
+  if (lVar2 == 0) {
+    puStack_30 = &amp;UNK_180c8ea64;
+    FUN_18063fe80();
+    pcVar5 = (code *)swi(3);
+    (*pcVar5)();
+    return;
+  }
+  if (cRam00000001858d7979 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x18562ed28);
+    FUN_18063fc00(0x18562ee28);
+    FUN_18063fc00(0x18562ef28);
+    FUN_18063fc00(0x185614ed8);
+    cRam00000001858d7979 = &#x27;\x01&#x27;;
+  }
+  uStack_48 = 0;
+  puStack_40 = (undefined8 *)0x0;
+  uStack_38 = 0;
+  if (*(longlong *)(lVar2 + 0x20) == 0) {
+    lVar8 = *(longlong *)(*(longlong *)(*(longlong *)(lVar6 + 0x20) + 0xc0) + 8);
+    if ((*(byte *)(lVar8 + 0x135) &amp; 1) == 0) {
+      lVar8 = FUN_1805fd8c0(lVar8);
+    }
+    uVar9 = func_0x00018063fe30(lVar8);
+    FUN_181a3ece0(uVar9,*(undefined8 *)(*(longlong *)(*(longlong *)(lVar6 + 0x20) + 0xc0) + 0x10));
+    *(undefined8 *)(lVar2 + 0x20) = uVar9;
+    func_0x00018063f060(lVar2 + 0x20,uVar9);
+    if (*(longlong *)(lVar2 + 0x18) == 0) goto code_r0x000181a67193;
+    FUN_181c0a8f0(&amp;uStack_60,*(longlong *)(lVar2 + 0x18),uRam0000000185614ed8);
+    uStack_48 = uStack_60;
+    puStack_40 = puStack_58;
+    uStack_38 = uStack_50;
+    uStack_60 = 0;
+    puStack_58 = &amp;uStack_48;
+    while( true ) {
+      cVar7 = FUN_182daab80(&amp;uStack_48,uRam000000018562ee28);
+      uVar9 = uStack_38;
+      if (cVar7 == &#x27;\0&#x27;) break;
+      lVar8 = *(longlong *)(lVar2 + 0x20);
+      if (lVar8 == 0) goto code_r0x000181a671af;
+      lVar10 = *(longlong *)(*(longlong *)(lVar6 + 0x20) + 0xc0);
+      lVar3 = *(longlong *)(lVar10 + 0x20);
+      unaff_R14 = *(longlong *)(lVar10 + 0x18);
+      if ((*(byte *)(unaff_R14 + 0x135) &amp; 1) == 0) {
+        unaff_R14 = FUN_1805fd8c0(unaff_R14);
+      }
+      lVar10 = *(longlong *)(*(longlong *)(*(longlong *)(lVar6 + 0x20) + 0xc0) + 0x18);
+      if ((*(byte *)(lVar10 + 0x135) &amp; 1) == 0) {
+        FUN_1805fd8c0(lVar10);
+      }
+      unaff_RSI = func_0x00018063f080(uVar9);
+      if (unaff_RSI == 0) {
+        lVar10 = 0;
+      }
+      else {
+        lVar10 = func_0x00018063f080(unaff_RSI,unaff_R14);
+        if (lVar10 == 0) goto code_r0x000181a671a4;
+      }
+      *(int *)(lVar8 + 0x1c) = *(int *)(lVar8 + 0x1c) + 1;
+      lVar4 = *(longlong *)(lVar8 + 0x10);
+      uVar1 = *(uint *)(lVar8 + 0x18);
+      if (lVar4 == 0) goto code_r0x000181a6719f;
+      if (uVar1 &lt; *(uint *)(lVar4 + 0x18)) {
+        *(uint *)(lVar8 + 0x18) = uVar1 + 1;
+        if (*(uint *)(lVar4 + 0x18) &lt;= uVar1) goto code_r0x000181a67199;
+        *(longlong *)(lVar4 + 0x20 + (longlong)(int)uVar1 * 8) = lVar10;
+        func_0x00018063f060(lVar4 + 0x20 + (longlong)(int)uVar1 * 8);
+      }
+      else {
+        FUN_181cb4c90(lVar8,lVar10,
+                      *(undefined8 *)(*(longlong *)(*(longlong *)(lVar3 + 0x20) + 0xc0) + 0x70));
+      }
+    }
+    BasicCompanionAbility__InitializeBehaviour(&amp;uStack_48,uRam000000018562ed28);
+  }
+  if (*(longlong *)(lVar2 + 0x20) != 0) {
+    FUN_181c07bb0(*(longlong *)(lVar2 + 0x20),
+                  *(undefined8 *)(*(longlong *)(*(longlong *)(lVar6 + 0x20) + 0xc0) + 0x28));
+    return;
+  }
+code_r0x000181a67193:
+  FUN_18063fe80();
+code_r0x000181a67199:
+  FUN_18063fe70();
+code_r0x000181a6719f:
+  FUN_18063fe80();
+code_r0x000181a671a4:
+  FUN_18063f0a0(unaff_RSI,unaff_R14);
+code_r0x000181a671af:
+  FUN_18063fe80();
+  FUN_18060c1b0();
+  pcVar5 = (code *)swi(3);
+  (*pcVar5)();
+  return;
+}
+
+
+/* MetaUpgradeManager__Awake | RVA 0xc8e280 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void MetaUpgradeManager__Awake(longlong param_1)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  int iVar3;
+  longlong lVar4;
+  longlong lVar5;
+  longlong lVar6;
+  longlong lVar7;
+  undefined8 uVar8;
+  int iVar9;
+  bool bVar10;
+  
+  if (cRam00000001858cfb3d == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185615f68);
+    FUN_18063fc00(&amp;DAT_18561a268);
+    FUN_18063fc00(0x1855e2e10);
+    FUN_18063fc00(0x1855e2c18);
+    FUN_18063fc00(0x18561dad0);
+    FUN_18063fc00(0x1855f12c0);
+    FUN_18063fc00(0x1855fd9d8);
+    FUN_18063fc00(0x1855fdad8);
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(0x185620a98);
+    FUN_18063fc00(0x185620088);
+    FUN_18063fc00(0x185620188);
+    cRam00000001858cfb3d = &#x27;\x01&#x27;;
+  }
+  FUN_1816ac520(param_1,uRam0000000185620a98);
+  if (*(longlong *)(param_1 + 0x60) != 0) {
+    lVar6 = FUN_181a66f00(*(longlong *)(param_1 + 0x60),uRam00000001855f12c0);
+    iVar9 = 0;
+    if (lVar6 != 0) {
+      while( true ) {
+        iVar3 = FUN_182091ab0(lVar6,uRam0000000185620088);
+        if (iVar3 &lt;= iVar9) break;
+        lVar7 = FUN_182083de0(lVar6,iVar9,uRam0000000185620188);
+        if (lVar7 == 0) goto code_r0x000180c8e4cb;
+        uVar8 = func_0x00018319dae0(lVar7,0);
+        lVar7 = *(longlong *)(param_1 + 0x68);
+        uVar2 = FUN_182083de0(lVar6,iVar9,uRam0000000185620188);
+        if (lVar7 == 0) goto code_r0x000180c8e4cb;
+        FUN_182c98ab0(lVar7,uVar8,uVar2,uRam00000001855e2e10);
+        if (*(longlong *)(param_1 + 0x70) == 0) goto code_r0x000180c8e4cb;
+        FUN_182c06a10(*(longlong *)(param_1 + 0x70),iVar9,uVar8,uRam000000018561dad0);
+        if (*(longlong *)(param_1 + 0x78) == 0) goto code_r0x000180c8e4cb;
+        FUN_182ca96d0(*(longlong *)(param_1 + 0x78),uVar8,iVar9);
+        iVar9 = iVar9 + 1;
+      }
+      lVar6 = FUN_1816abce0(param_1,_DAT_185618898);
+      uVar8 = func_0x00018063fe30(uRam0000000185615f68);
+      FUN_182b18c40(uVar8,param_1,uRam00000001855fd9d8,0);
+      if (lVar6 != 0) {
+        FUN_180b4bcf0(lVar6,uVar8,0);
+        uVar8 = func_0x00018063fe30(_DAT_18561a268);
+        FUN_1811b09f0(uVar8,param_1,uRam00000001855fdad8,0);
+        if (DAT_1858cf0aa == &#x27;\0&#x27;) {
+          FUN_18063fc00(&amp;DAT_18561a268);
+          DAT_1858cf0aa = &#x27;\x01&#x27;;
+        }
+        lVar7 = *(longlong *)(lVar6 + 0x1e0);
+        do {
+          lVar4 = FUN_183193f40(lVar7,uVar8,0);
+          uVar2 = _DAT_18561a268;
+          lVar5 = 0;
+          if (lVar4 != 0) {
+            lVar5 = func_0x00018063f080(lVar4,_DAT_18561a268);
+            if (lVar5 == 0) {
+              FUN_18063f0a0(lVar4,uVar2);
+              pcVar1 = (code *)swi(3);
+              (*pcVar1)();
+              return;
+            }
+          }
+          lVar5 = FUN_18066d030(lVar6 + 0x1e0,lVar5);
+          bVar10 = lVar5 != lVar7;
+          lVar7 = lVar5;
+        } while (bVar10);
+        return;
+      }
+    }
+  }
+code_r0x000180c8e4cb:
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+
+/* MetaUpgradeManager__OnPlayerJoinedServer | RVA 0xc8f5c0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void MetaUpgradeManager__OnPlayerJoinedServer(longlong param_1,undefined1 param_2)
+
+{
+  undefined4 uVar1;
+  longlong lVar2;
+  code *pcVar3;
+  char cVar4;
+  undefined1 uVar5;
+  int iVar6;
+  undefined4 uVar7;
+  longlong lVar8;
+  undefined8 uVar9;
+  undefined8 uVar10;
+  longlong lVar11;
+  longlong lVar12;
+  undefined8 *puVar13;
+  uint uVar14;
+  int iVar15;
+  undefined4 *puVar16;
+  undefined4 *puStack_a8;
+  undefined4 uStack_a0;
+  undefined4 uStack_9c;
+  undefined8 uStack_98;
+  undefined8 uStack_88;
+  undefined8 uStack_80;
+  undefined8 uStack_78;
+  undefined4 *puStack_68;
+  undefined8 uStack_60;
+  undefined1 auStack_58 [32];
+  
+  if (cRam00000001858cfb3e == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x18561d9d0);
+    FUN_18063fc00(&amp;DAT_1855f0c28);
+    FUN_18063fc00(&amp;DAT_1855abe50);
+    FUN_18063fc00(0x1855abf50);
+    FUN_18063fc00(0x1856156e8);
+    FUN_18063fc00(0x1856163e8);
+    FUN_18063fc00(0x1856189e8);
+    FUN_18063fc00(0x18562b2e8);
+    FUN_18063fc00(0x185633ce0);
+    FUN_18063fc00(0x185597da0);
+    FUN_18063fc00(0x1855d6358);
+    FUN_18063fc00(0x1855d1d48);
+    FUN_18063fc00(&amp;DAT_1855ca3c0);
+    FUN_18063fc00(0x1855c2fb0);
+    FUN_18063fc00(0x1855c2100);
+    FUN_18063fc00(0x1855c2200);
+    FUN_18063fc00(0x18560c020);
+    FUN_18063fc00(&amp;DAT_185616de0);
+    cRam00000001858cfb3e = &#x27;\x01&#x27;;
+  }
+  uStack_88 = 0;
+  uStack_80 = 0;
+  uStack_78 = 0;
+  lVar8 = func_0x00018063fe30(uRam000000018560c020);
+  BasicCompanionAbility__InitializeBehaviour(lVar8,0);
+  if (lVar8 == 0) {
+code_r0x000180c8fae9:
+    FUN_18063fe80();
+    pcVar3 = (code *)swi(3);
+    (*pcVar3)();
+    return;
+  }
+  *(undefined1 *)(lVar8 + 0x10) = param_2;
+  *(longlong *)(lVar8 + 0x18) = param_1;
+  func_0x00018063f060(lVar8 + 0x18,param_1);
+  cVar4 = func_0x00018121d280(param_1,0);
+  if (cVar4 != &#x27;\0&#x27;) {
+    if (*(longlong *)(param_1 + 0x80) == 0) goto code_r0x000180c8fae9;
+    uVar9 = FUN_182b76f70(*(longlong *)(param_1 + 0x80),uRam00000001855abf50);
+    uVar10 = func_0x00018063fe30(uRam00000001855d1d48);
+    FUN_181a5acc0(uVar10,lVar8,uRam00000001855c2100,0);
+    uVar9 = FUN_1815edef0(uVar9,uVar10,uRam0000000185597da0);
+    iVar15 = 0;
+    iVar6 = FUN_1815d4030(uVar9,uRam00000001856163e8);
+    if (0 &lt; iVar6) {
+      do {
+        lVar11 = *(longlong *)(param_1 + 0x80);
+        uVar5 = FUN_1815d65a0(uVar9,iVar15,uRam00000001856189e8);
+        if (lVar11 == 0) goto code_r0x000180c8fae9;
+        uVar10 = FUN_182d0f0c0(lVar11,uVar5,_DAT_1855abe50);
+        lVar11 = *(longlong *)(lVar8 + 0x20);
+        if (lVar11 == 0) {
+          lVar11 = func_0x00018063fe30(uRam00000001855d6358);
+          FUN_181a5c6d0(lVar11,lVar8,uRam00000001855c2200,0);
+          *(longlong *)(lVar8 + 0x20) = lVar11;
+          func_0x00018063f060(lVar8 + 0x20,lVar11);
+        }
+        uVar10 = FUN_1815e49f0(uVar10,lVar11,uRam000000018562b2e8);
+        lVar11 = FUN_1815ea2c0(uVar10,uRam0000000185633ce0);
+        uVar7 = FUN_1815d4030(lVar11,uRam00000001856156e8);
+        lVar12 = func_0x00018063f0e0(_DAT_1855ca3c0,uVar7);
+        puStack_a8 = (undefined4 *)(lVar12 + 0x20);
+        uVar14 = 0;
+        if (lVar12 == 0) goto code_r0x000180c8fae9;
+        for (; puVar16 = puStack_a8, (int)uVar14 &lt; *(int *)(lVar12 + 0x18); uVar14 = uVar14 + 1) {
+          lVar2 = *(longlong *)(param_1 + 0x88);
+          uVar5 = FUN_1815d65a0(uVar9,iVar15,uRam00000001856189e8);
+          if (lVar11 == 0) goto code_r0x000180c8fadd;
+          if (*(uint *)(lVar11 + 0x18) &lt;= uVar14) {
+code_r0x000180c8fad7:
+            FUN_18063fe70();
+            pcVar3 = (code *)swi(3);
+            (*pcVar3)();
+            return;
+          }
+          if (*(longlong *)(param_1 + 0x70) == 0) {
+code_r0x000180c8fadd:
+            FUN_18063fe80();
+            pcVar3 = (code *)swi(3);
+            (*pcVar3)();
+            return;
+          }
+          uVar10 = FUN_182c068b0(*(longlong *)(param_1 + 0x70),
+                                 *(undefined4 *)((longlong)puStack_a8 + (lVar11 - lVar12)),
+                                 uRam000000018561d9d0);
+          puStack_68 = (undefined4 *)0x0;
+          uStack_60 = 0;
+          func_0x000180fa2910(&amp;puStack_68,uVar5,uVar10);
+          if (lVar2 == 0) goto code_r0x000180c8fadd;
+          puStack_a8 = puStack_68;
+          uStack_a0 = (undefined4)uStack_60;
+          uStack_9c = uStack_60._4_4_;
+          uVar7 = FUN_182ba75b0(lVar2,&amp;puStack_a8,_DAT_1855f0c28);
+          if (*(uint *)(lVar12 + 0x18) &lt;= uVar14) goto code_r0x000180c8fad7;
+          *puVar16 = uVar7;
+          puStack_a8 = puVar16 + 1;
+        }
+        puVar16 = (undefined4 *)(lVar12 + 0x20);
+        uVar14 = 0;
+        if (lVar11 == 0) goto code_r0x000180c8fae9;
+        for (; (int)uVar14 &lt; *(int *)(lVar11 + 0x18); uVar14 = uVar14 + 1) {
+          uVar5 = FUN_1815d65a0(uVar9,iVar15,uRam00000001856189e8);
+          if ((*(uint *)(lVar11 + 0x18) &lt;= uVar14) ||
+             (uVar7 = *(undefined4 *)((longlong)puVar16 + (lVar11 - lVar12)),
+             *(uint *)(lVar12 + 0x18) &lt;= uVar14)) {
+            FUN_18063fe70();
+            pcVar3 = (code *)swi(3);
+            (*pcVar3)();
+            return;
+          }
+          uVar1 = *puVar16;
+          if (*(int *)(lRam00000001855c2fb0 + 0xe0) == 0) {
+            func_0x0001806052a0(lRam00000001855c2fb0);
+          }
+          puVar13 = *(undefined8 **)(lRam00000001855c2fb0 + 0xb8);
+          uStack_88 = *puVar13;
+          uStack_80 = puVar13[1];
+          uStack_78 = puVar13[2];
+          puVar13 = (undefined8 *)
+                    FUN_1842a79c0(auStack_58,&amp;uStack_88,*(undefined1 *)(lVar8 + 0x10),0);
+          puStack_a8 = (undefined4 *)*puVar13;
+          uStack_a0 = *(undefined4 *)(puVar13 + 1);
+          uStack_9c = *(undefined4 *)((longlong)puVar13 + 0xc);
+          uStack_98 = puVar13[2];
+          MetaUpgradeManager__SyncOnPlayerJoinedServer(param_1,uVar5,uVar7,uVar1,&amp;puStack_a8,0);
+          puVar16 = puVar16 + 1;
+        }
+        iVar15 = iVar15 + 1;
+        iVar6 = FUN_1815d4030(uVar9,uRam00000001856163e8);
+      } while (iVar15 &lt; iVar6);
+    }
+  }
+  return;
+}
+
+
+/* MetaUpgradeManager__AddMetaUpgradeInternal | RVA 0xc8da20 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined4
+MetaUpgradeManager__AddMetaUpgradeInternal
+          (longlong param_1,undefined1 param_2,undefined8 param_3,int param_4,char param_5)
+
+{
+  longlong lVar1;
+  code *pcVar2;
+  undefined8 uVar3;
+  char cVar4;
+  int iVar5;
+  undefined4 uVar6;
+  longlong *plVar7;
+  longlong lVar8;
+  undefined8 uStack_28;
+  undefined8 uStack_20;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  if (cRam00000001858cfb3f == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855e2f10);
+    FUN_18063fc00(&amp;DAT_1855f0c28);
+    FUN_18063fc00(&amp;DAT_1855abe50);
+    FUN_18063fc00(&amp;DAT_1855f0e20);
+    FUN_18063fc00(&amp;DAT_185604ca0);
+    FUN_18063fc00(&amp;DAT_1855c83f8);
+    FUN_18063fc00(&amp;DAT_185616de0);
+    cRam00000001858cfb3f = &#x27;\x01&#x27;;
+  }
+  cVar4 = MetaUpgradeManager__HasMetaUpgrade(param_1,param_2,param_3,0);
+  if (cVar4 != &#x27;\0&#x27;) {
+    return 0;
+  }
+  if (param_5 == &#x27;\0&#x27;) {
+    if ((*(longlong *)(param_1 + 0x68) == 0) ||
+       (plVar7 = (longlong *)
+                 FUN_182ca9550(*(longlong *)(param_1 + 0x68),param_3,uRam00000001855e2f10),
+       plVar7 == (longlong *)0x0)) goto code_r0x000180c8de7a;
+    cVar4 = (**(code **)(*plVar7 + 0x288))
+                      (plVar7,param_2,param_1,param_4,1,*(undefined8 *)(*plVar7 + 0x290));
+    if (cVar4 == &#x27;\0&#x27;) {
+      return 0;
+    }
+  }
+  if ((*(longlong *)(param_1 + 0x80) == 0) ||
+     (lVar8 = FUN_182d0f0c0(*(longlong *)(param_1 + 0x80),param_2,_DAT_1855abe50), lVar8 == 0)) {
+code_r0x000180c8de80:
+    FUN_18063fe80();
+    pcVar2 = (code *)swi(3);
+    uVar6 = (*pcVar2)();
+    return uVar6;
+  }
+  func_0x000181ad61a0(lVar8,param_3,_DAT_185604ca0);
+  lVar8 = *(longlong *)(param_1 + 0x88);
+  uStack_28 = 0;
+  uStack_20 = 0;
+  func_0x000180fa2910(&amp;uStack_28,param_2,param_3,_DAT_185616de0);
+  if ((*(longlong *)(param_1 + 0x68) == 0) ||
+     (plVar7 = (longlong *)FUN_182ca9550(*(longlong *)(param_1 + 0x68),param_3,uRam00000001855e2f10)
+     , plVar7 == (longlong *)0x0)) goto code_r0x000180c8de80;
+  iVar5 = (**(code **)(*plVar7 + 0x218))(plVar7,*(undefined8 *)(*plVar7 + 0x220));
+  if (param_4 &lt; 1) {
+    param_4 = 1;
+  }
+  else if (iVar5 &lt; param_4) {
+    param_4 = iVar5;
+  }
+  if (lVar8 == 0) goto code_r0x000180c8de80;
+  uStack_18 = (undefined4)uStack_28;
+  uStack_14 = uStack_28._4_4_;
+  uStack_10 = (undefined4)uStack_20;
+  uStack_c = uStack_20._4_4_;
+  FUN_182ba7950(lVar8,&amp;uStack_18,param_4,_DAT_1855f0e20);
+  cVar4 = func_0x000183029600(param_1,0);
+  if (cVar4 != &#x27;\0&#x27;) {
+    if (*(longlong *)(param_1 + 0x30) == 0) goto code_r0x000180c8de7a;
+    cVar4 = func_0x000180cd63c0(param_2,*(undefined1 *)(*(longlong *)(param_1 + 0x30) + 0x68),0);
+    if (cVar4 == &#x27;\0&#x27;) goto code_r0x000180c8dd88;
+    uVar3 = MetaUpgradeManager__GetMetaUpgrade(param_1,param_3,0);
+    uVar3 = MetaUpgradeManager__GetMetaUpgradeSaveId(param_1,uVar3,0);
+    if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+      func_0x0001806052a0();
+    }
+    cVar4 = FUN_180d0b740(uVar3,0);
+    if (cVar4 == &#x27;\0&#x27;) {
+code_r0x000180c8dcb5:
+      if ((*(longlong *)(param_1 + 0x68) == 0) ||
+         (plVar7 = (longlong *)
+                   FUN_182ca9550(*(longlong *)(param_1 + 0x68),param_3,uRam00000001855e2f10),
+         plVar7 == (longlong *)0x0)) goto code_r0x000180c8de7a;
+      (**(code **)(*plVar7 + 0x238))(plVar7,param_2,param_1,*(undefined8 *)(*plVar7 + 0x240));
+    }
+    else {
+      uVar3 = MetaUpgradeManager__GetMetaUpgrade(param_1,param_3,0);
+      uVar3 = MetaUpgradeManager__GetMetaUpgradeSaveId(param_1,uVar3,0);
+      if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+        func_0x0001806052a0();
+      }
+      iVar5 = FUN_180d0b290(uVar3,0);
+      if (iVar5 == 0) goto code_r0x000180c8dcb5;
+    }
+    uVar3 = MetaUpgradeManager__GetMetaUpgrade(param_1,param_3,0);
+    uVar3 = MetaUpgradeManager__GetMetaUpgradeSaveId(param_1,uVar3,0);
+    lVar8 = *(longlong *)(param_1 + 0x88);
+    uStack_28 = 0;
+    uStack_20 = 0;
+    func_0x000180fa2910(&amp;uStack_28,param_2,param_3,_DAT_185616de0);
+    if (lVar8 == 0) {
+      FUN_18063fe80();
+      pcVar2 = (code *)swi(3);
+      uVar6 = (*pcVar2)();
+      return uVar6;
+    }
+    uStack_18 = (undefined4)uStack_28;
+    uStack_14 = uStack_28._4_4_;
+    uStack_10 = (undefined4)uStack_20;
+    uStack_c = uStack_20._4_4_;
+    uVar6 = FUN_182ba75b0(lVar8,&amp;uStack_18,_DAT_1855f0c28);
+    if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+      func_0x0001806052a0();
+    }
+    FUN_180d0bb10(uVar3,uVar6,0);
+  }
+code_r0x000180c8dd88:
+  if ((*(longlong *)(param_1 + 0x68) != 0) &amp;&amp;
+     (plVar7 = (longlong *)FUN_182ca9550(*(longlong *)(param_1 + 0x68),param_3,uRam00000001855e2f10)
+     , plVar7 != (longlong *)0x0)) {
+    (**(code **)(*plVar7 + 0x248))(plVar7,param_2,param_1,*(undefined8 *)(*plVar7 + 0x250));
+    lVar8 = *(longlong *)(param_1 + 0x98);
+    if (lVar8 != 0) {
+      uVar3 = MetaUpgradeManager__GetMetaUpgrade(param_1,param_3,0);
+      lVar1 = *(longlong *)(param_1 + 0x88);
+      uStack_28 = 0;
+      uStack_20 = 0;
+      func_0x000180fa2910(&amp;uStack_28,param_2,param_3,_DAT_185616de0);
+      if (lVar1 == 0) {
+        FUN_18063fe80();
+        pcVar2 = (code *)swi(3);
+        uVar6 = (*pcVar2)();
+        return uVar6;
+      }
+      uStack_18 = (undefined4)uStack_28;
+      uStack_14 = uStack_28._4_4_;
+      uStack_10 = (undefined4)uStack_20;
+      uStack_c = uStack_20._4_4_;
+      uVar6 = FUN_182ba75b0(lVar1,&amp;uStack_18,_DAT_1855f0c28);
+      (**(code **)(lVar8 + 0x18))
+                (*(undefined8 *)(lVar8 + 0x40),param_2,uVar3,uVar6,*(undefined8 *)(lVar8 + 0x28));
+    }
+    return 1;
+  }
+code_r0x000180c8de7a:
+  FUN_18063fe80();
+  pcVar2 = (code *)swi(3);
+  uVar6 = (*pcVar2)();
+  return uVar6;
+}
+
+
+/* MetaUpgradeManager__RemoveMetaUpgradeInternal | RVA 0xc8ff20 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined4
+MetaUpgradeManager__RemoveMetaUpgradeInternal
+          (longlong param_1,undefined1 param_2,undefined8 param_3)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  char cVar3;
+  undefined4 uVar4;
+  longlong lVar5;
+  longlong *plVar6;
+  undefined8 uStack_38;
+  undefined8 uStack_30;
+  undefined8 uStack_28;
+  undefined8 uStack_20;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  if (cRam00000001858cfb40 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855f0b30);
+    FUN_18063fc00(0x1855e2f10);
+    FUN_18063fc00(&amp;DAT_1855f0c28);
+    FUN_18063fc00(&amp;DAT_1855abe50);
+    FUN_18063fc00(&amp;DAT_185604fa0);
+    FUN_18063fc00(&amp;DAT_1855c83f8);
+    FUN_18063fc00(&amp;DAT_185616de0);
+    cRam00000001858cfb40 = &#x27;\x01&#x27;;
+  }
+  cVar3 = MetaUpgradeManager__HasMetaUpgrade(param_1,param_2,param_3,0);
+  if (cVar3 == &#x27;\0&#x27;) {
+    return 0;
+  }
+  if (*(longlong *)(param_1 + 0x80) == 0) {
+code_r0x000180c901cf:
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    uVar4 = (*pcVar1)();
+    return uVar4;
+  }
+  lVar5 = FUN_182d0f0c0(*(longlong *)(param_1 + 0x80),param_2,_DAT_1855abe50);
+  if (lVar5 == 0) goto code_r0x000180c901cf;
+  FUN_181ae8cd0(lVar5,param_3,_DAT_185604fa0);
+  lVar5 = *(longlong *)(param_1 + 0x88);
+  uStack_38 = 0;
+  uStack_30 = 0;
+  func_0x000180fa2910(&amp;uStack_38,param_2,param_3,_DAT_185616de0);
+  if (lVar5 == 0) goto code_r0x000180c901cf;
+  uStack_18 = (undefined4)uStack_38;
+  uStack_14 = uStack_38._4_4_;
+  uStack_10 = (undefined4)uStack_30;
+  uStack_c = uStack_30._4_4_;
+  uVar4 = FUN_182ba75b0(lVar5,&amp;uStack_18,_DAT_1855f0c28);
+  lVar5 = *(longlong *)(param_1 + 0x88);
+  uStack_28 = 0;
+  uStack_20 = 0;
+  func_0x000180fa2910(&amp;uStack_28,param_2,param_3,_DAT_185616de0);
+  if (lVar5 == 0) goto code_r0x000180c901cf;
+  uStack_18 = (undefined4)uStack_28;
+  uStack_14 = uStack_28._4_4_;
+  uStack_10 = (undefined4)uStack_20;
+  uStack_c = uStack_20._4_4_;
+  FUN_182b9aa70(lVar5,&amp;uStack_18,_DAT_1855f0b30);
+  cVar3 = func_0x000183029600(param_1,0);
+  if (cVar3 != &#x27;\0&#x27;) {
+    if (*(longlong *)(param_1 + 0x30) == 0) goto DAT_180c901c9;
+    cVar3 = func_0x000180cd63c0(param_2,*(undefined1 *)(*(longlong *)(param_1 + 0x30) + 0x68),0);
+    if (cVar3 != &#x27;\0&#x27;) {
+      uVar2 = MetaUpgradeManager__GetMetaUpgrade(param_1,param_3,0);
+      uVar2 = MetaUpgradeManager__GetMetaUpgradeSaveId(param_1,uVar2,0);
+      if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+        func_0x0001806052a0();
+      }
+      FUN_180d0bb10(uVar2,0,0);
+    }
+  }
+  if (*(longlong *)(param_1 + 0x68) != 0) {
+    plVar6 = (longlong *)FUN_182ca9550(*(longlong *)(param_1 + 0x68),param_3,uRam00000001855e2f10);
+    if (plVar6 != (longlong *)0x0) {
+      (**(code **)(*plVar6 + 600))(plVar6,param_2,param_1,*(undefined8 *)(*plVar6 + 0x260));
+      lVar5 = *(longlong *)(param_1 + 0xa0);
+      if (lVar5 != 0) {
+        uVar2 = MetaUpgradeManager__GetMetaUpgrade(param_1,param_3,0);
+        (**(code **)(lVar5 + 0x18))
+                  (*(undefined8 *)(lVar5 + 0x40),param_2,uVar2,uVar4,*(undefined8 *)(lVar5 + 0x28));
+      }
+      if (*(char *)(param_1 + 0x90) == &#x27;\0&#x27;) {
+        MetaUpgradeManager__RemoveInvalidMetaUpgrades(param_1,param_2,0);
+      }
+      return 1;
+    }
+  }
+DAT_180c901c9:
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  uVar4 = (*pcVar1)();
+  return uVar4;
+}
+
+
+/* MetaUpgradeManager__RemoveInvalidMetaUpgrades | RVA 0xc8fde0 */
+
+void MetaUpgradeManager__RemoveInvalidMetaUpgrades(undefined8 param_1,undefined1 param_2)
+
+{
+  longlong lVar1;
+  code *pcVar2;
+  char cVar3;
+  undefined4 uVar4;
+  undefined8 uVar5;
+  longlong lVar6;
+  longlong *plVar7;
+  uint uVar8;
+  
+  if (cRam00000001858cfb41 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1856348e0);
+    cRam00000001858cfb41 = &#x27;\x01&#x27;;
+  }
+  uVar5 = MetaUpgradeManager__GetMetaUpgrades(param_1,param_2,0);
+  lVar6 = FUN_1815ea8f0(uVar5,uRam00000001856348e0);
+  uVar8 = 0;
+  if (lVar6 == 0) {
+code_r0x000180c8ff0d:
+    FUN_18063fe80();
+    pcVar2 = (code *)swi(3);
+    (*pcVar2)();
+    return;
+  }
+  plVar7 = (longlong *)(lVar6 + 0x20);
+  do {
+    if (*(int *)(lVar6 + 0x18) &lt;= (int)uVar8) {
+      return;
+    }
+    if (*(uint *)(lVar6 + 0x18) &lt;= uVar8) {
+code_r0x000180c8ff07:
+      FUN_18063fe70();
+      pcVar2 = (code *)swi(3);
+      (*pcVar2)();
+      return;
+    }
+    if (*plVar7 == 0) goto code_r0x000180c8ff0d;
+    uVar5 = func_0x00018319dae0(*plVar7,0);
+    cVar3 = MetaUpgradeManager__HasMetaUpgrade(param_1,param_2,uVar5,0);
+    if (cVar3 != &#x27;\0&#x27;) {
+      if (*(uint *)(lVar6 + 0x18) &lt;= uVar8) goto code_r0x000180c8ff07;
+      lVar1 = *plVar7;
+      uVar4 = MetaUpgradeManager__GetMetaUpgradeLevel(param_1,param_2,uVar5,0);
+      if (lVar1 == 0) goto code_r0x000180c8ff0d;
+      cVar3 = FUN_18002f4b0(0x15,lVar1,param_2,param_1,uVar4,0);
+      if (cVar3 == &#x27;\0&#x27;) {
+        MetaUpgradeManager__RemoveMetaUpgradeInternal(param_1,param_2,uVar5);
+      }
+    }
+    uVar8 = uVar8 + 1;
+    plVar7 = plVar7 + 1;
+  } while( true );
+}
+
+
+/* MetaUpgradeManager__GetMetaUpgradeSaveId | RVA 0xc8e640 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void MetaUpgradeManager__GetMetaUpgradeSaveId(undefined8 param_1,longlong *param_2)
+
+{
+  code *pcVar1;
+  longlong *plVar2;
+  longlong lVar3;
+  longlong lVar4;
+  longlong *plVar5;
+  undefined8 uVar6;
+  undefined4 auStackX_20 [2];
+  
+  if (cRam00000001858cfb42 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185618670);
+    FUN_18063fc00(&amp;DAT_1855cdda8);
+    FUN_18063fc00(0x1855c92d0);
+    FUN_18063fc00(&amp;DAT_1855adc20);
+    cRam00000001858cfb42 = &#x27;\x01&#x27;;
+  }
+  plVar2 = (longlong *)func_0x00018063f0e0(_DAT_1855cdda8,5);
+  if (cRam00000001858cfb30 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855f9950);
+    cRam00000001858cfb30 = &#x27;\x01&#x27;;
+  }
+  lVar4 = lRam00000001855f9950;
+  if (plVar2 == (longlong *)0x0) {
+code_r0x000180c8e896:
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    (*pcVar1)();
+    return;
+  }
+  if ((lRam00000001855f9950 != 0) &amp;&amp;
+     (lVar3 = func_0x00018063f080(lRam00000001855f9950,*(undefined8 *)(*plVar2 + 0x40)), lVar3 == 0)
+     ) {
+    uVar6 = func_0x00018063f910();
+    FUN_18063fe40(uVar6,0);
+    pcVar1 = (code *)swi(3);
+    (*pcVar1)();
+    return;
+  }
+  if ((int)plVar2[3] != 0) {
+    plVar2[4] = lVar4;
+    func_0x00018063f060(plVar2 + 4,lVar4);
+    if ((_DAT_1855adc20 != 0) &amp;&amp;
+       (lVar4 = func_0x00018063f080(_DAT_1855adc20,*(undefined8 *)(*plVar2 + 0x40)), lVar4 == 0)) {
+      uVar6 = func_0x00018063f910();
+      FUN_18063fe40(uVar6,0);
+      pcVar1 = (code *)swi(3);
+      (*pcVar1)();
+      return;
+    }
+    lVar4 = _DAT_1855adc20;
+    if (1 &lt; *(uint *)(plVar2 + 3)) {
+      plVar2[5] = _DAT_1855adc20;
+      func_0x00018063f060(plVar2 + 5,lVar4);
+      if (param_2 == (longlong *)0x0) goto code_r0x000180c8e896;
+      auStackX_20[0] = (**(code **)(*param_2 + 0x208))(param_2,*(undefined8 *)(*param_2 + 0x210));
+      lVar4 = func_0x000180605ac0(uRam0000000185618670,auStackX_20);
+      if ((lVar4 != 0) &amp;&amp;
+         (lVar3 = func_0x00018063f080(lVar4,*(undefined8 *)(*plVar2 + 0x40)), lVar3 == 0)) {
+        uVar6 = func_0x00018063f910();
+        FUN_18063fe40(uVar6,0);
+        pcVar1 = (code *)swi(3);
+        (*pcVar1)();
+        return;
+      }
+      if (2 &lt; *(uint *)(plVar2 + 3)) {
+        plVar2[6] = lVar4;
+        func_0x00018063f060(plVar2 + 6,lVar4);
+        if ((_DAT_1855adc20 != 0) &amp;&amp;
+           (lVar4 = func_0x00018063f080(_DAT_1855adc20,*(undefined8 *)(*plVar2 + 0x40)), lVar4 == 0)
+           ) {
+          uVar6 = func_0x00018063f910();
+          FUN_18063fe40(uVar6,0);
+          pcVar1 = (code *)swi(3);
+          (*pcVar1)();
+          return;
+        }
+        lVar4 = _DAT_1855adc20;
+        if (3 &lt; *(uint *)(plVar2 + 3)) {
+          plVar2[7] = _DAT_1855adc20;
+          func_0x00018063f060(plVar2 + 7,lVar4);
+          plVar5 = (longlong *)func_0x00018319dae0(param_2,0);
+          if ((plVar5 == (longlong *)0x0) ||
+             (lVar4 = (**(code **)(*plVar5 + 0x338))(plVar5,*(undefined8 *)(*plVar5 + 0x340)),
+             lVar4 == 0)) goto code_r0x000180c8e896;
+          lVar4 = FUN_182f85f40(lVar4,0);
+          if ((lVar4 != 0) &amp;&amp;
+             (lVar3 = func_0x00018063f080(lVar4,*(undefined8 *)(*plVar2 + 0x40)), lVar3 == 0)) {
+            uVar6 = func_0x00018063f910();
+            FUN_18063fe40(uVar6,0);
+            pcVar1 = (code *)swi(3);
+            (*pcVar1)();
+            return;
+          }
+          if (4 &lt; *(uint *)(plVar2 + 3)) {
+            plVar2[8] = lVar4;
+            func_0x00018063f060(plVar2 + 8,lVar4);
+            FUN_182f7e330(uRam00000001855c92d0,plVar2,0);
+            return;
+          }
+        }
+      }
+    }
+  }
+  FUN_18063fe70();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+
+/* MetaUpgradeManager__OnPlayerSpawned | RVA 0xc8faf0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void MetaUpgradeManager__OnPlayerSpawned(undefined8 param_1,undefined8 param_2)
+
+{
+  code *pcVar1;
+  char cVar2;
+  longlong lVar3;
+  longlong lVar4;
+  longlong *plVar5;
+  undefined8 *puVar6;
+  longlong *plVar7;
+  undefined8 uVar8;
+  ushort uVar9;
+  
+  if (cRam00000001858cfb43 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855e4f70);
+    FUN_18063fc00(0x1855cf528);
+    FUN_18063fc00(&amp;DAT_1855cfe88);
+    FUN_18063fc00(&amp;DAT_1855f3670);
+    FUN_18063fc00(&amp;DAT_1855fcd00);
+    FUN_18063fc00(&amp;DAT_1855d1d00);
+    FUN_18063fc00(0x1855c2308);
+    FUN_18063fc00(0x18560c120);
+    cRam00000001858cfb43 = &#x27;\x01&#x27;;
+  }
+  lVar3 = func_0x00018063fe30(uRam000000018560c120);
+  BasicCompanionAbility__InitializeBehaviour(lVar3,0);
+  if (lVar3 != 0) {
+    *(undefined8 *)(lVar3 + 0x10) = param_1;
+    func_0x00018063f060(lVar3 + 0x10,param_1);
+    *(undefined8 *)(lVar3 + 0x18) = param_2;
+    func_0x00018063f060(lVar3 + 0x18,param_2);
+    if (*(longlong *)(lVar3 + 0x18) != 0) {
+      lVar4 = MetaUpgradeManager__GetMetaUpgrades
+                        (param_1,*(undefined1 *)(*(longlong *)(lVar3 + 0x18) + 0x18),0);
+      if (lVar4 != 0) {
+        plVar5 = (longlong *)FUN_180002b40(0,_DAT_1855f3670,lVar4);
+        while (plVar5 != (longlong *)0x0) {
+          cVar2 = FUN_180002b40(0,_DAT_1855d1d00);
+          if (cVar2 == &#x27;\0&#x27;) {
+            if (plVar5 != (longlong *)0x0) {
+              FUN_180002b40(0,_DAT_1855cfe88,plVar5);
+            }
+            if (*(longlong *)(lVar3 + 0x18) != 0) {
+              lVar4 = FUN_180b4df60(*(longlong *)(lVar3 + 0x18),0);
+              if (lVar4 != 0) {
+                lVar4 = FUN_1815fb3d0(lVar4,uRam00000001855cf528);
+                uVar8 = func_0x00018063fe30(_DAT_1855e4f70);
+                FUN_1806da990(uVar8,lVar3,uRam00000001855c2308,0);
+                if (lVar4 != 0) {
+                  FUN_1842911c0(lVar4,uVar8,0);
+                  return;
+                }
+              }
+            }
+            goto code_r0x000180c8fdaf;
+          }
+          if (plVar5 == (longlong *)0x0) goto code_r0x000180c8fdc0;
+          lVar4 = *plVar5;
+          uVar9 = 0;
+          if (*(ushort *)(lVar4 + 0x12e) != 0) {
+            do {
+              if (*(longlong *)(*(longlong *)(lVar4 + 0xb0) + (ulonglong)uVar9 * 0x10) ==
+                  _DAT_1855fcd00) {
+                puVar6 = (undefined8 *)
+                         ((longlong)
+                          *(int *)(*(longlong *)(lVar4 + 0xb0) + 8 + (ulonglong)uVar9 * 0x10) * 0x10
+                          + 0x138 + lVar4);
+                goto code_r0x000180c8fc95;
+              }
+              uVar9 = uVar9 + 1;
+            } while (uVar9 &lt; *(ushort *)(lVar4 + 0x12e));
+          }
+          puVar6 = (undefined8 *)FUN_1805fd1c0(plVar5,_DAT_1855fcd00,0);
+code_r0x000180c8fc95:
+          plVar7 = (longlong *)(*(code *)*puVar6)(plVar5,puVar6[1]);
+          if (*(longlong *)(lVar3 + 0x18) == 0) goto code_r0x000180c8fdbb;
+          if (plVar7 == (longlong *)0x0) goto code_r0x000180c8fdb5;
+          (**(code **)(*plVar7 + 0x268))
+                    (plVar7,*(undefined1 *)(*(longlong *)(lVar3 + 0x18) + 0x18),param_1);
+        }
+        goto code_r0x000180c8fdc5;
+      }
+    }
+  }
+code_r0x000180c8fdaf:
+  FUN_18063fe80();
+code_r0x000180c8fdb5:
+  FUN_18063fe80();
+code_r0x000180c8fdbb:
+  FUN_18063fe80();
+code_r0x000180c8fdc0:
+  FUN_18063fe80();
+code_r0x000180c8fdc5:
+  FUN_18063fe80();
+  FUN_18060c1b0();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+
+/* MetaUpgradeManager__OnNewPlayerJoined | RVA 0xc8f270 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void MetaUpgradeManager__OnNewPlayerJoined(longlong param_1,undefined1 param_2)
+
+{
+  code *pcVar1;
+  char cVar2;
+  int iVar3;
+  undefined8 uVar4;
+  longlong lVar5;
+  longlong *plVar6;
+  undefined8 *puVar7;
+  longlong lVar8;
+  ushort uVar9;
+  
+  if (cRam00000001858cfb44 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855ac050);
+    FUN_18063fc00(0x185604aa0);
+    FUN_18063fc00(0x1855e8d20);
+    FUN_18063fc00(0x1855cf258);
+    FUN_18063fc00(&amp;DAT_1855cfe88);
+    FUN_18063fc00(&amp;DAT_1855f3670);
+    FUN_18063fc00(&amp;DAT_1855fcd00);
+    FUN_18063fc00(&amp;DAT_1855d1d00);
+    FUN_18063fc00(&amp;DAT_1855c83f8);
+    cRam00000001858cfb44 = &#x27;\x01&#x27;;
+  }
+  lVar5 = *(longlong *)(param_1 + 0x80);
+  uVar4 = func_0x00018063fe30(uRam00000001855e8d20);
+  FUN_181aee800(uVar4,uRam0000000185604aa0);
+  if (lVar5 != 0) {
+    FUN_182d0f290(lVar5,param_2,uVar4,uRam00000001855ac050);
+    cVar2 = func_0x000183029600(param_1,0);
+    if (cVar2 == &#x27;\0&#x27;) {
+      return;
+    }
+    if (*(longlong *)(param_1 + 0x30) != 0) {
+      cVar2 = func_0x000180cd63c0(param_2,*(undefined1 *)(*(longlong *)(param_1 + 0x30) + 0x68),0);
+      if (cVar2 == &#x27;\0&#x27;) {
+        return;
+      }
+      if (cRam00000001858cfb3c == &#x27;\0&#x27;) {
+        FUN_18063fc00(0x1855f12c0);
+        cRam00000001858cfb3c = &#x27;\x01&#x27;;
+      }
+      if ((*(longlong *)(param_1 + 0x60) != 0) &amp;&amp;
+         (lVar5 = FUN_181a66f00(*(longlong *)(param_1 + 0x60),uRam00000001855f12c0), lVar5 != 0)) {
+        plVar6 = (longlong *)FUN_180002b40(0,_DAT_1855f3670,lVar5);
+code_r0x000180c8f3f0:
+        if (plVar6 != (longlong *)0x0) {
+          cVar2 = FUN_180002b40(0,_DAT_1855d1d00);
+          if (cVar2 == &#x27;\0&#x27;) {
+            if (plVar6 == (longlong *)0x0) {
+              return;
+            }
+            FUN_180002b40(0,_DAT_1855cfe88,plVar6);
+            return;
+          }
+          if (plVar6 != (longlong *)0x0) {
+            lVar5 = *plVar6;
+            uVar9 = 0;
+            if (*(ushort *)(lVar5 + 0x12e) != 0) {
+              do {
+                if (*(longlong *)(*(longlong *)(lVar5 + 0xb0) + (ulonglong)uVar9 * 0x10) ==
+                    _DAT_1855fcd00) {
+                  puVar7 = (undefined8 *)
+                           ((longlong)
+                            *(int *)(*(longlong *)(lVar5 + 0xb0) + 8 + (ulonglong)uVar9 * 0x10) *
+                            0x10 + 0x138 + lVar5);
+                  goto code_r0x000180c8f479;
+                }
+                uVar9 = uVar9 + 1;
+              } while (uVar9 &lt; *(ushort *)(lVar5 + 0x12e));
+            }
+            puVar7 = (undefined8 *)FUN_1805fd1c0(plVar6,_DAT_1855fcd00,0);
+code_r0x000180c8f479:
+            lVar5 = (*(code *)*puVar7)(plVar6,puVar7[1]);
+            uVar4 = MetaUpgradeManager__GetMetaUpgradeSaveId(param_1,lVar5,0);
+            if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+              func_0x0001806052a0();
+            }
+            iVar3 = FUN_180d0b290(uVar4,0);
+            if (iVar3 == 0) goto code_r0x000180c8f4be;
+            goto code_r0x000180c8f4e9;
+          }
+          goto code_r0x000180c8f5a2;
+        }
+code_r0x000180c8f5a7:
+        FUN_18063fe80();
+        FUN_18060c1b0();
+        pcVar1 = (code *)swi(3);
+        (*pcVar1)();
+        return;
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+code_r0x000180c8f4be:
+  lVar8 = func_0x00018063f080(lVar5,uRam00000001855cf258);
+  if (lVar8 != 0) {
+    iVar3 = FUN_180002b40(0,uRam00000001855cf258,lVar8);
+code_r0x000180c8f4e9:
+    if (iVar3 != 0) {
+      if (lVar5 == 0) {
+        FUN_18063fe80();
+code_r0x000180c8f5a2:
+        FUN_18063fe80();
+        goto code_r0x000180c8f5a7;
+      }
+      uVar4 = func_0x00018319dae0(lVar5,0);
+      MetaUpgradeManager__AddMetaUpgrade(param_1,param_2,uVar4,iVar3,1,0);
+    }
+  }
+  goto code_r0x000180c8f3f0;
+}
+
+
+/* MetaUpgradeManager__SyncAddMetaUpgrade | RVA 0xc904b0 */
+
+void MetaUpgradeManager__SyncAddMetaUpgrade
+               (undefined8 param_1,byte param_2,undefined4 param_3,undefined4 param_4,
+               undefined1 param_5,undefined8 *param_6)
+
+{
+  int iVar1;
+  undefined8 auStack_38 [2];
+  undefined8 uStack_28;
+  ulonglong uStack_20;
+  undefined8 uStack_18;
+  
+  if (cRam00000001858cfb45 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855ff830);
+    cRam00000001858cfb45 = &#x27;\x01&#x27;;
+  }
+  auStack_38[0] = 0;
+  uStack_28 = CONCAT44(param_3,(uint)param_2);
+  uStack_20 = (ulonglong)CONCAT14(param_5,param_4);
+  FUN_1816fe0c0(auStack_38,&amp;uStack_28,uRam00000001855ff830);
+  uStack_28 = *param_6;
+  uStack_20 = param_6[1];
+  uStack_18 = param_6[2];
+  iVar1 = func_0x000180710b30(param_1,0);
+  FUN_184290c90(param_1,iVar1 + 1,auStack_38[0],&amp;uStack_28,0);
+  func_0x0001842a67b0(auStack_38,0);
+  return;
+}
+
+
+/* MetaUpgradeManager__SyncRemoveMetaUpgrade | RVA 0xc90b80 */
+
+void MetaUpgradeManager__SyncRemoveMetaUpgrade
+               (undefined8 param_1,byte param_2,undefined4 param_3,undefined4 *param_4)
+
+{
+  int iVar1;
+  undefined8 uStackX_20;
+  undefined8 auStack_38 [2];
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  undefined8 uStack_18;
+  
+  if (cRam00000001858cfb46 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855ffb30);
+    cRam00000001858cfb46 = &#x27;\x01&#x27;;
+  }
+  uStackX_20 = CONCAT44(param_3,(uint)param_2);
+  auStack_38[0] = 0;
+  FUN_1817053d0(auStack_38,uStackX_20,uRam00000001855ffb30);
+  uStack_28 = *param_4;
+  uStack_24 = param_4[1];
+  uStack_20 = param_4[2];
+  uStack_1c = param_4[3];
+  uStack_18 = *(undefined8 *)(param_4 + 4);
+  iVar1 = func_0x000180710b30(param_1,0);
+  FUN_184290c90(param_1,iVar1 + 2,auStack_38[0],&amp;uStack_28,0);
+  func_0x0001842a67b0(auStack_38,0);
+  return;
+}
+
+
+/* MetaUpgradeManager__SyncAddOrOverrideMetaUpgrade | RVA 0xc90740 */
+
+void MetaUpgradeManager__SyncAddOrOverrideMetaUpgrade
+               (undefined8 param_1,byte param_2,undefined4 param_3,undefined4 param_4,
+               undefined1 param_5,undefined8 *param_6)
+
+{
+  int iVar1;
+  undefined8 auStack_38 [2];
+  undefined8 uStack_28;
+  ulonglong uStack_20;
+  undefined8 uStack_18;
+  
+  if (cRam00000001858cfb47 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855ff930);
+    cRam00000001858cfb47 = &#x27;\x01&#x27;;
+  }
+  auStack_38[0] = 0;
+  uStack_28 = CONCAT44(param_3,(uint)param_2);
+  uStack_20 = (ulonglong)CONCAT14(param_5,param_4);
+  FUN_1816fe360(auStack_38,&amp;uStack_28,uRam00000001855ff930);
+  uStack_28 = *param_6;
+  uStack_20 = param_6[1];
+  uStack_18 = param_6[2];
+  iVar1 = func_0x000180710b30(param_1,0);
+  FUN_184290c90(param_1,iVar1 + 3,auStack_38[0],&amp;uStack_28,0);
+  func_0x0001842a67b0(auStack_38,0);
+  return;
+}
+
+
+/* MetaUpgradeManager__SyncOnPlayerJoinedServer | RVA 0xc90970 */
+
+void MetaUpgradeManager__SyncOnPlayerJoinedServer
+               (undefined8 param_1,byte param_2,undefined4 param_3,undefined4 param_4,
+               undefined8 *param_5)
+
+{
+  int iVar1;
+  undefined8 auStack_38 [2];
+  undefined8 uStack_28;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  undefined8 uStack_18;
+  
+  if (cRam00000001858cfb48 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855ffa30);
+    cRam00000001858cfb48 = &#x27;\x01&#x27;;
+  }
+  uStack_28 = CONCAT44(param_3,(uint)param_2);
+  auStack_38[0] = 0;
+  uStack_20 = param_4;
+  FUN_181704640(auStack_38,&amp;uStack_28,uRam00000001855ffa30);
+  uStack_28 = *param_5;
+  uStack_20 = *(undefined4 *)(param_5 + 1);
+  uStack_1c = *(undefined4 *)((longlong)param_5 + 0xc);
+  uStack_18 = param_5[2];
+  iVar1 = func_0x000180710b30(param_1,0);
+  FUN_184290c90(param_1,iVar1 + 4,auStack_38[0],&amp;uStack_28,0);
+  func_0x0001842a67b0(auStack_38,0);
+  return;
+}
+
+
+/* MetaUpgradeManager__HandleRpc | RVA 0xc8eb30 */
+
+undefined8
+MetaUpgradeManager__HandleRpc(longlong param_1,char param_2,undefined8 param_3,ulonglong *param_4)
+
+{
+  longlong lVar1;
+  ulonglong *puVar2;
+  code *pcVar3;
+  char cVar4;
+  undefined8 uVar5;
+  undefined4 *puVar6;
+  ulonglong uVar7;
+  ulonglong uVar8;
+  ulonglong uVar9;
+  undefined1 uVar10;
+  undefined8 uStackX_18;
+  ulonglong uStack_88;
+  ulonglong uStack_80;
+  ulonglong uStack_78;
+  undefined4 uStack_68;
+  undefined4 uStack_64;
+  undefined4 uStack_60;
+  undefined4 uStack_5c;
+  undefined8 uStack_58;
+  undefined1 auStack_48 [32];
+  
+  uStackX_18 = param_3;
+  if (cRam00000001858cfb4b == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855bd0b0);
+    FUN_18063fc00(0x1855bd1a8);
+    FUN_18063fc00(0x1855bd2a8);
+    FUN_18063fc00(0x1855bd3a0);
+    cRam00000001858cfb4b = &#x27;\x01&#x27;;
+  }
+  uStack_88 = *param_4;
+  uStack_80 = param_4[1];
+  uStack_78 = param_4[2];
+  cVar4 = func_0x000180710b30(param_1,param_2,uStackX_18,&amp;uStack_88,0);
+  if (cVar4 != &#x27;\0&#x27;) {
+    return 1;
+  }
+  cVar4 = func_0x000180710b30(param_1,0);
+  param_2 = param_2 - cVar4;
+  if (param_2 == &#x27;\x01&#x27;) {
+    FUN_1816e61b0(&amp;uStack_88,&amp;uStackX_18,uRam00000001855bd0b0);
+    uVar9 = uStack_80;
+    uVar7 = uStack_88;
+    uStack_68 = (undefined4)*param_4;
+    uStack_64 = *(undefined4 *)((longlong)param_4 + 4);
+    uStack_60 = (undefined4)param_4[1];
+    uStack_5c = *(undefined4 *)((longlong)param_4 + 0xc);
+    uVar8 = uStack_88 &gt;&gt; 0x20;
+    uStack_58 = param_4[2];
+    if (cRam00000001858cfb4c == &#x27;\0&#x27;) {
+      FUN_18063fc00(0x18561d9d0);
+      FUN_18063fc00(0x1855c2fb0);
+      cRam00000001858cfb4c = &#x27;\x01&#x27;;
+    }
+    uStack_78 = 0;
+    uStack_88 = 0;
+    uStack_80 = 0;
+    cVar4 = func_0x00018121d280(param_1,0);
+    uVar10 = (undefined1)(uVar9 &gt;&gt; 0x20);
+    if (cVar4 != &#x27;\0&#x27;) {
+      if (*(int *)(lRam00000001855c2fb0 + 0xe0) == 0) {
+        func_0x0001806052a0(lRam00000001855c2fb0);
+      }
+      puVar2 = *(ulonglong **)(lRam00000001855c2fb0 + 0xb8);
+      uStack_88 = *puVar2;
+      uStack_80 = puVar2[1];
+      uStack_78 = puVar2[2];
+      puVar6 = (undefined4 *)FUN_1842a76b0(auStack_48,&amp;uStack_88,uStack_58._1_1_,0);
+      uStack_68 = *puVar6;
+      uStack_64 = puVar6[1];
+      uStack_60 = puVar6[2];
+      uStack_5c = puVar6[3];
+      uStack_58 = *(ulonglong *)(puVar6 + 4);
+      MetaUpgradeManager__SyncAddMetaUpgrade
+                (param_1,uVar7 &amp; 0xff,uVar8,uVar9 &amp; 0xffffffff,uVar10,&amp;uStack_68,0);
+    }
+    if (*(longlong *)(param_1 + 0x70) == 0) {
+      FUN_18063fe80();
+      pcVar3 = (code *)swi(3);
+      uVar5 = (*pcVar3)();
+      return uVar5;
+    }
+    uVar5 = FUN_182c068b0(*(longlong *)(param_1 + 0x70),uVar8,uRam000000018561d9d0);
+code_r0x000180c8ed21:
+    MetaUpgradeManager__AddMetaUpgradeInternal
+              (param_1,uVar7 &amp; 0xff,uVar5,uVar9 &amp; 0xffffffff,uVar10,0);
+    return 1;
+  }
+  if (param_2 == &#x27;\x02&#x27;) {
+    uVar7 = FUN_1816ece30(&amp;uStackX_18,uRam00000001855bd3a0);
+    uStack_68 = (undefined4)*param_4;
+    uStack_64 = *(undefined4 *)((longlong)param_4 + 4);
+    uStack_60 = (undefined4)param_4[1];
+    uStack_5c = *(undefined4 *)((longlong)param_4 + 0xc);
+    uStack_58 = param_4[2];
+    if (cRam00000001858cfb4d == &#x27;\0&#x27;) {
+      FUN_18063fc00(0x18561d9d0);
+      FUN_18063fc00(0x1855c2fb0);
+      cRam00000001858cfb4d = &#x27;\x01&#x27;;
+    }
+    uStack_78 = 0;
+    uStack_88 = 0;
+    uStack_80 = 0;
+    cVar4 = func_0x00018121d280(param_1,0);
+    if (cVar4 != &#x27;\0&#x27;) {
+      if (*(int *)(lRam00000001855c2fb0 + 0xe0) == 0) {
+        func_0x0001806052a0(lRam00000001855c2fb0);
+      }
+      puVar2 = *(ulonglong **)(lRam00000001855c2fb0 + 0xb8);
+      uStack_88 = *puVar2;
+      uStack_80 = puVar2[1];
+      uStack_78 = puVar2[2];
+      puVar6 = (undefined4 *)FUN_1842a76b0(auStack_48,&amp;uStack_88,uStack_58._1_1_,0);
+      uStack_68 = *puVar6;
+      uStack_64 = puVar6[1];
+      uStack_60 = puVar6[2];
+      uStack_5c = puVar6[3];
+      uStack_58 = *(ulonglong *)(puVar6 + 4);
+      MetaUpgradeManager__SyncRemoveMetaUpgrade(param_1,uVar7 &amp; 0xff,uVar7 &gt;&gt; 0x20,&amp;uStack_68,0);
+    }
+    if (*(longlong *)(param_1 + 0x70) == 0) {
+      FUN_18063fe80();
+      pcVar3 = (code *)swi(3);
+      uVar5 = (*pcVar3)();
+      return uVar5;
+    }
+    uVar5 = FUN_182c068b0(*(longlong *)(param_1 + 0x70),uVar7 &gt;&gt; 0x20,uRam000000018561d9d0);
+    MetaUpgradeManager__RemoveMetaUpgradeInternal(param_1,uVar7 &amp; 0xff,uVar5,0);
+    return 1;
+  }
+  if (param_2 == &#x27;\x03&#x27;) {
+    FUN_1816e63b0(&amp;uStack_88,&amp;uStackX_18,uRam00000001855bd1a8);
+    uVar9 = uStack_80;
+    uVar7 = uStack_88;
+    uStack_68 = (undefined4)*param_4;
+    uStack_64 = *(undefined4 *)((longlong)param_4 + 4);
+    uStack_60 = (undefined4)param_4[1];
+    uStack_5c = *(undefined4 *)((longlong)param_4 + 0xc);
+    uVar8 = uStack_88 &gt;&gt; 0x20;
+    uStack_58 = param_4[2];
+    if (cRam00000001858cfb4e == &#x27;\0&#x27;) {
+      FUN_18063fc00(0x18561d9d0);
+      FUN_18063fc00(0x1855c2fb0);
+      cRam00000001858cfb4e = &#x27;\x01&#x27;;
+    }
+    uStack_78 = 0;
+    uStack_88 = 0;
+    uStack_80 = 0;
+    cVar4 = func_0x00018121d280(param_1,0);
+    uVar10 = (undefined1)(uVar9 &gt;&gt; 0x20);
+    if (cVar4 != &#x27;\0&#x27;) {
+      if (*(int *)(lRam00000001855c2fb0 + 0xe0) == 0) {
+        func_0x0001806052a0(lRam00000001855c2fb0);
+      }
+      puVar2 = *(ulonglong **)(lRam00000001855c2fb0 + 0xb8);
+      uStack_88 = *puVar2;
+      uStack_80 = puVar2[1];
+      uStack_78 = puVar2[2];
+      puVar6 = (undefined4 *)FUN_1842a76b0(auStack_48,&amp;uStack_88,uStack_58._1_1_,0);
+      uStack_68 = *puVar6;
+      uStack_64 = puVar6[1];
+      uStack_60 = puVar6[2];
+      uStack_5c = puVar6[3];
+      uStack_58 = *(ulonglong *)(puVar6 + 4);
+      MetaUpgradeManager__SyncAddOrOverrideMetaUpgrade
+                (param_1,uVar7 &amp; 0xff,uVar8,uVar9 &amp; 0xffffffff,uVar10,&amp;uStack_68,0);
+    }
+    if (*(longlong *)(param_1 + 0x70) == 0) {
+      FUN_18063fe80();
+      pcVar3 = (code *)swi(3);
+      uVar5 = (*pcVar3)();
+      return uVar5;
+    }
+    uVar5 = FUN_182c068b0(*(longlong *)(param_1 + 0x70),uVar8,uRam000000018561d9d0);
+    *(undefined1 *)(param_1 + 0x90) = 1;
+    MetaUpgradeManager__RemoveMetaUpgradeInternal(param_1,uVar7 &amp; 0xff,uVar5,0);
+    MetaUpgradeManager__AddMetaUpgradeInternal
+              (param_1,uVar7 &amp; 0xff,uVar5,uVar9 &amp; 0xffffffff,uVar10,0);
+    MetaUpgradeManager__RemoveInvalidMetaUpgrades(param_1,uVar7 &amp; 0xff,0);
+    *(undefined1 *)(param_1 + 0x90) = 0;
+    return 1;
+  }
+  if (param_2 != &#x27;\x04&#x27;) {
+    return 0;
+  }
+  FUN_1816ec110(&amp;uStack_88,&amp;uStackX_18,uRam00000001855bd2a8);
+  uVar7 = uStack_88;
+  uVar9 = uStack_88 &gt;&gt; 0x20;
+  if (cRam00000001858cfb4f == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855abc50);
+    FUN_18063fc00(0x18561d9d0);
+    FUN_18063fc00(0x1855ac050);
+    FUN_18063fc00(0x185604aa0);
+    FUN_18063fc00(0x1855e8d20);
+    cRam00000001858cfb4f = &#x27;\x01&#x27;;
+  }
+  cVar4 = func_0x00018121d280(param_1,0);
+  if (cVar4 != &#x27;\0&#x27;) {
+    return 1;
+  }
+  if (*(longlong *)(param_1 + 0x80) != 0) {
+    cVar4 = FUN_182cfd790(*(longlong *)(param_1 + 0x80),uVar7 &amp; 0xff,uRam00000001855abc50);
+    if (cVar4 == &#x27;\0&#x27;) {
+      lVar1 = *(longlong *)(param_1 + 0x80);
+      uVar5 = func_0x00018063fe30(uRam00000001855e8d20);
+      FUN_181aee800(uVar5,uRam0000000185604aa0);
+      if (lVar1 == 0) goto code_r0x000180c8f111;
+      FUN_182d0f290(lVar1,uVar7 &amp; 0xff,uVar5,uRam00000001855ac050);
+    }
+    if (*(longlong *)(param_1 + 0x70) != 0) {
+      uVar5 = FUN_182c068b0(*(longlong *)(param_1 + 0x70),uVar9,uRam000000018561d9d0);
+      uVar10 = 1;
+      uVar9 = uStack_80;
+      goto code_r0x000180c8ed21;
+    }
+  }
+code_r0x000180c8f111:
+  FUN_18063fe80();
+  pcVar3 = (code *)swi(3);
+  uVar5 = (*pcVar3)();
+  return uVar5;
+}
+
+
+/* MetaUpgradeManager__SyncAddMetaUpgrade_INVOKE | RVA 0xc90340 */
+
+void MetaUpgradeManager__SyncAddMetaUpgrade_INVOKE
+               (longlong param_1,undefined1 param_2,undefined4 param_3,undefined4 param_4,
+               undefined1 param_5,longlong param_6)
+
+{
+  undefined8 *puVar1;
+  code *pcVar2;
+  char cVar3;
+  undefined4 *puVar4;
+  undefined8 uVar5;
+  undefined8 uStack_68;
+  undefined8 uStack_60;
+  undefined8 uStack_58;
+  undefined4 uStack_48;
+  undefined4 uStack_44;
+  undefined4 uStack_40;
+  undefined4 uStack_3c;
+  undefined8 uStack_38;
+  undefined1 auStack_28 [32];
+  
+  if (cRam00000001858cfb4c == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x18561d9d0);
+    FUN_18063fc00(0x1855c2fb0);
+    cRam00000001858cfb4c = &#x27;\x01&#x27;;
+  }
+  uStack_58 = 0;
+  uStack_68 = 0;
+  uStack_60 = 0;
+  cVar3 = func_0x00018121d280(param_1,0);
+  if (cVar3 != &#x27;\0&#x27;) {
+    if (*(int *)(lRam00000001855c2fb0 + 0xe0) == 0) {
+      func_0x0001806052a0(lRam00000001855c2fb0);
+    }
+    puVar1 = *(undefined8 **)(lRam00000001855c2fb0 + 0xb8);
+    uStack_68 = *puVar1;
+    uStack_60 = puVar1[1];
+    uStack_58 = puVar1[2];
+    puVar4 = (undefined4 *)FUN_1842a76b0(auStack_28,&amp;uStack_68,*(undefined1 *)(param_6 + 0x11),0);
+    uStack_48 = *puVar4;
+    uStack_44 = puVar4[1];
+    uStack_40 = puVar4[2];
+    uStack_3c = puVar4[3];
+    uStack_38 = *(undefined8 *)(puVar4 + 4);
+    MetaUpgradeManager__SyncAddMetaUpgrade(param_1,param_2,param_3,param_4,param_5,&amp;uStack_48,0);
+  }
+  if (*(longlong *)(param_1 + 0x70) == 0) {
+    FUN_18063fe80();
+    pcVar2 = (code *)swi(3);
+    (*pcVar2)();
+    return;
+  }
+  uVar5 = FUN_182c068b0(*(longlong *)(param_1 + 0x70),param_3,uRam000000018561d9d0);
+  MetaUpgradeManager__AddMetaUpgradeInternal(param_1,param_2,uVar5,param_4,param_5,0);
+  return;
+}
+
+
+/* MetaUpgradeManager__SyncRemoveMetaUpgrade_INVOKE | RVA 0xc90a50 */
+
+void MetaUpgradeManager__SyncRemoveMetaUpgrade_INVOKE
+               (longlong param_1,undefined1 param_2,undefined4 param_3,longlong param_4)
+
+{
+  undefined8 *puVar1;
+  code *pcVar2;
+  char cVar3;
+  undefined4 *puVar4;
+  undefined8 uVar5;
+  undefined8 uStack_68;
+  undefined8 uStack_60;
+  undefined8 uStack_58;
+  undefined4 uStack_48;
+  undefined4 uStack_44;
+  undefined4 uStack_40;
+  undefined4 uStack_3c;
+  undefined8 uStack_38;
+  undefined1 auStack_28 [32];
+  
+  if (cRam00000001858cfb4d == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x18561d9d0);
+    FUN_18063fc00(0x1855c2fb0);
+    cRam00000001858cfb4d = &#x27;\x01&#x27;;
+  }
+  uStack_58 = 0;
+  uStack_68 = 0;
+  uStack_60 = 0;
+  cVar3 = func_0x00018121d280(param_1,0);
+  if (cVar3 != &#x27;\0&#x27;) {
+    if (*(int *)(lRam00000001855c2fb0 + 0xe0) == 0) {
+      func_0x0001806052a0(lRam00000001855c2fb0);
+    }
+    puVar1 = *(undefined8 **)(lRam00000001855c2fb0 + 0xb8);
+    uStack_68 = *puVar1;
+    uStack_60 = puVar1[1];
+    uStack_58 = puVar1[2];
+    puVar4 = (undefined4 *)FUN_1842a76b0(auStack_28,&amp;uStack_68,*(undefined1 *)(param_4 + 0x11),0);
+    uStack_48 = *puVar4;
+    uStack_44 = puVar4[1];
+    uStack_40 = puVar4[2];
+    uStack_3c = puVar4[3];
+    uStack_38 = *(undefined8 *)(puVar4 + 4);
+    MetaUpgradeManager__SyncRemoveMetaUpgrade(param_1,param_2,param_3,&amp;uStack_48,0);
+  }
+  if (*(longlong *)(param_1 + 0x70) == 0) {
+    FUN_18063fe80();
+    pcVar2 = (code *)swi(3);
+    (*pcVar2)();
+    return;
+  }
+  uVar5 = FUN_182c068b0(*(longlong *)(param_1 + 0x70),param_3,uRam000000018561d9d0);
+  MetaUpgradeManager__RemoveMetaUpgradeInternal(param_1,param_2,uVar5,0);
+  return;
+}
+
+
+/* MetaUpgradeManager__SyncAddOrOverrideMetaUpgrade_INVOKE | RVA 0xc905a0 */
+
+void MetaUpgradeManager__SyncAddOrOverrideMetaUpgrade_INVOKE
+               (longlong param_1,undefined1 param_2,undefined4 param_3,undefined4 param_4,
+               undefined1 param_5,longlong param_6)
+
+{
+  undefined8 *puVar1;
+  code *pcVar2;
+  char cVar3;
+  undefined4 *puVar4;
+  undefined8 uVar5;
+  undefined8 uStack_68;
+  undefined8 uStack_60;
+  undefined8 uStack_58;
+  undefined4 uStack_48;
+  undefined4 uStack_44;
+  undefined4 uStack_40;
+  undefined4 uStack_3c;
+  undefined8 uStack_38;
+  undefined1 auStack_28 [32];
+  
+  if (cRam00000001858cfb4e == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x18561d9d0);
+    FUN_18063fc00(0x1855c2fb0);
+    cRam00000001858cfb4e = &#x27;\x01&#x27;;
+  }
+  uStack_58 = 0;
+  uStack_68 = 0;
+  uStack_60 = 0;
+  cVar3 = func_0x00018121d280(param_1,0);
+  if (cVar3 != &#x27;\0&#x27;) {
+    if (*(int *)(lRam00000001855c2fb0 + 0xe0) == 0) {
+      func_0x0001806052a0(lRam00000001855c2fb0);
+    }
+    puVar1 = *(undefined8 **)(lRam00000001855c2fb0 + 0xb8);
+    uStack_68 = *puVar1;
+    uStack_60 = puVar1[1];
+    uStack_58 = puVar1[2];
+    puVar4 = (undefined4 *)FUN_1842a76b0(auStack_28,&amp;uStack_68,*(undefined1 *)(param_6 + 0x11),0);
+    uStack_48 = *puVar4;
+    uStack_44 = puVar4[1];
+    uStack_40 = puVar4[2];
+    uStack_3c = puVar4[3];
+    uStack_38 = *(undefined8 *)(puVar4 + 4);
+    MetaUpgradeManager__SyncAddOrOverrideMetaUpgrade
+              (param_1,param_2,param_3,param_4,param_5,&amp;uStack_48,0);
+  }
+  if (*(longlong *)(param_1 + 0x70) == 0) {
+    FUN_18063fe80();
+    pcVar2 = (code *)swi(3);
+    (*pcVar2)();
+    return;
+  }
+  uVar5 = FUN_182c068b0(*(longlong *)(param_1 + 0x70),param_3,uRam000000018561d9d0);
+  *(undefined1 *)(param_1 + 0x90) = 1;
+  MetaUpgradeManager__RemoveMetaUpgradeInternal(param_1,param_2,uVar5,0);
+  MetaUpgradeManager__AddMetaUpgradeInternal(param_1,param_2,uVar5,param_4,param_5,0);
+  MetaUpgradeManager__RemoveInvalidMetaUpgrades(param_1,param_2,0);
+  *(undefined1 *)(param_1 + 0x90) = 0;
+  return;
+}
+
+
+/* MetaUpgradeManager__SyncOnPlayerJoinedServer_INVOKE | RVA 0xc90830 */
+
+void MetaUpgradeManager__SyncOnPlayerJoinedServer_INVOKE
+               (longlong param_1,undefined1 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  longlong lVar1;
+  code *pcVar2;
+  char cVar3;
+  undefined8 uVar4;
+  
+  if (cRam00000001858cfb4f == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855abc50);
+    FUN_18063fc00(0x18561d9d0);
+    FUN_18063fc00(0x1855ac050);
+    FUN_18063fc00(0x185604aa0);
+    FUN_18063fc00(0x1855e8d20);
+    cRam00000001858cfb4f = &#x27;\x01&#x27;;
+  }
+  cVar3 = func_0x00018121d280(param_1,0);
+  if (cVar3 != &#x27;\0&#x27;) {
+    return;
+  }
+  if (*(longlong *)(param_1 + 0x80) != 0) {
+    cVar3 = FUN_182cfd790(*(longlong *)(param_1 + 0x80),param_2,uRam00000001855abc50);
+    if (cVar3 == &#x27;\0&#x27;) {
+      lVar1 = *(longlong *)(param_1 + 0x80);
+      uVar4 = func_0x00018063fe30(uRam00000001855e8d20);
+      FUN_181aee800(uVar4,uRam0000000185604aa0);
+      if (lVar1 == 0) goto DAT_180c90964;
+      FUN_182d0f290(lVar1,param_2,uVar4,uRam00000001855ac050);
+    }
+    if (*(longlong *)(param_1 + 0x70) != 0) {
+      uVar4 = FUN_182c068b0(*(longlong *)(param_1 + 0x70),param_3,uRam000000018561d9d0);
+      MetaUpgradeManager__AddMetaUpgradeInternal(param_1,param_2,uVar4,param_4,1,0);
+      return;
+    }
+  }
+DAT_180c90964:
+  FUN_18063fe80();
+  pcVar2 = (code *)swi(3);
+  (*pcVar2)();
+  return;
+}
+
+</code></pre></article></html>

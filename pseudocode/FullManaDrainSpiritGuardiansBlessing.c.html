@@ -1,0 +1,187 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>FullManaDrainSpiritGuardiansBlessing · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>FullManaDrainSpiritGuardiansBlessing</h1><details><summary>Callees (6)</summary><ul><li>FullManaDrainSpiritGuardiansBlessing__AddBlessing · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>FullManaDrainSpiritGuardiansBlessing__AddBlessing · <a href="BlessingManager.c.html">BlessingManager__add_BlessingRemoved</a> (0.5)</li><li>FullManaDrainSpiritGuardiansBlessing__AddBlessing · <a href="PlayerStateMachine.c.html">PlayerStateMachine__SetSpellAbility</a> (0.5)</li><li>FullManaDrainSpiritGuardiansBlessing__OnAdd · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>FullManaDrainSpiritGuardiansBlessing__OnAdd · <a href="BlessingManager.c.html">BlessingManager__add_BlessingRemoved</a> (0.5)</li><li>FullManaDrainSpiritGuardiansBlessing__OnAdd · <a href="PlayerStateMachine.c.html">PlayerStateMachine__SetSpellAbility</a> (0.5)</li></ul></details><pre><code>
+/* FullManaDrainSpiritGuardiansBlessing__OnAdd | RVA 0xa09560 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void FullManaDrainSpiritGuardiansBlessing__OnAdd
+               (longlong param_1,ulonglong param_2,undefined8 param_3)
+
+{
+  code *pcVar1;
+  char cVar2;
+  undefined4 uVar3;
+  longlong lVar4;
+  longlong lVar5;
+  longlong lVar6;
+  longlong *plVar7;
+  undefined8 uVar8;
+  
+  if (DAT_1858ce367 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_185621668,param_2,param_3,0);
+    FUN_18063fc00(&amp;DAT_1855d2e00);
+    FUN_18063fc00(&amp;DAT_1855d4768);
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(&amp;DAT_1855f2930);
+    FUN_18063fc00(&amp;DAT_185597eb0);
+    FUN_18063fc00(&amp;DAT_1855e7ac8);
+    DAT_1858ce367 = &#x27;\x01&#x27;;
+  }
+  lVar4 = func_0x00018063fe30(_DAT_1855e7ac8);
+  BasicCompanionAbility__InitializeBehaviour(lVar4,0);
+  if (lVar4 != 0) {
+    *(longlong *)(lVar4 + 0x10) = param_1;
+    func_0x00018063f060(lVar4 + 0x10,param_1);
+    *(undefined8 *)(lVar4 + 0x28) = param_3;
+    func_0x00018063f060(lVar4 + 0x28,param_3);
+    lVar5 = FUN_1816abce0(*(undefined8 *)(lVar4 + 0x28),_DAT_185618898);
+    if ((((lVar5 != 0) &amp;&amp; (lVar5 = FUN_180b41790(lVar5,param_2 &amp; 0xff,0), lVar5 != 0)) &amp;&amp;
+        (lVar6 = FUN_180b4df60(lVar5,0), lVar6 != 0)) &amp;&amp;
+       (plVar7 = (longlong *)FUN_1815fb3d0(lVar6,_DAT_1855d4768), plVar7 != (longlong *)0x0)) {
+      lVar6 = func_0x00018063f930(*(undefined8 *)
+                                   (*plVar7 +
+                                   ((ulonglong)*(ushort *)(_DAT_1855f2930 + 0x50) + 0x14) * 0x10));
+      uVar8 = (**(code **)(lVar6 + 8))(plVar7,lVar6);
+      *(undefined8 *)(lVar4 + 0x18) = uVar8;
+      func_0x00018063f060(lVar4 + 0x18,uVar8);
+      lVar5 = FUN_180b4df60(lVar5,0);
+      if (lVar5 != 0) {
+        uVar8 = FUN_1815fb3d0(lVar5,_DAT_1855d2e00);
+        *(undefined8 *)(lVar4 + 0x20) = uVar8;
+        func_0x00018063f060(lVar4 + 0x20,uVar8);
+        cVar2 = FUN_184291390(plVar7,0);
+        if (cVar2 == &#x27;\0&#x27;) {
+          return;
+        }
+        if ((*(longlong *)(lVar4 + 0x18) != 0) &amp;&amp;
+           (lVar5 = *(longlong *)(*(longlong *)(lVar4 + 0x18) + 0x88), lVar5 != 0)) {
+          uVar3 = FUN_180adcb30(lVar5,_DAT_18436d7c0,0);
+          *(undefined4 *)(lVar4 + 0x30) = uVar3;
+          if ((*(longlong *)(lVar4 + 0x18) != 0) &amp;&amp;
+             (lVar5 = *(longlong *)(*(longlong *)(lVar4 + 0x18) + 0x58), lVar5 != 0)) {
+            uVar3 = FUN_180adcb30(lVar5,_DAT_18436d7c0,0);
+            *(undefined4 *)(lVar4 + 0x34) = uVar3;
+            if ((*(longlong *)(lVar4 + 0x20) != 0) &amp;&amp;
+               (lVar5 = *(longlong *)(*(longlong *)(lVar4 + 0x20) + 0x138), lVar5 != 0)) {
+              *(undefined8 *)(lVar4 + 0x38) = *(undefined8 *)(lVar5 + 0x48);
+              func_0x00018063f060(lVar4 + 0x38);
+              if (*(longlong *)(lVar4 + 0x20) != 0) {
+                PlayerStateMachine__SetSpellAbility
+                          (*(longlong *)(lVar4 + 0x20),*(undefined8 *)(param_1 + 0x60),0);
+                *(undefined8 *)(lVar4 + 0x40) = 0;
+                func_0x00018063f060(lVar4 + 0x40,0);
+                uVar8 = func_0x00018063fe30(_DAT_185621668);
+                FUN_182cad590(uVar8,lVar4,_DAT_185597eb0,0);
+                *(undefined8 *)(lVar4 + 0x40) = uVar8;
+                func_0x00018063f060(lVar4 + 0x40,uVar8);
+                if (*(longlong *)(lVar4 + 0x28) != 0) {
+                  BlessingManager__add_BlessingRemoved
+                            (*(longlong *)(lVar4 + 0x28),*(undefined8 *)(lVar4 + 0x40),0);
+                  return;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+
+/* FullManaDrainSpiritGuardiansBlessing__AddBlessing | RVA 0xa092a0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void FullManaDrainSpiritGuardiansBlessing__AddBlessing
+               (longlong param_1,undefined1 param_2,undefined8 param_3)
+
+{
+  code *pcVar1;
+  char cVar2;
+  undefined4 uVar3;
+  longlong lVar4;
+  longlong lVar5;
+  longlong lVar6;
+  longlong *plVar7;
+  undefined8 uVar8;
+  
+  if (DAT_1858ce367 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_185621668);
+    FUN_18063fc00(&amp;DAT_1855d2e00);
+    FUN_18063fc00(&amp;DAT_1855d4768);
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(&amp;DAT_1855f2930);
+    FUN_18063fc00(&amp;DAT_185597eb0);
+    FUN_18063fc00(&amp;DAT_1855e7ac8);
+    DAT_1858ce367 = &#x27;\x01&#x27;;
+  }
+  lVar4 = func_0x00018063fe30(_DAT_1855e7ac8);
+  BasicCompanionAbility__InitializeBehaviour(lVar4,0);
+  if (lVar4 != 0) {
+    *(longlong *)(lVar4 + 0x10) = param_1;
+    func_0x00018063f060(lVar4 + 0x10,param_1);
+    *(undefined8 *)(lVar4 + 0x28) = param_3;
+    func_0x00018063f060(lVar4 + 0x28,param_3);
+    lVar5 = FUN_1816abce0(*(undefined8 *)(lVar4 + 0x28),_DAT_185618898);
+    if ((((lVar5 != 0) &amp;&amp; (lVar5 = FUN_180b41790(lVar5,param_2,0), lVar5 != 0)) &amp;&amp;
+        (lVar6 = FUN_180b4df60(lVar5,0), lVar6 != 0)) &amp;&amp;
+       (plVar7 = (longlong *)FUN_1815fb3d0(lVar6,_DAT_1855d4768), plVar7 != (longlong *)0x0)) {
+      lVar6 = func_0x00018063f930(*(undefined8 *)
+                                   (*plVar7 +
+                                   ((ulonglong)*(ushort *)(_DAT_1855f2930 + 0x50) + 0x14) * 0x10));
+      uVar8 = (**(code **)(lVar6 + 8))(plVar7,lVar6);
+      *(undefined8 *)(lVar4 + 0x18) = uVar8;
+      func_0x00018063f060(lVar4 + 0x18,uVar8);
+      lVar5 = FUN_180b4df60(lVar5,0);
+      if (lVar5 != 0) {
+        uVar8 = FUN_1815fb3d0(lVar5,_DAT_1855d2e00);
+        *(undefined8 *)(lVar4 + 0x20) = uVar8;
+        func_0x00018063f060(lVar4 + 0x20,uVar8);
+        cVar2 = FUN_184291390(plVar7,0);
+        if (cVar2 == &#x27;\0&#x27;) {
+          return;
+        }
+        if ((*(longlong *)(lVar4 + 0x18) != 0) &amp;&amp;
+           (lVar5 = *(longlong *)(*(longlong *)(lVar4 + 0x18) + 0x88), lVar5 != 0)) {
+          uVar3 = FUN_180adcb30(lVar5,_DAT_18436d7c0,0);
+          *(undefined4 *)(lVar4 + 0x30) = uVar3;
+          if ((*(longlong *)(lVar4 + 0x18) != 0) &amp;&amp;
+             (lVar5 = *(longlong *)(*(longlong *)(lVar4 + 0x18) + 0x58), lVar5 != 0)) {
+            uVar3 = FUN_180adcb30(lVar5,_DAT_18436d7c0,0);
+            *(undefined4 *)(lVar4 + 0x34) = uVar3;
+            if ((*(longlong *)(lVar4 + 0x20) != 0) &amp;&amp;
+               (lVar5 = *(longlong *)(*(longlong *)(lVar4 + 0x20) + 0x138), lVar5 != 0)) {
+              *(undefined8 *)(lVar4 + 0x38) = *(undefined8 *)(lVar5 + 0x48);
+              func_0x00018063f060(lVar4 + 0x38);
+              if (*(longlong *)(lVar4 + 0x20) != 0) {
+                PlayerStateMachine__SetSpellAbility
+                          (*(longlong *)(lVar4 + 0x20),*(undefined8 *)(param_1 + 0x60),0);
+                *(undefined8 *)(lVar4 + 0x40) = 0;
+                func_0x00018063f060(lVar4 + 0x40,0);
+                uVar8 = func_0x00018063fe30(_DAT_185621668);
+                FUN_182cad590(uVar8,lVar4,_DAT_185597eb0,0);
+                *(undefined8 *)(lVar4 + 0x40) = uVar8;
+                func_0x00018063f060(lVar4 + 0x40,uVar8);
+                if (*(longlong *)(lVar4 + 0x28) != 0) {
+                  BlessingManager__add_BlessingRemoved
+                            (*(longlong *)(lVar4 + 0x28),*(undefined8 *)(lVar4 + 0x40),0);
+                  return;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+</code></pre></article></html>

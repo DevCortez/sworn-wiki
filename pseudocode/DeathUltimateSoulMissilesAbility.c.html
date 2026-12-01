@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>DeathUltimateSoulMissilesAbility · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>DeathUltimateSoulMissilesAbility</h1><details><summary>Callees (1)</summary><ul><li>DeathUltimateSoulMissilesAbility__InitializeBehaviour · <a href="PlayerAbility.c.html">PlayerAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* DeathUltimateSoulMissilesAbility__CreateBehaviour | RVA 0x87f0d0 */
+
+undefined8 DeathUltimateSoulMissilesAbility__CreateBehaviour(void)
+
+{
+  undefined8 uVar1;
+  
+  if (cRam00000001858cd8a3 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185634610);
+    cRam00000001858cd8a3 = &#x27;\x01&#x27;;
+  }
+  uVar1 = func_0x00018063fe30(uRam0000000185634610);
+  func_0x00018089f300(uVar1,0);
+  return uVar1;
+}
+
+
+/* DeathUltimateSoulMissilesAbility__InitializeBehaviour | RVA 0x87f120 */
+
+void DeathUltimateSoulMissilesAbility__InitializeBehaviour(longlong param_1,longlong *param_2)
+
+{
+  undefined4 uVar1;
+  code *pcVar2;
+  bool bVar3;
+  longlong *plVar4;
+  
+  if (cRam00000001858cd8a4 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185634610);
+    cRam00000001858cd8a4 = &#x27;\x01&#x27;;
+  }
+  PlayerAbility__InitializeBehaviour(param_1,param_2,0);
+  if (param_2 != (longlong *)0x0) {
+    if ((*(byte *)(*param_2 + 0x130) &lt; *(byte *)(lRam0000000185634610 + 0x130)) ||
+       (bVar3 = true,
+       *(longlong *)
+        (*(longlong *)(*param_2 + 200) + -8 + (ulonglong)*(byte *)(lRam0000000185634610 + 0x130) * 8
+        ) != lRam0000000185634610)) {
+      bVar3 = false;
+    }
+    uVar1 = *(undefined4 *)(param_1 + 0x70);
+    plVar4 = (longlong *)0x0;
+    if (bVar3) {
+      plVar4 = param_2;
+    }
+    if (plVar4 != (longlong *)0x0) {
+      plVar4[0x1d] = *(longlong *)(param_1 + 0x68);
+      *(undefined4 *)(plVar4 + 0x1e) = uVar1;
+      *(undefined4 *)((longlong)plVar4 + 0xf4) = *(undefined4 *)(param_1 + 0x74);
+      *(undefined4 *)(plVar4 + 0x1f) = *(undefined4 *)(param_1 + 0x78);
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar2 = (code *)swi(3);
+  (*pcVar2)();
+  return;
+}
+
+</code></pre></article></html>

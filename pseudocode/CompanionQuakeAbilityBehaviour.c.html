@@ -1,0 +1,469 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>CompanionQuakeAbilityBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>CompanionQuakeAbilityBehaviour</h1><details><summary>Callers (2)</summary><ul><li>CompanionQuakeAbilityBehaviour__Quake · <a href="CompanionQuakeAbilityBehaviour.c.html">CompanionQuakeAbilityBehaviour__OnNotify</a> (0.85)</li><li>CompanionQuakeAbilityBehaviour__Reposition · <a href="CompanionQuakeAbilityBehaviour.c.html">CompanionQuakeAbilityBehaviour__OnNotify</a> (0.85)</li></ul></details><details><summary>Callees (6)</summary><ul><li>CompanionQuakeAbilityBehaviour__OnAbilityUpdate · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>CompanionQuakeAbilityBehaviour__OnBehaviourComplete · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>CompanionQuakeAbilityBehaviour__OnNotify · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>CompanionQuakeAbilityBehaviour__OnNotify · <a href="CompanionQuakeAbilityBehaviour.c.html">CompanionQuakeAbilityBehaviour__Quake</a> (0.85)</li><li>CompanionQuakeAbilityBehaviour__OnNotify · <a href="CompanionQuakeAbilityBehaviour.c.html">CompanionQuakeAbilityBehaviour__Reposition</a> (0.85)</li><li>CompanionQuakeAbilityBehaviour__OnPrepareData · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* CompanionQuakeAbilityBehaviour__OnPrepareData | RVA 0x939e20 */
+
+/* WARNING: Possible PIC construction at 0x000180939ec9: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x000180939ece) */
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+ulonglong CompanionQuakeAbilityBehaviour__OnPrepareData(longlong param_1)
+
+{
+  ulonglong *puVar1;
+  ulonglong uVar2;
+  undefined8 uVar3;
+  code *pcVar4;
+  char cVar5;
+  ulonglong uVar6;
+  uint uVar7;
+  bool bVar8;
+  
+  if (cRam00000001858cdce1 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_185618698);
+    FUN_18063fc00(0x18561a898);
+    FUN_18063fc00(&amp;DAT_18562d370);
+    cRam00000001858cdce1 = &#x27;\x01&#x27;;
+  }
+  BasicCompanionAbility__InitializeBehaviour(param_1,0);
+  uVar3 = *(undefined8 *)(param_1 + 0x70);
+  if (*(int *)(_DAT_18562d370 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  cVar5 = FUN_183fd4e90(uVar3,0,0);
+  if (cVar5 != &#x27;\0&#x27;) {
+    if (*(longlong *)(param_1 + 0x70) == 0) {
+      FUN_18063fe80();
+      pcVar4 = (code *)swi(3);
+      uVar6 = (*pcVar4)();
+      return uVar6;
+    }
+    FUN_183fc9800(*(longlong *)(param_1 + 0x70),0,0);
+  }
+  uVar6 = FUN_1816abce0(*(undefined8 *)(param_1 + 0x28),_DAT_185618698);
+  *(ulonglong *)(param_1 + 0xe0) = uVar6;
+  if (_DAT_1858f6558 != 0) {
+    uVar7 = (uint)(param_1 + 0xe0U &gt;&gt; 0xc);
+    puVar1 = (ulonglong *)((ulonglong)((uVar7 &amp; 0x1fffff) &gt;&gt; 6) * 8 + 0x18593ece0);
+    do {
+      uVar6 = *puVar1;
+      LOCK();
+      uVar2 = *puVar1;
+      bVar8 = uVar6 == uVar2;
+      if (bVar8) {
+        *puVar1 = uVar6 | 1L &lt;&lt; (uVar7 &amp; 0x3f);
+      }
+      else {
+        uVar6 = uVar2;
+      }
+      UNLOCK();
+    } while (!bVar8);
+  }
+  return uVar6;
+}
+
+
+/* CompanionQuakeAbilityBehaviour__OnNotify | RVA 0x939bf0 */
+
+void CompanionQuakeAbilityBehaviour__OnNotify
+               (longlong param_1,undefined4 *param_2,longlong *param_3,undefined8 param_4)
+
+{
+  code *pcVar1;
+  char cVar2;
+  undefined8 *puVar3;
+  longlong lVar4;
+  undefined4 uVar5;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  if (cRam00000001858cdce2 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855e2e00);
+    FUN_18063fc00(0x1855e33e8);
+    FUN_18063fc00(0x1855e5850);
+    FUN_18063fc00(0x1855e2b88);
+    cRam00000001858cdce2 = &#x27;\x01&#x27;;
+  }
+  if (param_3 != (longlong *)0x0) {
+    if ((*(byte *)(lRam00000001855e33e8 + 0x130) &lt;= *(byte *)(*param_3 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_3 + 200) + -8 +
+         (ulonglong)*(byte *)(lRam00000001855e33e8 + 0x130) * 8) == lRam00000001855e33e8)) {
+      if (*(longlong *)(param_1 + 0x28) == 0) goto code_r0x000180939e11;
+      cVar2 = func_0x00018121d280(*(longlong *)(param_1 + 0x28),0);
+      if (cVar2 != &#x27;\0&#x27;) {
+        puVar3 = (undefined8 *)CompanionQuakeAbilityBehaviour__Reposition(&amp;uStack_18,param_1,0);
+        uVar5 = *(undefined4 *)(puVar3 + 1);
+        *(undefined8 *)(param_1 + 0xd0) = *puVar3;
+        *(undefined4 *)(param_1 + 0xd8) = uVar5;
+        *(undefined1 *)(param_1 + 0xe8) = 1;
+      }
+    }
+    if ((*(byte *)(lRam00000001855e5850 + 0x130) &lt;= *(byte *)(*param_3 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_3 + 200) + -8 +
+         (ulonglong)*(byte *)(lRam00000001855e5850 + 0x130) * 8) == lRam00000001855e5850)) {
+      uVar5 = FUN_183fdffa0(0);
+      *(undefined4 *)(param_1 + 0xec) = uVar5;
+      *(float *)(param_1 + 0xf0) = (float)(double)param_3[3];
+      if (*(longlong *)(param_1 + 0x28) == 0) {
+code_r0x000180939e11:
+        FUN_18063fe80();
+        pcVar1 = (code *)swi(3);
+        (*pcVar1)();
+        return;
+      }
+      lVar4 = FUN_183fca160(*(longlong *)(param_1 + 0x28),0);
+      if (lVar4 == 0) goto code_r0x000180939e11;
+      puVar3 = (undefined8 *)FUN_183fe5ad0(&amp;uStack_18,lVar4,0);
+      uVar5 = *(undefined4 *)(puVar3 + 1);
+      *(undefined8 *)(param_1 + 0xf4) = *puVar3;
+      *(undefined4 *)(param_1 + 0xfc) = uVar5;
+      if (*(longlong *)(param_1 + 0x78) == 0) goto code_r0x000180939e11;
+      *(undefined1 *)(*(longlong *)(param_1 + 0x78) + 0x89) = 1;
+      if (*(longlong *)(param_1 + 0xe0) == 0) goto code_r0x000180939e11;
+      cVar2 = FUN_18157ae10(*(longlong *)(param_1 + 0xe0),*(undefined1 *)(param_1 + 0x98),
+                            uRam00000001855e2b88);
+      if (cVar2 != &#x27;\0&#x27;) {
+        CompanionQuakeAbilityBehaviour__Quake(param_1,0);
+      }
+    }
+    if ((*(byte *)(lRam00000001855e2e00 + 0x130) &lt;= *(byte *)(*param_3 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_3 + 200) + -8 +
+         (ulonglong)*(byte *)(lRam00000001855e2e00 + 0x130) * 8) == lRam00000001855e2e00)) {
+      CompanionQuakeAbilityBehaviour__Quake(param_1,0);
+    }
+  }
+  uStack_18 = *param_2;
+  uStack_14 = param_2[1];
+  uStack_10 = param_2[2];
+  uStack_c = param_2[3];
+  BasicCompanionAbility__InitializeBehaviour(param_1,&amp;uStack_18,param_3,param_4,0);
+  return;
+}
+
+
+/* CompanionQuakeAbilityBehaviour__OnBehaviourComplete | RVA 0x939b50 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void CompanionQuakeAbilityBehaviour__OnBehaviourComplete
+               (longlong param_1,undefined8 param_2,undefined8 param_3,undefined8 param_4)
+
+{
+  undefined8 uVar1;
+  longlong lVar2;
+  code *pcVar3;
+  char cVar4;
+  undefined8 unaff_RDI;
+  
+  if (cRam00000001858cdce3 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18562d370);
+    cRam00000001858cdce3 = &#x27;\x01&#x27;;
+  }
+  BasicCompanionAbility__InitializeBehaviour(param_1,0);
+  if (*(longlong *)(param_1 + 0x78) != 0) {
+    *(undefined1 *)(*(longlong *)(param_1 + 0x78) + 0x89) = 0;
+    uVar1 = *(undefined8 *)(param_1 + 0x70);
+    if (*(int *)(_DAT_18562d370 + 0xe0) == 0) {
+      func_0x0001806052a0();
+    }
+    cVar4 = FUN_183fd4e90(uVar1,0,0);
+    if (cVar4 == &#x27;\0&#x27;) {
+      return;
+    }
+    lVar2 = *(longlong *)(param_1 + 0x70);
+    if (lVar2 != 0) {
+      if (_DAT_1858ed288 == (code *)0x0) {
+        _DAT_1858ed288 = (code *)FUN_18063fee0(&amp;UNK_18452c840,1,0,param_4,unaff_RDI);
+      }
+                    /* WARNING: Could not recover jumptable at 0x000183fc983f. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      (*_DAT_1858ed288)(lVar2,1);
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar3 = (code *)swi(3);
+  (*pcVar3)();
+  return;
+}
+
+
+/* CompanionQuakeAbilityBehaviour__OnAbilityUpdate | RVA 0x9398d0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void CompanionQuakeAbilityBehaviour__OnAbilityUpdate(longlong param_1)
+
+{
+  float fVar1;
+  undefined8 uVar2;
+  undefined8 uVar3;
+  longlong *plVar4;
+  code *pcVar5;
+  char cVar6;
+  longlong lVar7;
+  undefined8 *puVar8;
+  float fVar9;
+  float fVar10;
+  float fVar11;
+  float fVar12;
+  float fVar13;
+  undefined8 uStack_68;
+  float fStack_60;
+  undefined8 uStack_58;
+  float fStack_50;
+  
+  BasicCompanionAbility__InitializeBehaviour(param_1,0);
+  if (*(longlong *)(param_1 + 0x28) == 0) goto code_r0x000180939b48;
+  cVar6 = func_0x00018121d280(*(longlong *)(param_1 + 0x28),0);
+  if (cVar6 != &#x27;\0&#x27;) {
+    if (*(char *)(param_1 + 0xe8) != &#x27;\0&#x27;) {
+      plVar4 = *(longlong **)(param_1 + 0x88);
+      fVar1 = *(float *)(param_1 + 0xd0);
+      if ((*(longlong *)(param_1 + 0x28) == 0) ||
+         (lVar7 = FUN_183fca160(*(longlong *)(param_1 + 0x28),0), lVar7 == 0))
+      goto code_r0x000180939b48;
+      lVar7 = FUN_183fe5ad0(&amp;uStack_58,lVar7,0);
+      fVar9 = *(float *)(param_1 + 0xd8);
+      fVar13 = *(float *)(lVar7 + 4);
+      if ((*(longlong *)(param_1 + 0x28) == 0) ||
+         (lVar7 = FUN_183fca160(*(longlong *)(param_1 + 0x28),0), lVar7 == 0))
+      goto code_r0x000180939b48;
+      puVar8 = (undefined8 *)FUN_183fe5ad0(&amp;uStack_58,lVar7,0);
+      uStack_68 = *puVar8;
+      if (plVar4 == (longlong *)0x0) goto code_r0x000180939b48;
+      uStack_68 = CONCAT44(fVar13 - (float)((ulonglong)uStack_68 &gt;&gt; 0x20),fVar1 - (float)uStack_68);
+      fStack_60 = fVar9 - *(float *)(puVar8 + 1);
+      (**(code **)(*plVar4 + 0x288))(plVar4,&amp;uStack_68,1,*(undefined8 *)(*plVar4 + 0x290));
+    }
+    if (*(float *)(param_1 + 0xec) != 0.0) {
+      fVar9 = (float)FUN_183fdffa0(0);
+      fVar1 = _DAT_18436d7c0;
+      fVar9 = (fVar9 - *(float *)(param_1 + 0xec)) / *(float *)(param_1 + 0xf0);
+      if (_DAT_18436d7c0 &lt;= fVar9) {
+        fVar9 = _DAT_18436d7c0;
+      }
+      if (*(longlong *)(param_1 + 0xb0) != 0) {
+        fVar10 = (float)FUN_183f6b1d0(*(longlong *)(param_1 + 0xb0),fVar9,0);
+        uVar2 = *(undefined8 *)(param_1 + 0xd0);
+        uVar3 = *(undefined8 *)(param_1 + 0xf4);
+        fVar13 = 0.0;
+        if (0.0 &lt;= fVar10) {
+          if (fVar1 &lt; fVar10) {
+            fVar13 = fVar1;
+          }
+          else {
+            fVar13 = fVar10;
+          }
+        }
+        uStack_68._0_4_ = (float)uVar2;
+        uStack_68._4_4_ = (float)((ulonglong)uVar2 &gt;&gt; 0x20);
+        uStack_58._0_4_ = (float)uVar3;
+        uStack_58._4_4_ = (float)((ulonglong)uVar3 &gt;&gt; 0x20);
+        fVar11 = ((float)uStack_68 - (float)uStack_58) * fVar13 + (float)uStack_58;
+        fVar12 = (uStack_68._4_4_ - uStack_58._4_4_) * fVar13 + uStack_58._4_4_;
+        uStack_68 = uVar2;
+        uStack_58 = uVar3;
+        if (*(longlong *)(param_1 + 0x88) != 0) {
+          uStack_58 = CONCAT44(fVar12,fVar11);
+          fStack_50 = (*(float *)(param_1 + 0xd8) - *(float *)(param_1 + 0xfc)) * fVar13 +
+                      *(float *)(param_1 + 0xfc);
+          FUN_180ad0080(*(longlong *)(param_1 + 0x88),&amp;uStack_58,0,0);
+          if ((fVar10 != fVar1) &amp;&amp; (fVar9 != fVar1)) {
+            return;
+          }
+          *(undefined4 *)(param_1 + 0xec) = 0;
+          if (*(longlong *)(param_1 + 0x78) != 0) {
+            *(undefined1 *)(*(longlong *)(param_1 + 0x78) + 0x89) = 0;
+            return;
+          }
+        }
+      }
+code_r0x000180939b48:
+      FUN_18063fe80();
+      pcVar5 = (code *)swi(3);
+      (*pcVar5)();
+      return;
+    }
+  }
+  return;
+}
+
+
+/* CompanionQuakeAbilityBehaviour__Reposition | RVA 0x93a070 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+ulonglong * CompanionQuakeAbilityBehaviour__Reposition(ulonglong *param_1,longlong param_2)
+
+{
+  undefined8 uVar1;
+  code *pcVar2;
+  float fVar3;
+  float fVar4;
+  float fVar5;
+  char cVar6;
+  longlong lVar7;
+  ulonglong *puVar8;
+  longlong *plVar9;
+  undefined8 *puVar10;
+  int iVar11;
+  float fVar12;
+  float fVar13;
+  float fVar14;
+  undefined8 in_stack_ffffffffffffff18;
+  undefined4 uVar15;
+  ulonglong uStack_d8;
+  float fStack_d0;
+  undefined1 auStack_c8 [16];
+  undefined8 uStack_b8;
+  undefined4 uStack_b0;
+  undefined4 uStack_ac;
+  undefined8 uStack_a8;
+  undefined8 uStack_a0;
+  undefined8 uStack_98;
+  undefined8 uStack_90;
+  undefined4 uStack_88;
+  
+  uVar15 = (undefined4)((ulonglong)in_stack_ffffffffffffff18 &gt;&gt; 0x20);
+  if (cRam00000001858cdce4 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185615b20);
+    cRam00000001858cdce4 = &#x27;\x01&#x27;;
+  }
+  lVar7 = *(longlong *)(param_2 + 0x28);
+  *param_1 = 0;
+  *(undefined4 *)(param_1 + 1) = 0;
+  uStack_88 = 0;
+  uStack_a8 = 0;
+  uStack_a0 = 0;
+  uStack_98 = 0;
+  uStack_90 = 0;
+  if ((lVar7 != 0) &amp;&amp; (lVar7 = FUN_183fca160(lVar7,0), lVar7 != 0)) {
+    puVar8 = (ulonglong *)FUN_183fe5ad0(auStack_c8,lVar7,0);
+    lVar7 = *(longlong *)(param_2 + 0x48);
+    uStack_d8 = *puVar8;
+    fStack_d0 = *(float *)(puVar8 + 1);
+    *param_1 = uStack_d8;
+    *(float *)(param_1 + 1) = fStack_d0;
+    if (lVar7 != 0) {
+      plVar9 = (longlong *)FUN_180ad8480(&amp;uStack_b8,lVar7,0,0,CONCAT44(uVar15,_UNK_18436d8f8),0);
+      if ((char)plVar9[1] != &#x27;\0&#x27;) {
+        if ((*plVar9 == 0) || (lVar7 = FUN_183fd0f90(*plVar9,0), lVar7 == 0)) goto DAT_18093a338;
+        puVar8 = (ulonglong *)FUN_183fe5ad0(auStack_c8,lVar7,0);
+        uStack_d8 = *puVar8;
+        fStack_d0 = *(float *)(puVar8 + 1);
+      }
+      fVar5 = fStack_d0;
+      fVar3 = _DAT_18436d848;
+      iVar11 = 0;
+      if (0 &lt; *(int *)(param_2 + 0xbc)) {
+        fVar4 = (float)uStack_d8;
+        do {
+          puVar10 = (undefined8 *)FUN_183fd6f00(auStack_c8,0);
+          fVar13 = *(float *)(puVar10 + 1);
+          uVar1 = *puVar10;
+          fVar12 = (float)FUN_183fd6e30(*(float *)(param_2 + 0xb8) * fVar3,
+                                        *(undefined4 *)(param_2 + 0xb8),0);
+          uVar15 = *(undefined4 *)(param_2 + 0xb8);
+          fVar14 = fVar13 * fVar12 + fVar5;
+          fVar13 = (float)uVar1 * fVar12 + fVar4;
+          if (*(int *)(lRam0000000185615b20 + 0xe0) == 0) {
+            uStack_b8 = uVar1;
+            func_0x0001806052a0(lRam0000000185615b20);
+          }
+          puVar10 = *(undefined8 **)(lRam0000000185615b20 + 0xb8);
+          uStack_d8 = (ulonglong)(uint)fVar13;
+          uStack_b8 = *puVar10;
+          uStack_b0 = *(undefined4 *)(puVar10 + 1);
+          uStack_ac = *(undefined4 *)((longlong)puVar10 + 0xc);
+          fStack_d0 = fVar14;
+          cVar6 = FUN_183f42b80(&amp;uStack_d8,&amp;uStack_a8,uVar15,&amp;uStack_b8,0);
+          if (cVar6 != &#x27;\0&#x27;) {
+            *param_1 = (ulonglong)(uint)fVar13;
+            *(float *)(param_1 + 1) = fVar14;
+            return param_1;
+          }
+          iVar11 = iVar11 + 1;
+        } while (iVar11 &lt; *(int *)(param_2 + 0xbc));
+      }
+      return param_1;
+    }
+  }
+DAT_18093a338:
+  FUN_18063fe80();
+  pcVar2 = (code *)swi(3);
+  puVar8 = (ulonglong *)(*pcVar2)();
+  return puVar8;
+}
+
+
+/* CompanionQuakeAbilityBehaviour__Quake | RVA 0x939f10 */
+
+void CompanionQuakeAbilityBehaviour__Quake(longlong param_1)
+
+{
+  undefined4 uVar1;
+  undefined8 uVar2;
+  uint uVar3;
+  undefined4 uVar4;
+  code *pcVar5;
+  char cVar6;
+  longlong lVar7;
+  undefined8 *puVar8;
+  uint uStack_58;
+  undefined4 uStack_54;
+  undefined8 uStack_50;
+  undefined4 uStack_48;
+  undefined4 uStack_44;
+  undefined8 uStack_38;
+  undefined8 uStack_30;
+  undefined8 uStack_28;
+  
+  if (cRam00000001858cdce5 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855bc970);
+    cRam00000001858cdce5 = &#x27;\x01&#x27;;
+  }
+  if (*(longlong *)(param_1 + 0x90) != 0) {
+    cVar6 = FUN_184291320(*(longlong *)(param_1 + 0x90),0);
+    if (cVar6 == &#x27;\0&#x27;) {
+      return;
+    }
+    uStack_28 = 0;
+    uStack_38 = 0;
+    uStack_30 = 0;
+    if (*(longlong *)(param_1 + 0x18) != 0) {
+      uVar3 = *(uint *)(*(longlong *)(param_1 + 0x18) + 0x18);
+      uStack_38 = (ulonglong)uVar3;
+      if ((*(longlong *)(param_1 + 0xe0) != 0) &amp;&amp;
+         (lVar7 = FUN_18157ad50(*(longlong *)(param_1 + 0xe0),uRam00000001855bc970), lVar7 != 0)) {
+        uVar1 = *(undefined4 *)(lVar7 + 0x80);
+        uStack_38 = CONCAT44(6,(undefined4)uStack_38);
+        if ((*(longlong *)(param_1 + 0x28) != 0) &amp;&amp;
+           (lVar7 = FUN_183fca160(*(longlong *)(param_1 + 0x28),0), lVar7 != 0)) {
+          puVar8 = (undefined8 *)FUN_183fe5ad0(&amp;uStack_58,lVar7,0);
+          uVar2 = *puVar8;
+          uVar4 = *(undefined4 *)(puVar8 + 1);
+          if ((*(longlong *)(param_1 + 0x90) != 0) &amp;&amp;
+             (uStack_54 = (undefined4)(uStack_38 &gt;&gt; 0x20), uStack_58 = uVar3, uStack_50 = uVar2,
+             uStack_48 = uVar4, uStack_44 = uVar1, *(longlong *)(param_1 + 0x100) != 0)) {
+            uStack_28 = CONCAT44(uVar1,uVar4);
+            uStack_38 = CONCAT44(uStack_54,uVar3);
+            uStack_30 = uVar2;
+            FUN_180a6e550(*(longlong *)(param_1 + 0x100),
+                          *(undefined2 *)(*(longlong *)(param_1 + 0x90) + 0x50),&amp;uStack_38,0);
+            return;
+          }
+        }
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar5 = (code *)swi(3);
+  (*pcVar5)();
+  return;
+}
+
+</code></pre></article></html>

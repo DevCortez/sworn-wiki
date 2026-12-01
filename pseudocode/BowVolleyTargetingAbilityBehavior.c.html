@@ -1,0 +1,173 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>BowVolleyTargetingAbilityBehavior · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>BowVolleyTargetingAbilityBehavior</h1><details><summary>Callees (5)</summary><ul><li>BowVolleyTargetingAbilityBehavior__OnAbilityActivated · <a href="AreaOfEffectTargetingPlayerAbilityBehaviour.c.html">AreaOfEffectTargetingPlayerAbilityBehaviour__OnAbilityActivated</a> (0.5)</li><li>BowVolleyTargetingAbilityBehavior__OnAbilityActivated · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BowVolleyTargetingAbilityBehavior__OnAbilityActivated · <a href="PlayerStateMachine.c.html">PlayerStateMachine__AbilityTutorialActionPerformed</a> (0.5)</li><li>BowVolleyTargetingAbilityBehavior__OnPrepareAbility · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BowVolleyTargetingAbilityBehavior__OnPrepareAbility · <a href="SkillTreeFloatMetaUpgrade.c.html">SkillTreeFloatMetaUpgrade__GetLevelValue</a> (0.5)</li></ul></details><pre><code>
+/* BowVolleyTargetingAbilityBehavior__OnPrepareAbility | RVA 0x98ef90 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void BowVolleyTargetingAbilityBehavior__OnPrepareAbility(longlong param_1)
+
+{
+  float fVar1;
+  code *pcVar2;
+  longlong lVar3;
+  char cVar4;
+  undefined4 uVar5;
+  longlong lVar6;
+  float fVar7;
+  
+  if (cRam00000001858cdfb1 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855f4318);
+    FUN_18063fc00(0x1855f0418);
+    FUN_18063fc00(0x1855f95d8);
+    FUN_18063fc00(&amp;DAT_18561b298);
+    cRam00000001858cdfb1 = &#x27;\x01&#x27;;
+  }
+  lVar6 = FUN_1816abce0(*(undefined8 *)(param_1 + 0x30),_DAT_18561b298);
+  if (lVar6 == 0) {
+code_r0x00018098f091:
+    FUN_18063fe80();
+    pcVar2 = (code *)swi(3);
+    (*pcVar2)();
+    return;
+  }
+  cVar4 = FUN_1816a6110(lVar6,*(undefined1 *)(param_1 + 0xa0),uRam00000001855f95d8);
+  if (cVar4 != &#x27;\0&#x27;) {
+    lVar3 = FUN_1816a6050(lVar6,uRam00000001855f0418);
+    uVar5 = FUN_1816a5fc0(lVar6,*(undefined1 *)(param_1 + 0xa0),uRam00000001855f4318);
+    fVar1 = *(float *)(param_1 + 0x108);
+    if (lVar3 == 0) goto code_r0x00018098f091;
+    fVar7 = (float)SkillTreeFloatMetaUpgrade__GetLevelValue(lVar3,uVar5,0);
+    *(float *)(param_1 + 0x108) = (fVar7 + _DAT_18436d7c0) * fVar1;
+  }
+  BasicCompanionAbility__InitializeBehaviour(param_1,0);
+  lVar6 = *(longlong *)(param_1 + 0x88);
+  if (lVar6 == 0) {
+    FUN_18063fe80();
+    pcVar2 = (code *)swi(3);
+    (*pcVar2)();
+    return;
+  }
+  uVar5 = *(undefined4 *)(param_1 + 0x20);
+  *(undefined4 *)(lVar6 + 0x1cc) = *(undefined4 *)(param_1 + 0xb8);
+  *(undefined4 *)(lVar6 + 0x1c8) = uVar5;
+  *(undefined1 *)(lVar6 + 0x1d0) = 1;
+  return;
+}
+
+
+/* BowVolleyTargetingAbilityBehavior__OnAbilityActivated | RVA 0x98eed0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void BowVolleyTargetingAbilityBehavior__OnAbilityActivated
+               (longlong param_1,undefined8 *param_2,undefined8 param_3)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  code *pcVar3;
+  char cVar4;
+  undefined8 uVar5;
+  float fStackX_8;
+  float fStackX_c;
+  undefined1 auStackX_10 [24];
+  undefined8 uStack_78;
+  undefined8 uStack_70;
+  undefined8 uStack_68;
+  longlong lStack_60;
+  undefined8 uStack_58;
+  undefined8 uStack_50;
+  undefined8 uStack_48;
+  undefined *puStack_40;
+  undefined8 uStack_38;
+  undefined8 uStack_18;
+  undefined4 uStack_10;
+  
+  uStack_18 = *param_2;
+  uStack_10 = *(undefined4 *)(param_2 + 1);
+  puStack_40 = &amp;UNK_18098eef7;
+  AreaOfEffectTargetingPlayerAbilityBehaviour__OnAbilityActivated
+            ((int)uStack_18,&amp;uStack_18,param_3,0);
+  if (*(longlong *)(param_1 + 0x30) != 0) {
+    puStack_40 = &amp;UNK_18098ef0b;
+    cVar4 = FUN_184291390(*(longlong *)(param_1 + 0x30),0);
+    if (cVar4 == &#x27;\0&#x27;) {
+      return;
+    }
+    if (*(longlong *)(param_1 + 0x88) != 0) {
+      puStack_40 = &amp;UNK_18098ef22;
+      PlayerStateMachine__AbilityTutorialActionPerformed(*(longlong *)(param_1 + 0x88),0);
+      puStack_40 = &amp;UNK_18098ef2f;
+      uVar5 = FUN_180a9e640(*(undefined4 *)(param_1 + 0x198),0);
+      if (DAT_1858cd5c2 == &#x27;\0&#x27;) {
+        puStack_40 = &amp;UNK_18098ef49;
+        FUN_18063fc00(&amp;DAT_185610c18);
+        DAT_1858cd5c2 = &#x27;\x01&#x27;;
+      }
+      lVar1 = **(longlong **)(_DAT_185610c18 + 0xb8);
+      if (lVar1 != 0) {
+        fStackX_8 = (float)uVar5;
+        fStackX_c = (float)((ulonglong)uVar5 &gt;&gt; 0x20);
+        if (DAT_1858cea54 == &#x27;\0&#x27;) {
+          FUN_18063fc00(0x18559d928,fStackX_c,fStackX_8,0);
+          FUN_18063fc00(&amp;DAT_1855d3bc0);
+          DAT_1858cea54 = &#x27;\x01&#x27;;
+        }
+        auStackX_10[0] = 0;
+        if ((fStackX_c != 0.0) &amp;&amp; (fStackX_8 != 0.0)) {
+          if (*(int *)(_DAT_1855d3bc0 + 0xe0) == 0) {
+            func_0x0001806052a0();
+          }
+          if (DAT_1858cd4df == &#x27;\0&#x27;) {
+            FUN_18063fc00(&amp;DAT_1855d3bc0);
+            DAT_1858cd4df = &#x27;\x01&#x27;;
+          }
+          if (*(int *)(_DAT_1855d3bc0 + 0xe0) == 0) {
+            func_0x0001806052a0();
+          }
+          lVar2 = *(longlong *)(*(longlong *)(_DAT_1855d3bc0 + 0xb8) + 0x20);
+          if (lVar2 == 0) {
+            FUN_18063fe80();
+            pcVar3 = (code *)swi(3);
+            (*pcVar3)();
+            return;
+          }
+          if (*(char *)(lVar2 + 0x28) != &#x27;\0&#x27;) {
+            uVar5 = FUN_1839a3900(lVar1,0);
+            if (DAT_1858cea59 == &#x27;\0&#x27;) {
+              FUN_18063fc00(&amp;DAT_185612e38);
+              DAT_1858cea59 = &#x27;\x01&#x27;;
+            }
+            uStack_78 = 0;
+            uStack_68 = 0;
+            lStack_60 = 0;
+            uStack_58 = 0;
+            uStack_50 = 0;
+            uStack_48 = 0;
+            puStack_40 = (undefined *)0x0;
+            uStack_38 = 0;
+            uStack_70 = 0;
+            func_0x00018063f060(&amp;uStack_70,0);
+            lStack_60 = lVar1;
+            func_0x00018063f060(&amp;lStack_60,lVar1);
+            uStack_68 = CONCAT44(uStack_68._4_4_,fStackX_c);
+            uStack_58 = CONCAT44(uStack_58._4_4_,fStackX_8);
+            uStack_50 = uVar5;
+            func_0x00018063f060(&amp;uStack_50,0);
+            uStack_78 = CONCAT44(uStack_78._4_4_,0xffffffff);
+            FUN_18156caf0(&amp;uStack_70,&amp;uStack_78,_DAT_185612e38);
+            auStackX_10[0] = 0;
+            BasicCompanionAbility__InitializeBehaviour(auStackX_10,0);
+          }
+        }
+        return;
+      }
+    }
+  }
+  puStack_40 = &amp;UNK_18098ef8a;
+  FUN_18063fe80();
+  pcVar3 = (code *)swi(3);
+  (*pcVar3)();
+  return;
+}
+
+</code></pre></article></html>

@@ -1,0 +1,242 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>ParagonBlessing · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>ParagonBlessing</h1><details><summary>Callers (3)</summary><ul><li>ParagonBlessing__IsValid · <a href="DuoBlessing.c.html">DuoBlessing__IsValid</a> (0.5)</li><li>ParagonBlessing__IsValid · <a href="IgniteMoreDamageIfImmolateBlessing.c.html">IgniteMoreDamageIfImmolateBlessing__IsValid</a> (0.5)</li><li>ParagonBlessing__IsValid · <a href="RoundTableBlessing.c.html">RoundTableBlessing__IsValid</a> (0.5)</li></ul></details><details><summary>Callees (2)</summary><ul><li>ParagonBlessing__IsValid · <a href="Blessing.c.html">Blessing__IsValid</a> (0.5)</li><li>ParagonBlessing__IsValid · <a href="BlessingManager.c.html">BlessingManager__HasBlessing</a> (0.5)</li></ul></details><pre><code>
+/* ParagonBlessing__get_ReservedAbilitySlot | RVA 0xa836a0 */
+
+undefined4 ParagonBlessing__get_ReservedAbilitySlot(longlong param_1)
+
+{
+  return *(undefined4 *)(param_1 + 0x48);
+}
+
+
+/* ParagonBlessing__IsValid | RVA 0xa82f20 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+ulonglong ParagonBlessing__IsValid
+                    (longlong param_1,undefined1 param_2,longlong param_3,undefined8 param_4,
+                    undefined8 param_5,undefined1 param_6)
+
+{
+  code *pcVar1;
+  bool bVar2;
+  char cVar3;
+  uint uVar4;
+  undefined8 *puVar5;
+  longlong lVar6;
+  longlong *plVar7;
+  ulonglong uVar8;
+  undefined8 uVar9;
+  uint uVar10;
+  longlong *plVar11;
+  longlong lVar12;
+  longlong lStack_78;
+  undefined8 uStack_70;
+  undefined8 *puStack_68;
+  longlong lStack_60;
+  longlong lStack_58;
+  longlong *plStack_50;
+  
+  if (cRam00000001858ce982 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855d2e00);
+    FUN_18063fc00(&amp;DAT_1855cfe88);
+    FUN_18063fc00(0x1855f0630);
+    FUN_18063fc00(0x1855f9000);
+    FUN_18063fc00(&amp;DAT_1855d1d00);
+    FUN_18063fc00(0x1855fa1d8);
+    FUN_18063fc00(0x1855fd6d8);
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(&amp;DAT_18561b298);
+    FUN_18063fc00(&amp;DAT_18562d370);
+    FUN_18063fc00(&amp;DAT_18559a520);
+    cRam00000001858ce982 = &#x27;\x01&#x27;;
+  }
+  lStack_78 = 0;
+  puVar5 = (undefined8 *)FUN_1816abce0(param_3,_DAT_185618898);
+  puStack_68 = puVar5;
+  if (*(int *)(param_1 + 0x48) == 0) {
+code_r0x000180a8326f:
+    uVar10 = 0;
+    lVar6 = *(longlong *)(param_1 + 0x58);
+    if (lVar6 != 0) {
+      lVar12 = 0x20;
+      for (; (int)uVar10 &lt; *(int *)(lVar6 + 0x18); uVar10 = uVar10 + 1) {
+        lVar6 = *(longlong *)(param_1 + 0x58);
+        if (lVar6 == 0) goto code_r0x000180a8358d;
+        if (*(uint *)(lVar6 + 0x18) &lt;= uVar10) goto code_r0x000180a835aa;
+        if ((*(longlong *)(lVar12 + lVar6) == 0) ||
+           (uVar9 = func_0x00018319dae0(*(longlong *)(lVar12 + lVar6),0), param_3 == 0))
+        goto code_r0x000180a8358d;
+        cVar3 = BlessingManager__HasBlessing(param_3,param_2,uVar9,0);
+        if (cVar3 != &#x27;\0&#x27;) break;
+        if (*(longlong *)(param_1 + 0x58) == 0) goto code_r0x000180a8358d;
+        uVar4 = *(int *)(*(longlong *)(param_1 + 0x58) + 0x18) - 1;
+        uVar8 = (ulonglong)uVar4;
+        if (uVar10 == uVar4) goto code_r0x000180a83535;
+        lVar12 = lVar12 + 8;
+        lVar6 = *(longlong *)(param_1 + 0x58);
+      }
+      lVar6 = *(longlong *)(param_1 + 0x60);
+      uVar10 = 0;
+      if (lVar6 != 0) {
+        plVar7 = (longlong *)(lVar6 + 0x20);
+        for (; (int)uVar10 &lt; *(int *)(lVar6 + 0x18); uVar10 = uVar10 + 1) {
+          if (*(uint *)(lVar6 + 0x18) &lt;= uVar10) goto code_r0x000180a835aa;
+          if ((*plVar7 == 0) || (func_0x00018319dae0(*plVar7,0), param_3 == 0))
+          goto code_r0x000180a8358d;
+          uVar8 = BlessingManager__HasBlessing();
+          if ((char)uVar8 == &#x27;\0&#x27;) goto code_r0x000180a83535;
+          plVar7 = plVar7 + 1;
+        }
+        lVar6 = *(longlong *)(param_1 + 0x68);
+        uVar10 = 0;
+        if (lVar6 != 0) {
+          plVar7 = (longlong *)(lVar6 + 0x20);
+          for (; (int)uVar10 &lt; *(int *)(lVar6 + 0x18); uVar10 = uVar10 + 1) {
+            if (*(uint *)(lVar6 + 0x18) &lt;= uVar10) goto code_r0x000180a835aa;
+            if ((*plVar7 == 0) || (func_0x00018319dae0(*plVar7,0), param_3 == 0))
+            goto code_r0x000180a8358d;
+            uVar8 = BlessingManager__HasBlessing();
+            if ((char)uVar8 != &#x27;\0&#x27;) goto code_r0x000180a83535;
+            plVar7 = plVar7 + 1;
+          }
+          if (puVar5 != (undefined8 *)0x0) {
+            lVar6 = FUN_180b41790(puVar5,param_2,0);
+            if (lVar6 != 0) {
+              uVar9 = FUN_180b4df60(lVar6,0);
+              if (*(int *)(_DAT_18562d370 + 0xe0) == 0) {
+                func_0x0001806052a0();
+              }
+              cVar3 = FUN_183fd4e90(uVar9,0,0);
+              if (cVar3 != &#x27;\0&#x27;) {
+                lVar6 = FUN_180b4df60(lVar6,0);
+                if (lVar6 != 0) {
+                  lStack_58 = FUN_1815fb3d0(lVar6,_DAT_1855d2e00);
+                  lStack_60 = *(longlong *)(param_1 + 0x70);
+                  uVar10 = 0;
+                  if (lStack_60 != 0) {
+                    puStack_68 = (undefined8 *)(lStack_60 + 0x20);
+                    for (; (int)uVar10 &lt; *(int *)(lStack_60 + 0x18); uVar10 = uVar10 + 1) {
+                      if (*(uint *)(lStack_60 + 0x18) &lt;= uVar10) {
+code_r0x000180a835aa:
+                        FUN_18063fe70();
+                        pcVar1 = (code *)swi(3);
+                        uVar8 = (*pcVar1)();
+                        return uVar8;
+                      }
+                      uStack_70 = *puStack_68;
+                      if ((lStack_58 == 0) || (*(longlong *)(lStack_58 + 0x138) == 0))
+                      goto code_r0x000180a8358d;
+                      lVar6 = *(longlong *)(*(longlong *)(lStack_58 + 0x138) + 0x48);
+                      puVar5 = (undefined8 *)(lVar6 + 0x20);
+                      uVar4 = 0;
+                      if (lVar6 == 0) goto code_r0x000180a8358d;
+                      for (; (int)uVar4 &lt; (int)*(uint *)(lVar6 + 0x18); uVar4 = uVar4 + 1) {
+                        if (*(uint *)(lVar6 + 0x18) &lt;= uVar4) goto code_r0x000180a835aa;
+                        uVar9 = *puVar5;
+                        if (*(int *)(_DAT_18562d370 + 0xe0) == 0) {
+                          func_0x0001806052a0();
+                        }
+                        uVar8 = FUN_183fd4cf0(uVar9,uStack_70,0);
+                        if ((char)uVar8 != &#x27;\0&#x27;) goto code_r0x000180a83535;
+                        puVar5 = puVar5 + 1;
+                      }
+                      puStack_68 = puStack_68 + 1;
+                    }
+                    goto code_r0x000180a83552;
+                  }
+                }
+                goto code_r0x000180a8358d;
+              }
+            }
+code_r0x000180a83552:
+            uVar8 = Blessing__IsValid(param_1,param_2,param_3,param_4,param_5,param_6,0);
+            return uVar8;
+          }
+        }
+      }
+    }
+  }
+  else if ((param_3 != 0) &amp;&amp; (lVar6 = BlessingManager__GetBlessings(param_3,param_2,0), lVar6 != 0))
+  {
+    lStack_78 = FUN_180002b40(0,uRam00000001855f0630,lVar6);
+    lStack_58 = 0;
+    plStack_50 = &amp;lStack_78;
+    do {
+      do {
+        do {
+          if (lStack_78 == 0) goto code_r0x000180a8359e;
+          cVar3 = FUN_180002b40(0,_DAT_1855d1d00);
+          if (cVar3 == &#x27;\0&#x27;) {
+            if (lStack_78 != 0) {
+              FUN_180002b40(0,_DAT_1855cfe88,lStack_78);
+            }
+            if (puVar5 == (undefined8 *)0x0) goto code_r0x000180a8358d;
+            cVar3 = func_0x00018121d280(puVar5,0);
+            if ((cVar3 != &#x27;\0&#x27;) || (cVar3 = FUN_180b43d20(puVar5,param_2,0), cVar3 == &#x27;\0&#x27;))
+            goto code_r0x000180a8326f;
+            lVar6 = FUN_1816abce0(param_3,_DAT_18561b298);
+            if (*(int *)(param_1 + 0x48) == 5) {
+              if (lVar6 == 0) goto code_r0x000180a8358d;
+              uVar8 = FUN_1816a6110(lVar6,param_2,uRam00000001855fd6d8);
+              if ((char)uVar8 == &#x27;\0&#x27;) goto code_r0x000180a83535;
+            }
+            if (*(int *)(param_1 + 0x48) != 6) goto code_r0x000180a8326f;
+            if (lVar6 == 0) goto code_r0x000180a8358d;
+            uVar8 = FUN_1816a6110(lVar6,param_2,uRam00000001855fa1d8);
+            if ((char)uVar8 != &#x27;\0&#x27;) goto code_r0x000180a8326f;
+            goto code_r0x000180a83535;
+          }
+          if (lStack_78 == 0) goto code_r0x000180a83599;
+          plVar7 = (longlong *)FUN_180002b40(0,uRam00000001855f9000);
+          if (plVar7 == (longlong *)0x0) {
+            plVar11 = (longlong *)0x0;
+          }
+          else {
+            if ((*(byte *)(*plVar7 + 0x130) &lt; *(byte *)(_DAT_18559a520 + 0x130)) ||
+               (*(longlong *)
+                 (*(longlong *)(*plVar7 + 200) + -8 +
+                 (ulonglong)*(byte *)(_DAT_18559a520 + 0x130) * 8) != _DAT_18559a520)) {
+              bVar2 = false;
+            }
+            else {
+              bVar2 = true;
+            }
+            plVar11 = (longlong *)0x0;
+            if (bVar2) {
+              plVar11 = plVar7;
+            }
+          }
+          if (*(int *)(_DAT_18562d370 + 0xe0) == 0) {
+            func_0x0001806052a0();
+          }
+          cVar3 = FUN_183fd4e90(plVar11,0,0);
+        } while (cVar3 == &#x27;\0&#x27;);
+        if (*(int *)(_DAT_18562d370 + 0xe0) == 0) {
+          func_0x0001806052a0();
+        }
+        cVar3 = FUN_183fd4e90(plVar11,param_1,0);
+      } while (cVar3 == &#x27;\0&#x27;);
+      if (plVar11 == (longlong *)0x0) goto code_r0x000180a83593;
+      uVar8 = (ulonglong)*(uint *)(param_1 + 0x48);
+    } while (*(uint *)(plVar11 + 9) != *(uint *)(param_1 + 0x48));
+    if (lStack_78 != 0) {
+      uVar8 = FUN_180002b40(0,_DAT_1855cfe88,lStack_78);
+    }
+code_r0x000180a83535:
+    return uVar8 &amp; 0xffffffffffffff00;
+  }
+code_r0x000180a8358d:
+  FUN_18063fe80();
+code_r0x000180a83593:
+  FUN_18063fe80();
+code_r0x000180a83599:
+  FUN_18063fe80();
+code_r0x000180a8359e:
+  FUN_18063fe80();
+  FUN_18060c1b0();
+  pcVar1 = (code *)swi(3);
+  uVar8 = (*pcVar1)();
+  return uVar8;
+}
+
+</code></pre></article></html>

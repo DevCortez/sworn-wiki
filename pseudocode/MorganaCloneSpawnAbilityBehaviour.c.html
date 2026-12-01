@@ -1,0 +1,158 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>MorganaCloneSpawnAbilityBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>MorganaCloneSpawnAbilityBehaviour</h1><details><summary>Callees (2)</summary><ul><li>MorganaCloneSpawnAbilityBehaviour__OnAbilityStart · <a href="MobAbilityBehaviour.c.html">MobAbilityBehaviour__OnAbilityStart</a> (0.5)</li><li>MorganaCloneSpawnAbilityBehaviour__OnAbilityUpdate · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* MorganaCloneSpawnAbilityBehaviour__OnAbilityStart | RVA 0x831860 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void MorganaCloneSpawnAbilityBehaviour__OnAbilityStart(longlong param_1)
+
+{
+  undefined4 uVar1;
+  code *pcVar2;
+  longlong lVar3;
+  undefined8 *puVar4;
+  undefined4 uStackX_8;
+  undefined2 uStackX_c;
+  undefined4 uStackX_18;
+  undefined2 uStackX_1c;
+  undefined8 uStack_38;
+  undefined4 uStack_30;
+  undefined8 uStack_28;
+  undefined8 uStack_20;
+  
+  if (cRam00000001858cd5f8 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18561cc98);
+    FUN_18063fc00(0x185604e68);
+    cRam00000001858cd5f8 = &#x27;\x01&#x27;;
+  }
+  MobAbilityBehaviour__OnAbilityStart(param_1,0);
+  lVar3 = FUN_1816abce0(*(undefined8 *)(param_1 + 0x88),_DAT_18561cc98);
+  if (*(longlong *)(param_1 + 0x88) != 0) {
+    uStackX_8 = 0;
+    uStackX_c = 0;
+    FUN_1809e11b0(&amp;uStackX_8,*(undefined2 *)(*(longlong *)(param_1 + 0x88) + 0x50),0);
+    if (lVar3 != 0) {
+      uStackX_18 = uStackX_8;
+      uStackX_1c = uStackX_c;
+      lVar3 = FUN_18172c440(lVar3,&amp;uStackX_18,uRam0000000185604e68);
+      if (lVar3 != 0) {
+        uVar1 = *(undefined4 *)(lVar3 + 0x30);
+        *(undefined8 *)(param_1 + 0xc0) = *(undefined8 *)(lVar3 + 0x28);
+        *(undefined4 *)(param_1 + 200) = uVar1;
+        uStack_38 = *(undefined8 *)(lVar3 + 0x34);
+        uStack_30 = *(undefined4 *)(lVar3 + 0x3c);
+        puVar4 = (undefined8 *)FUN_1807bd940(&amp;uStack_28,&amp;uStack_38,0);
+        uStack_38 = *puVar4;
+        uStack_30 = *(undefined4 *)(puVar4 + 1);
+        puVar4 = (undefined8 *)FUN_183fc0f30(&amp;uStack_28,&amp;uStack_38,0);
+        uStack_28 = *puVar4;
+        uStack_20 = puVar4[1];
+        if (*(longlong *)(param_1 + 0x28) != 0) {
+          lVar3 = FUN_183fca160(*(longlong *)(param_1 + 0x28),0);
+          if (lVar3 != 0) {
+            FUN_183fe6470(lVar3,&amp;uStack_28,0);
+            return;
+          }
+        }
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar2 = (code *)swi(3);
+  (*pcVar2)();
+  return;
+}
+
+
+/* MorganaCloneSpawnAbilityBehaviour__OnAbilityUpdate | RVA 0x8319c0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void MorganaCloneSpawnAbilityBehaviour__OnAbilityUpdate(longlong param_1)
+
+{
+  undefined8 uVar1;
+  undefined8 uVar2;
+  float fVar3;
+  float fVar4;
+  code *pcVar5;
+  longlong lVar6;
+  undefined8 *puVar7;
+  float fVar8;
+  double dVar9;
+  undefined1 auVar10 [16];
+  float fVar11;
+  float fStack_88;
+  float fStack_84;
+  undefined8 uStack_78;
+  float fStack_70;
+  undefined1 auStack_68 [96];
+  
+  BasicCompanionAbility__InitializeBehaviour(param_1,0);
+  uVar1 = *(undefined8 *)(param_1 + 0xc0);
+  fVar11 = *(float *)(param_1 + 200);
+  if ((*(longlong *)(param_1 + 0x88) != 0) &amp;&amp;
+     (lVar6 = FUN_183fca160(*(longlong *)(param_1 + 0x88),0), lVar6 != 0)) {
+    puVar7 = (undefined8 *)FUN_183fe5ad0(auStack_68,lVar6,0);
+    uStack_78 = *puVar7;
+    fVar3 = *(float *)(puVar7 + 1);
+    if (DAT_1858cd2b5 == &#x27;\0&#x27;) {
+      FUN_18063fc00(&amp;DAT_185613e70);
+      DAT_1858cd2b5 = &#x27;\x01&#x27;;
+    }
+    fStack_88 = (float)uVar1;
+    fStack_84 = (float)((ulonglong)uVar1 &gt;&gt; 0x20);
+    fStack_88 = fStack_88 - (float)uStack_78;
+    fStack_84 = fStack_84 - uStack_78._4_4_;
+    fVar11 = fVar11 - fVar3;
+    if (*(int *)(_DAT_185613e70 + 0xe0) == 0) {
+      func_0x0001806052a0();
+    }
+    auVar10._0_8_ = (double)(fStack_84 * fStack_84 + fStack_88 * fStack_88 + fVar11 * fVar11);
+    auVar10._8_8_ = 0;
+    if (auVar10._0_8_ &lt; 0.0) {
+      dVar9 = (double)FUN_1806a5a40();
+    }
+    else {
+      auVar10 = sqrtpd(ZEXT816(0),auVar10);
+      dVar9 = auVar10._0_8_;
+    }
+    if ((float)dVar9 &lt; *(float *)(param_1 + 0xbc)) {
+      return;
+    }
+    uStack_78 = *(undefined8 *)(param_1 + 0xc0);
+    fVar11 = *(float *)(param_1 + 200);
+    if ((*(longlong *)(param_1 + 0x88) != 0) &amp;&amp;
+       (lVar6 = FUN_183fca160(*(longlong *)(param_1 + 0x88),0), lVar6 != 0)) {
+      puVar7 = (undefined8 *)FUN_183fe5ad0(auStack_68,lVar6,0);
+      fStack_70 = fVar11 - *(float *)(puVar7 + 1);
+      uStack_78 = CONCAT44(uStack_78._4_4_ - (float)((ulonglong)*puVar7 &gt;&gt; 0x20),
+                           (float)uStack_78 - (float)*puVar7);
+      if ((*(longlong *)(param_1 + 0x88) != 0) &amp;&amp;
+         (lVar6 = FUN_183fca160(*(longlong *)(param_1 + 0x88),0), lVar6 != 0)) {
+        puVar7 = (undefined8 *)FUN_183fe5ad0(auStack_68,lVar6,0);
+        uVar1 = *puVar7;
+        fVar3 = *(float *)(puVar7 + 1);
+        puVar7 = (undefined8 *)FUN_1807bd940(auStack_68,&amp;uStack_78,0);
+        fVar11 = *(float *)(param_1 + 0xb8);
+        uVar2 = *puVar7;
+        fVar4 = *(float *)(puVar7 + 1);
+        fVar8 = (float)FUN_183fdfc10(0);
+        if ((*(longlong *)(param_1 + 0x88) != 0) &amp;&amp;
+           (lVar6 = FUN_183fca160(*(longlong *)(param_1 + 0x88),0), lVar6 != 0)) {
+          uStack_78 = CONCAT44(fVar11 * (float)((ulonglong)uVar2 &gt;&gt; 0x20) * fVar8 +
+                               (float)((ulonglong)uVar1 &gt;&gt; 0x20),
+                               fVar11 * (float)uVar2 * fVar8 + (float)uVar1);
+          fStack_70 = fVar11 * fVar4 * fVar8 + fVar3;
+          FUN_183fe6320(lVar6,&amp;uStack_78,0);
+          return;
+        }
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar5 = (code *)swi(3);
+  (*pcVar5)();
+  return;
+}
+
+</code></pre></article></html>

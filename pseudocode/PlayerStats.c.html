@@ -1,0 +1,121 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>PlayerStats · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>PlayerStats</h1><details><summary>Callers (1)</summary><ul><li>PlayerStats__get_GoldGainedPercentChange · <a href="SlashDashAbilityBehaviour.c.html">SlashDashAbilityBehaviour__OnKill</a> (0.5)</li></ul></details><pre><code>
+/* PlayerStats__get_BaseHitGracePeriod | RVA 0x752520 */
+
+undefined4 PlayerStats__get_BaseHitGracePeriod(longlong param_1)
+
+{
+  return *(undefined4 *)(param_1 + 0x10);
+}
+
+
+/* PlayerStats__get_GoldGainedPercentChange | RVA 0xcf1450 */
+
+ulonglong PlayerStats__get_GoldGainedPercentChange(longlong param_1)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  code *pcVar3;
+  undefined4 uVar4;
+  ulonglong uVar5;
+  
+  lVar2 = *(longlong *)(param_1 + 0x20);
+  if (lVar2 == 0) {
+    FUN_18063fe80();
+    pcVar3 = (code *)swi(3);
+    uVar5 = (*pcVar3)();
+    return uVar5;
+  }
+  if (*(char *)(lVar2 + 0x28) != &#x27;\0&#x27;) {
+    lVar1 = *(longlong *)(lVar2 + 0x30);
+    if (lVar1 == 0) {
+      FUN_18063fe80(0,0);
+      pcVar3 = (code *)swi(3);
+      uVar5 = (*pcVar3)();
+      return uVar5;
+    }
+    uVar4 = (**(code **)(lVar1 + 0x18))
+                      (*(undefined8 *)(lVar1 + 0x40),*(undefined8 *)(lVar2 + 0x38),
+                       *(undefined8 *)(lVar1 + 0x28));
+    *(undefined4 *)(lVar2 + 0x2c) = uVar4;
+    *(undefined1 *)(lVar2 + 0x28) = 0;
+  }
+  return (ulonglong)*(uint *)(lVar2 + 0x2c);
+}
+
+
+/* PlayerStats__GetModifier | RVA 0xcf1310 */
+
+undefined8 PlayerStats__GetModifier(longlong param_1,int param_2)
+
+{
+  if (param_2 == 0) {
+    return *(undefined8 *)(param_1 + 0x18);
+  }
+  if (param_2 == 1) {
+    return *(undefined8 *)(param_1 + 0x20);
+  }
+  return 0;
+}
+
+
+/* PlayerStats__GetModLists | RVA 0xcf1220 */
+
+longlong * PlayerStats__GetModLists(longlong param_1)
+
+{
+  longlong lVar1;
+  code *pcVar2;
+  longlong *plVar3;
+  longlong lVar4;
+  undefined8 uVar5;
+  
+  if (cRam00000001858cfde4 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855cd480);
+    cRam00000001858cfde4 = &#x27;\x01&#x27;;
+  }
+  plVar3 = (longlong *)func_0x00018063f0e0(uRam00000001855cd480,2);
+  lVar1 = *(longlong *)(param_1 + 0x18);
+  if (plVar3 == (longlong *)0x0) {
+    FUN_18063fe80();
+    pcVar2 = (code *)swi(3);
+    plVar3 = (longlong *)(*pcVar2)();
+    return plVar3;
+  }
+  if (lVar1 != 0) {
+    lVar4 = func_0x00018063f080(lVar1,*(undefined8 *)(*plVar3 + 0x40));
+    if (lVar4 == 0) {
+      uVar5 = func_0x00018063f910();
+      FUN_18063fe40(uVar5,0);
+      pcVar2 = (code *)swi(3);
+      plVar3 = (longlong *)(*pcVar2)();
+      return plVar3;
+    }
+  }
+  if ((int)plVar3[3] != 0) {
+    plVar3[4] = lVar1;
+    func_0x00018063f060(plVar3 + 4,lVar1);
+    lVar1 = *(longlong *)(param_1 + 0x20);
+    if (lVar1 != 0) {
+      lVar4 = func_0x00018063f080(lVar1,*(undefined8 *)(*plVar3 + 0x40));
+      if (lVar4 == 0) {
+        uVar5 = func_0x00018063f910();
+        FUN_18063fe40(uVar5,0);
+        pcVar2 = (code *)swi(3);
+        plVar3 = (longlong *)(*pcVar2)();
+        return plVar3;
+      }
+    }
+    if (1 &lt; *(uint *)(plVar3 + 3)) {
+      plVar3[5] = lVar1;
+      func_0x00018063f060(plVar3 + 5,lVar1);
+      return plVar3;
+    }
+  }
+  FUN_18063fe70();
+  pcVar2 = (code *)swi(3);
+  plVar3 = (longlong *)(*pcVar2)();
+  return plVar3;
+}
+
+</code></pre></article></html>

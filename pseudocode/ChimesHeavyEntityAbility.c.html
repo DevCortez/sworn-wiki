@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>ChimesHeavyEntityAbility · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>ChimesHeavyEntityAbility</h1><details><summary>Callees (1)</summary><ul><li>ChimesHeavyEntityAbility__InitializeBehaviour · <a href="PlayerSpawnedEntityAbility.c.html">PlayerSpawnedEntityAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* ChimesHeavyEntityAbility__CreateBehaviour | RVA 0x938dc0 */
+
+longlong ChimesHeavyEntityAbility__CreateBehaviour(void)
+
+{
+  longlong lVar1;
+  
+  if (cRam00000001858cdda4 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185615918);
+    cRam00000001858cdda4 = &#x27;\x01&#x27;;
+  }
+  lVar1 = func_0x00018063fe30(uRam0000000185615918);
+  *(undefined4 *)(lVar1 + 0xf8) = 0x41000000;
+  FUN_180b8d390(lVar1,0);
+  return lVar1;
+}
+
+
+/* ChimesHeavyEntityAbility__InitializeBehaviour | RVA 0x938e10 */
+
+void ChimesHeavyEntityAbility__InitializeBehaviour(longlong param_1,longlong *param_2)
+
+{
+  code *pcVar1;
+  
+  if (cRam00000001858cdda5 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185615918);
+    cRam00000001858cdda5 = &#x27;\x01&#x27;;
+  }
+  PlayerSpawnedEntityAbility__InitializeBehaviour(param_1,param_2,0);
+  if (param_2 == (longlong *)0x0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    (*pcVar1)();
+    return;
+  }
+  if ((*(byte *)(*param_2 + 0x130) &lt; *(byte *)(lRam0000000185615918 + 0x130)) ||
+     (*(longlong *)
+       (*(longlong *)(*param_2 + 200) + -8 + (ulonglong)*(byte *)(lRam0000000185615918 + 0x130) * 8)
+      != lRam0000000185615918)) {
+    FUN_18063f0a0(param_2);
+    pcVar1 = (code *)swi(3);
+    (*pcVar1)();
+    return;
+  }
+  *(undefined4 *)(param_2 + 0x17) = *(undefined4 *)(param_1 + 0x68);
+  return;
+}
+
+</code></pre></article></html>

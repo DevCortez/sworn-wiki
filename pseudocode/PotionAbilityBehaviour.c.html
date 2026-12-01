@@ -1,0 +1,167 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>PotionAbilityBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>PotionAbilityBehaviour</h1><details><summary>Callees (1)</summary><ul><li>PotionAbilityBehaviour__OnNotify · <a href="PlayerAbilityBehaviour.c.html">PlayerAbilityBehaviour__OnNotify</a> (0.5)</li></ul></details><pre><code>
+/* PotionAbilityBehaviour__OnAbilityStart | RVA 0x8a2340 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+ulonglong PotionAbilityBehaviour__OnAbilityStart(longlong param_1)
+
+{
+  ulonglong *puVar1;
+  ulonglong uVar2;
+  code *pcVar3;
+  ulonglong uVar4;
+  uint uVar5;
+  bool bVar6;
+  
+  if (cRam00000001858cd8f3 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_185618898);
+    cRam00000001858cd8f3 = &#x27;\x01&#x27;;
+  }
+  if (*(longlong *)(param_1 + 0x30) == 0) {
+    FUN_18063fe80();
+    pcVar3 = (code *)swi(3);
+    uVar4 = (*pcVar3)();
+    return uVar4;
+  }
+  uVar4 = func_0x00018121d280(*(longlong *)(param_1 + 0x30),0);
+  if ((char)uVar4 != &#x27;\0&#x27;) {
+    return uVar4;
+  }
+  uVar4 = FUN_1816abce0(*(undefined8 *)(param_1 + 0x30),_DAT_185618898);
+  *(ulonglong *)(param_1 + 0x108) = uVar4;
+  if (_DAT_1858f6558 != 0) {
+    uVar5 = (uint)(param_1 + 0x108U &gt;&gt; 0xc);
+    puVar1 = (ulonglong *)((ulonglong)((uVar5 &amp; 0x1fffff) &gt;&gt; 6) * 8 + 0x18593ece0);
+    do {
+      uVar4 = *puVar1;
+      LOCK();
+      uVar2 = *puVar1;
+      bVar6 = uVar4 == uVar2;
+      if (bVar6) {
+        *puVar1 = uVar4 | 1L &lt;&lt; (uVar5 &amp; 0x3f);
+      }
+      else {
+        uVar4 = uVar2;
+      }
+      UNLOCK();
+    } while (!bVar6);
+  }
+  return uVar4;
+}
+
+
+/* PotionAbilityBehaviour__RunPotion | RVA 0x8a2490 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void PotionAbilityBehaviour__RunPotion(longlong param_1)
+
+{
+  undefined8 uVar1;
+  code *pcVar2;
+  undefined8 uVar3;
+  ulonglong uVar4;
+  char cVar5;
+  undefined4 uVar6;
+  int iVar7;
+  longlong lVar8;
+  longlong lVar9;
+  undefined8 *puVar10;
+  float fVar11;
+  undefined8 uStack_68;
+  float fStack_60;
+  undefined8 uStack_58;
+  undefined8 uStack_50;
+  
+  if (cRam00000001858cd8f4 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855f51e8);
+    cRam00000001858cd8f4 = &#x27;\x01&#x27;;
+  }
+  if ((*(longlong *)(param_1 + 0x108) != 0) &amp;&amp;
+     (lVar8 = *(longlong *)(*(longlong *)(param_1 + 0x108) + 0x1a0), lVar8 != 0)) {
+    uVar6 = func_0x0001809c8f60(lVar8,0);
+    lVar8 = FUN_180cf44d0(uVar6,0);
+    if (lVar8 != 0) {
+      if ((*(char *)(lVar8 + 0x45) != &#x27;\0&#x27;) &amp;&amp; (cVar5 = FUN_180cf30e0(lVar8,0), cVar5 != &#x27;\0&#x27;)) {
+        return;
+      }
+      iVar7 = FUN_180cf2d00(lVar8,0);
+      FUN_180cf3720(lVar8,iVar7 + -1,0);
+      FUN_180ed3ab0(*(undefined8 *)(lVar8 + 0x30),iVar7 + -1,0);
+      if ((*(longlong *)(param_1 + 0x30) != 0) &amp;&amp;
+         (lVar9 = FUN_183fca160(*(longlong *)(param_1 + 0x30),0), lVar9 != 0)) {
+        puVar10 = (undefined8 *)FUN_183fe5ad0(&amp;uStack_68,lVar9,0);
+        uVar1 = *(undefined8 *)(param_1 + 0xf8);
+        uStack_58 = *puVar10;
+        fVar11 = (float)uStack_58;
+        uVar4 = (ulonglong)uStack_58 &gt;&gt; 0x20;
+        fStack_60 = *(float *)(param_1 + 0x100) + *(float *)(puVar10 + 1);
+        uVar3 = *(undefined8 *)(param_1 + 0xe8);
+        uStack_50 = *(undefined8 *)(param_1 + 0xf0);
+        if ((*(longlong *)(param_1 + 0x108) != 0) &amp;&amp;
+           (lVar9 = *(longlong *)(*(longlong *)(param_1 + 0x108) + 0x1a0), lVar9 != 0)) {
+          uVar6 = func_0x0001809c8f60(lVar9,0);
+          lVar9 = FUN_180cf44d0(uVar6,0);
+          if (lVar9 != 0) {
+            uStack_68 = CONCAT44((float)((ulonglong)uVar1 &gt;&gt; 0x20) + (float)uVar4,
+                                 (float)uVar1 + fVar11);
+            uStack_58 = uVar3;
+            FUN_1810a6360(&amp;uStack_68,&amp;uStack_58,_DAT_18436d7c0,_DAT_1855f51e8,
+                          *(undefined8 *)(lVar9 + 0x18),3,0);
+            FUN_180cf2ac0(lVar8,0);
+            return;
+          }
+        }
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar2 = (code *)swi(3);
+  (*pcVar2)();
+  return;
+}
+
+
+/* PotionAbilityBehaviour__OnNotify | RVA 0x8a23b0 */
+
+void PotionAbilityBehaviour__OnNotify
+               (longlong *param_1,undefined4 *param_2,longlong *param_3,undefined8 param_4)
+
+{
+  code *pcVar1;
+  char cVar2;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  if (cRam00000001858cd8f5 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855e2e00);
+    cRam00000001858cd8f5 = &#x27;\x01&#x27;;
+  }
+  uStack_18 = *param_2;
+  uStack_14 = param_2[1];
+  uStack_10 = param_2[2];
+  uStack_c = param_2[3];
+  PlayerAbilityBehaviour__OnNotify(param_1,&amp;uStack_18,param_3,param_4,0);
+  if (param_3 != (longlong *)0x0) {
+    if ((*(byte *)(lRam00000001855e2e00 + 0x130) &lt;= *(byte *)(*param_3 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_3 + 200) + -8 +
+         (ulonglong)*(byte *)(lRam00000001855e2e00 + 0x130) * 8) == lRam00000001855e2e00)) {
+      if (param_1[6] == 0) {
+        FUN_18063fe80();
+        pcVar1 = (code *)swi(3);
+        (*pcVar1)();
+        return;
+      }
+      cVar2 = FUN_184291320(param_1[6],0);
+      if (cVar2 != &#x27;\0&#x27;) {
+        (**(code **)(*param_1 + 0x1e8))(param_1,*(undefined8 *)(*param_1 + 0x1f0));
+      }
+    }
+  }
+  return;
+}
+
+</code></pre></article></html>

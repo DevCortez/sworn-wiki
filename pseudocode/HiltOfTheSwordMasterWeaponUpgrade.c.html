@@ -1,0 +1,152 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>HiltOfTheSwordMasterWeaponUpgrade · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>HiltOfTheSwordMasterWeaponUpgrade</h1><details><summary>Callees (1)</summary><ul><li>HiltOfTheSwordMasterWeaponUpgrade__OnWeaponMetaUpgradeActivated · <a href="HiltOfTheSwordMasterWeaponStatus.c.html">HiltOfTheSwordMasterWeaponStatus__Initialize</a> (0.5)</li></ul></details><pre><code>
+/* HiltOfTheSwordMasterWeaponUpgrade__OnWeaponMetaUpgradeActivated | RVA 0xcb95f0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void HiltOfTheSwordMasterWeaponUpgrade__OnWeaponMetaUpgradeActivated
+               (longlong *param_1,undefined1 param_2,longlong param_3)
+
+{
+  code *pcVar1;
+  char cVar2;
+  int iVar3;
+  int iVar4;
+  longlong lVar5;
+  longlong lVar6;
+  undefined8 uVar7;
+  undefined4 uVar8;
+  undefined4 uStackX_18;
+  undefined2 uStackX_1c;
+  undefined4 uStack_28;
+  undefined2 uStack_24;
+  
+  if (cRam00000001858cfc76 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855d2e00);
+    FUN_18063fc00(0x1855f61d8);
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(&amp;DAT_18561cc98);
+    FUN_18063fc00(&amp;DAT_18562d370);
+    FUN_18063fc00(0x1855f3500);
+    cRam00000001858cfc76 = &#x27;\x01&#x27;;
+  }
+  lVar5 = FUN_1816abce0(param_3,_DAT_185618898);
+  lVar6 = FUN_1816abce0(param_3,_DAT_18561cc98);
+  if (((lVar5 == 0) || (lVar5 = FUN_180b41790(lVar5,param_2,0), lVar5 == 0)) ||
+     (lVar5 = FUN_180b4df60(lVar5,0), lVar5 == 0)) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    (*pcVar1)();
+    return;
+  }
+  uVar7 = FUN_1815fb3d0(lVar5,_DAT_1855d2e00);
+  if (*(int *)(_DAT_18562d370 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  cVar2 = FUN_183fd4cf0(uVar7,0,0);
+  if (cVar2 != &#x27;\0&#x27;) {
+    return;
+  }
+  if (param_3 != 0) {
+    iVar3 = FUN_1816a5fc0(param_3,param_2,uRam00000001855f61d8);
+    uStackX_18 = 0;
+    uStackX_1c = 0;
+    FUN_1809e1210(&amp;uStackX_18,uVar7,0);
+    if (lVar6 != 0) {
+      uStack_28 = uStackX_18;
+      uStack_24 = uStackX_1c;
+      lVar5 = FUN_18172c210(lVar6,&amp;uStack_28,uRam00000001855f3500);
+      if (iVar3 &lt; 1) {
+        uVar8 = 0;
+      }
+      else {
+        lVar6 = param_1[9];
+        iVar4 = (**(code **)(*param_1 + 0x218))(param_1,*(undefined8 *)(*param_1 + 0x220));
+        if (iVar4 &lt; iVar3) {
+          iVar3 = iVar4;
+        }
+        if (lVar6 == 0) goto code_r0x000180cb97ce;
+        if (*(uint *)(lVar6 + 0x18) &lt;= (uint)((longlong)iVar3 + -1)) {
+          FUN_18063fe70();
+          pcVar1 = (code *)swi(3);
+          (*pcVar1)();
+          return;
+        }
+        uVar8 = *(undefined4 *)(lVar6 + 0x24 + ((longlong)iVar3 + -1) * 8);
+      }
+      if (lVar5 != 0) {
+        HiltOfTheSwordMasterWeaponStatus__Initialize(lVar5,uVar8,0);
+        return;
+      }
+    }
+  }
+code_r0x000180cb97ce:
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+
+/* HiltOfTheSwordMasterWeaponUpgrade__OnWeaponMetaUpgradeDeactivated | RVA 0xcb97e0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void HiltOfTheSwordMasterWeaponUpgrade__OnWeaponMetaUpgradeDeactivated
+               (undefined8 param_1,undefined1 param_2,undefined8 param_3)
+
+{
+  code *pcVar1;
+  char cVar2;
+  longlong lVar3;
+  longlong lVar4;
+  undefined8 uVar5;
+  undefined4 uStackX_18;
+  undefined2 uStackX_1c;
+  undefined4 uStack_18;
+  undefined2 uStack_14;
+  
+  if (cRam00000001858cfc77 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855d2e00);
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(&amp;DAT_18561cc98);
+    FUN_18063fc00(&amp;DAT_18562d370);
+    FUN_18063fc00(0x185610848);
+    cRam00000001858cfc77 = &#x27;\x01&#x27;;
+  }
+  lVar3 = FUN_1816abce0(param_3,_DAT_185618898);
+  lVar4 = FUN_1816abce0(param_3,_DAT_18561cc98);
+  if (lVar3 != 0) {
+    lVar3 = FUN_180b41790(lVar3,param_2,0);
+    if (lVar3 != 0) {
+      lVar3 = FUN_180b4df60(lVar3,0);
+      if (lVar3 != 0) {
+        uVar5 = FUN_1815fb3d0(lVar3,_DAT_1855d2e00);
+        if (*(int *)(_DAT_18562d370 + 0xe0) == 0) {
+          func_0x0001806052a0();
+        }
+        cVar2 = FUN_183fd4cf0(uVar5,0,0);
+        if (cVar2 == &#x27;\0&#x27;) {
+          uStackX_18 = 0;
+          uStackX_1c = 0;
+          FUN_1809e1210(&amp;uStackX_18,uVar5,0);
+          if (lVar4 == 0) {
+            FUN_18063fe80();
+            pcVar1 = (code *)swi(3);
+            (*pcVar1)();
+            return;
+          }
+          uStack_18 = uStackX_18;
+          uStack_14 = uStackX_1c;
+          FUN_18172c5c0(lVar4,&amp;uStack_18,uRam0000000185610848);
+        }
+        return;
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+</code></pre></article></html>

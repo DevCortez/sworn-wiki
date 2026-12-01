@@ -1,0 +1,175 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>BowHeavyAttackAbilityNewBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>BowHeavyAttackAbilityNewBehaviour</h1><details><summary>Callees (2)</summary><ul><li>BowHeavyAttackAbilityNewBehaviour__OnNotify · <a href="PlayerAbilityBehaviour.c.html">PlayerAbilityBehaviour__OnNotify</a> (0.5)</li><li>BowHeavyAttackAbilityNewBehaviour__OnPrepareAbility · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* BowHeavyAttackAbilityNewBehaviour__OnPrepareAbility | RVA 0x986a40 */
+
+void BowHeavyAttackAbilityNewBehaviour__OnPrepareAbility(longlong param_1)
+
+{
+  code *pcVar1;
+  undefined1 auStackX_8 [32];
+  undefined8 uStack_78;
+  undefined8 uStack_70;
+  undefined8 uStack_68;
+  undefined8 uStack_60;
+  undefined4 uStack_58;
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  undefined8 uStack_38;
+  undefined8 uStack_30;
+  undefined8 uStack_28;
+  undefined8 uStack_20;
+  undefined8 uStack_18;
+  
+  if (cRam00000001858cdf76 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185626fe0);
+    cRam00000001858cdf76 = &#x27;\x01&#x27;;
+  }
+  auStackX_8[0] = 0;
+  BasicCompanionAbility__InitializeBehaviour(param_1,0);
+  *(undefined4 *)(param_1 + 0x110) = *(undefined4 *)(param_1 + 0xb8);
+  if (*(longlong *)(param_1 + 0x18) == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    (*pcVar1)();
+    return;
+  }
+  uStack_58 = 0;
+  uStack_68 = 0;
+  uStack_60 = 0;
+  uStack_78 = 0;
+  uStack_70 = 0;
+  FUN_181584970(&amp;uStack_48,*(longlong *)(param_1 + 0x18),*(undefined8 *)(param_1 + 0xe8),
+                *(undefined8 *)(param_1 + 0x28),&amp;uStack_78,&amp;uStack_68,0,uRam0000000185626fe0);
+  *(undefined4 *)(param_1 + 0x120) = (undefined4)uStack_48;
+  *(undefined4 *)(param_1 + 0x124) = uStack_48._4_4_;
+  *(undefined4 *)(param_1 + 0x128) = (undefined4)uStack_40;
+  *(undefined4 *)(param_1 + 300) = uStack_40._4_4_;
+  *(undefined4 *)(param_1 + 0x130) = (undefined4)uStack_38;
+  *(undefined4 *)(param_1 + 0x134) = uStack_38._4_4_;
+  *(undefined4 *)(param_1 + 0x138) = (undefined4)uStack_30;
+  *(undefined4 *)(param_1 + 0x13c) = uStack_30._4_4_;
+  func_0x00018063f060(param_1 + 0x120,0);
+  if (cRam00000001858cdf78 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185612a38);
+    cRam00000001858cdf78 = &#x27;\x01&#x27;;
+  }
+  uStack_48 = 0;
+  uStack_18 = 0;
+  uStack_40 = 0;
+  uStack_38 = 0;
+  uStack_30 = 0;
+  uStack_28 = 0;
+  uStack_20 = 0;
+  func_0x00018063f060(&amp;uStack_40,0);
+  uStack_38 = param_1;
+  func_0x00018063f060(&amp;uStack_38,param_1);
+  uStack_48 = CONCAT44(uStack_48._4_4_,0xffffffff);
+  FUN_18156d230(&amp;uStack_40,&amp;uStack_48,uRam0000000185612a38);
+  auStackX_8[0] = 0;
+  BasicCompanionAbility__InitializeBehaviour(auStackX_8,0);
+  return;
+}
+
+
+/* BowHeavyAttackAbilityNewBehaviour__OnNotify | RVA 0x986860 */
+
+void BowHeavyAttackAbilityNewBehaviour__OnNotify
+               (longlong param_1,undefined8 *param_2,longlong *param_3,undefined8 param_4)
+
+{
+  longlong lVar1;
+  code *pcVar2;
+  char cVar3;
+  int iVar4;
+  undefined8 uVar5;
+  undefined8 *puVar6;
+  undefined8 auStackX_18 [2];
+  undefined8 uStack_68;
+  undefined8 uStack_60;
+  undefined8 uStack_58;
+  undefined8 uStack_38;
+  
+  if (cRam00000001858cdf77 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855e2e00);
+    cRam00000001858cdf77 = &#x27;\x01&#x27;;
+  }
+  if (param_3 != (longlong *)0x0) {
+    if ((*(byte *)(lRam00000001855e2e00 + 0x130) &lt;= *(byte *)(*param_3 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_3 + 200) + -8 +
+         (ulonglong)*(byte *)(lRam00000001855e2e00 + 0x130) * 8) == lRam00000001855e2e00)) {
+      if (*(longlong *)(param_1 + 0x30) == 0) {
+code_r0x000180986a38:
+        FUN_18063fe80();
+        pcVar2 = (code *)swi(3);
+        (*pcVar2)();
+        return;
+      }
+      cVar3 = func_0x00018121d280(*(longlong *)(param_1 + 0x30),0);
+      if (cVar3 != &#x27;\0&#x27;) {
+        lVar1 = *(longlong *)(param_1 + 0x140);
+        if (lVar1 == 0) goto code_r0x000180986a38;
+        uStack_38 = 0;
+        if (cRam00000001858cdf87 == &#x27;\0&#x27;) {
+          FUN_18063fc00(0x1855e5140);
+          cRam00000001858cdf87 = &#x27;\x01&#x27;;
+        }
+        auStackX_18[0] = 0;
+        FUN_1816f7c10(auStackX_18,0,uRam00000001855e5140);
+        uStack_58 = uStack_38;
+        uStack_68 = 0;
+        uStack_60 = 0;
+        iVar4 = func_0x000180710b30(lVar1,0);
+        FUN_184290c90(lVar1,iVar4 + 2,auStackX_18[0],&amp;uStack_68,0);
+        func_0x0001842a67b0(auStackX_18,0);
+        FUN_180987000(lVar1,0);
+        if (*(float *)(lVar1 + 200) != 0.0) {
+          uVar5 = FUN_1839a3900(lVar1,0);
+          puVar6 = (undefined8 *)FUN_180989960(&amp;uStack_68,lVar1,uVar5,0);
+          uStack_68 = *puVar6;
+          uStack_60 = puVar6[1];
+          FUN_1839a4c60(&amp;uStack_68,0);
+        }
+      }
+    }
+  }
+  uStack_68 = *param_2;
+  uStack_60 = param_2[1];
+  PlayerAbilityBehaviour__OnNotify(param_1,&amp;uStack_68,param_3,param_4,0);
+  return;
+}
+
+
+/* BowHeavyAttackAbilityNewBehaviour__SpawnManager | RVA 0x986bc0 */
+
+ulonglong BowHeavyAttackAbilityNewBehaviour__SpawnManager(undefined8 param_1)
+
+{
+  ulonglong uVar1;
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  undefined8 uStack_38;
+  undefined8 uStack_30;
+  undefined8 uStack_28;
+  undefined8 uStack_20;
+  undefined8 uStack_18;
+  
+  if (cRam00000001858cdf78 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185612a38);
+    cRam00000001858cdf78 = &#x27;\x01&#x27;;
+  }
+  uStack_48 = 0;
+  uStack_18 = 0;
+  uStack_40 = 0;
+  uStack_38 = 0;
+  uStack_30 = 0;
+  uStack_28 = 0;
+  uStack_20 = 0;
+  func_0x00018063f060(&amp;uStack_40,0);
+  uStack_38 = param_1;
+  func_0x00018063f060(&amp;uStack_38,param_1);
+  uStack_48 = CONCAT44(uStack_48._4_4_,0xffffffff);
+  uVar1 = FUN_18156d230(&amp;uStack_40,&amp;uStack_48,uRam0000000185612a38);
+  return uVar1 &amp; 0xffffffffffffff00;
+}
+
+</code></pre></article></html>

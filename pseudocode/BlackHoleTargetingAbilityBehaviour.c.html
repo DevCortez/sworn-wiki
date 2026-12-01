@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>BlackHoleTargetingAbilityBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>BlackHoleTargetingAbilityBehaviour</h1><details><summary>Callees (1)</summary><ul><li>BlackHoleTargetingAbilityBehaviour__OnPrepareAbility · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* BlackHoleTargetingAbilityBehaviour__OnPrepareAbility | RVA 0x862b10 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void BlackHoleTargetingAbilityBehaviour__OnPrepareAbility(longlong param_1)
+
+{
+  undefined4 uVar1;
+  code *pcVar2;
+  char cVar3;
+  longlong lVar4;
+  
+  if (cRam00000001858cd75a == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855f57d0);
+    FUN_18063fc00(&amp;DAT_185618698);
+    cRam00000001858cd75a = &#x27;\x01&#x27;;
+  }
+  lVar4 = FUN_1816abce0(*(undefined8 *)(param_1 + 0x30),_DAT_185618698);
+  if (lVar4 == 0) {
+    FUN_18063fe80();
+    pcVar2 = (code *)swi(3);
+    (*pcVar2)();
+    return;
+  }
+  cVar3 = FUN_18157ae10(lVar4,*(undefined1 *)(param_1 + 0xa0),uRam00000001855f57d0);
+  if (cVar3 != &#x27;\0&#x27;) {
+    *(undefined8 *)(param_1 + 0x120) = *(undefined8 *)(param_1 + 0x198);
+    func_0x00018063f060(param_1 + 0x120);
+  }
+  BasicCompanionAbility__InitializeBehaviour(param_1,0);
+  lVar4 = *(longlong *)(param_1 + 0x88);
+  if (lVar4 == 0) {
+    FUN_18063fe80();
+    pcVar2 = (code *)swi(3);
+    (*pcVar2)();
+    return;
+  }
+  uVar1 = *(undefined4 *)(param_1 + 0x20);
+  *(undefined4 *)(lVar4 + 0x1cc) = *(undefined4 *)(param_1 + 0xb8);
+  *(undefined4 *)(lVar4 + 0x1c8) = uVar1;
+  *(undefined1 *)(lVar4 + 0x1d0) = 1;
+  return;
+}
+
+</code></pre></article></html>

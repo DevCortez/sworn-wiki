@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>ShieldFanSpikesAbility · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>ShieldFanSpikesAbility</h1><details><summary>Callees (1)</summary><ul><li>ShieldFanSpikesAbility__CreateBehaviour · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* ShieldFanSpikesAbility__CreateBehaviour | RVA 0x114a320 */
+
+undefined8 ShieldFanSpikesAbility__CreateBehaviour(void)
+
+{
+  undefined8 uVar1;
+  
+  if (cRam00000001858d2747 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855d7dc8);
+    cRam00000001858d2747 = &#x27;\x01&#x27;;
+  }
+  uVar1 = func_0x00018063fe30(uRam00000001855d7dc8);
+  BasicCompanionAbility__InitializeBehaviour(uVar1,0);
+  return uVar1;
+}
+
+
+/* ShieldFanSpikesAbility__InitializeBehaviour | RVA 0x114a370 */
+
+void ShieldFanSpikesAbility__InitializeBehaviour(longlong param_1,longlong *param_2)
+
+{
+  code *pcVar1;
+  bool bVar2;
+  longlong *plVar3;
+  
+  if (cRam00000001858d2748 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855d7dc8);
+    cRam00000001858d2748 = &#x27;\x01&#x27;;
+  }
+  if (param_2 != (longlong *)0x0) {
+    if ((*(byte *)(*param_2 + 0x130) &lt; *(byte *)(lRam00000001855d7dc8 + 0x130)) ||
+       (bVar2 = true,
+       *(longlong *)
+        (*(longlong *)(*param_2 + 200) + -8 + (ulonglong)*(byte *)(lRam00000001855d7dc8 + 0x130) * 8
+        ) != lRam00000001855d7dc8)) {
+      bVar2 = false;
+    }
+    plVar3 = (longlong *)0x0;
+    if (bVar2) {
+      plVar3 = param_2;
+    }
+    if (plVar3 != (longlong *)0x0) {
+      plVar3[0x17] = *(longlong *)(param_1 + 0x38);
+      func_0x00018063f060(plVar3 + 0x17);
+      *(undefined4 *)(plVar3 + 0x19) = *(undefined4 *)(param_1 + 0x30);
+      *(undefined4 *)((longlong)plVar3 + 0xcc) = *(undefined4 *)(param_1 + 0x34);
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+</code></pre></article></html>

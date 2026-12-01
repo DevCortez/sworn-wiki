@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>HammerQuakeRingBlessing · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>HammerQuakeRingBlessing</h1><pre><code>
+/* HammerQuakeRingBlessing__get_Settings | RVA 0xaa78a0 */
+
+undefined8 * HammerQuakeRingBlessing__get_Settings(undefined8 *param_1,longlong param_2)
+
+{
+  undefined4 uVar1;
+  undefined8 uVar2;
+  undefined8 uVar3;
+  undefined8 uVar4;
+  undefined8 uVar5;
+  
+  uVar2 = *(undefined8 *)(param_2 + 0x78);
+  uVar1 = *(undefined4 *)(param_2 + 0xa0);
+  uVar3 = *(undefined8 *)(param_2 + 0x80);
+  uVar4 = *(undefined8 *)(param_2 + 0x88);
+  *param_1 = *(undefined8 *)(param_2 + 0x70);
+  param_1[1] = uVar2;
+  uVar2 = *(undefined8 *)(param_2 + 0x90);
+  uVar5 = *(undefined8 *)(param_2 + 0x98);
+  param_1[2] = uVar3;
+  param_1[3] = uVar4;
+  param_1[4] = uVar2;
+  param_1[5] = uVar5;
+  *(undefined4 *)(param_1 + 6) = uVar1;
+  return param_1;
+}
+
+</code></pre></article></html>

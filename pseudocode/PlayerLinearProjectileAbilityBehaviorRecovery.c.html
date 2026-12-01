@@ -1,0 +1,137 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>PlayerLinearProjectileAbilityBehaviorRecovery · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>PlayerLinearProjectileAbilityBehaviorRecovery</h1><details><summary>Callees (2)</summary><ul><li>PlayerLinearProjectileAbilityBehaviorRecovery__OnNotify · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>PlayerLinearProjectileAbilityBehaviorRecovery__OnNotify · <a href="PlayerAbilityBehaviour.c.html">PlayerAbilityBehaviour__OnNotify</a> (0.5)</li></ul></details><pre><code>
+/* PlayerLinearProjectileAbilityBehaviorRecovery__OnPrepareAbility | RVA 0x8a1ac0 */
+
+/* WARNING: Possible PIC construction at 0x0001808a1b0b: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x0001808a1b10) */
+/* WARNING: Removing unreachable block (ram,0x0001808a1b9b) */
+/* WARNING: Removing unreachable block (ram,0x0001808a1b21) */
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+ulonglong PlayerLinearProjectileAbilityBehaviorRecovery__OnPrepareAbility(longlong param_1)
+
+{
+  ulonglong *puVar1;
+  ulonglong uVar2;
+  ulonglong uVar3;
+  uint uVar4;
+  bool bVar5;
+  undefined4 extraout_XMM0_Da;
+  
+  if (cRam00000001858cd8e7 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1856272e0);
+    cRam00000001858cd8e7 = &#x27;\x01&#x27;;
+  }
+  uVar3 = FUN_183fdffa0(0);
+  *(undefined4 *)(param_1 + 0x140) = extraout_XMM0_Da;
+  *(undefined8 *)(param_1 + 0x118) = 0;
+  if (_DAT_1858f6558 != 0) {
+    uVar4 = (uint)(param_1 + 0x118U &gt;&gt; 0xc);
+    puVar1 = (ulonglong *)((ulonglong)((uVar4 &amp; 0x1fffff) &gt;&gt; 6) * 8 + 0x18593ece0);
+    do {
+      uVar3 = *puVar1;
+      LOCK();
+      uVar2 = *puVar1;
+      bVar5 = uVar3 == uVar2;
+      if (bVar5) {
+        *puVar1 = uVar3 | 1L &lt;&lt; (uVar4 &amp; 0x3f);
+      }
+      else {
+        uVar3 = uVar2;
+      }
+      UNLOCK();
+    } while (!bVar5);
+  }
+  return uVar3;
+}
+
+
+/* PlayerLinearProjectileAbilityBehaviorRecovery__OnNotify | RVA 0x8a1950 */
+
+void PlayerLinearProjectileAbilityBehaviorRecovery__OnNotify
+               (longlong param_1,undefined4 *param_2,longlong *param_3,undefined8 param_4)
+
+{
+  undefined1 auStackX_10 [8];
+  undefined4 uStack_68;
+  undefined4 uStack_64;
+  undefined4 uStack_60;
+  undefined4 uStack_5c;
+  undefined8 uStack_58;
+  undefined8 uStack_50;
+  longlong alStack_48 [6];
+  
+  if (cRam00000001858cd8e8 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855de9c8);
+    cRam00000001858cd8e8 = &#x27;\x01&#x27;;
+  }
+  auStackX_10[0] = 0;
+  if (param_3 != (longlong *)0x0) {
+    if (((*(byte *)(lRam00000001855de9c8 + 0x130) &lt;= *(byte *)(*param_3 + 0x130)) &amp;&amp;
+        (*(longlong *)
+          (*(longlong *)(*param_3 + 200) + -8 +
+          (ulonglong)*(byte *)(lRam00000001855de9c8 + 0x130) * 8) == lRam00000001855de9c8)) &amp;&amp;
+       (*(char *)(param_1 + 0x144) == &#x27;\0&#x27;)) {
+      if (cRam00000001858cd8e9 == &#x27;\0&#x27;) {
+        FUN_18063fc00(0x18561e738);
+        cRam00000001858cd8e9 = &#x27;\x01&#x27;;
+      }
+      uStack_58 = 0;
+      alStack_48[4] = 0;
+      uStack_50 = 0;
+      alStack_48[0] = 0;
+      alStack_48[1] = 0;
+      alStack_48[2] = 0;
+      alStack_48[3] = 0;
+      func_0x00018063f060(&amp;uStack_50,0);
+      alStack_48[0] = param_1;
+      func_0x00018063f060(alStack_48,param_1);
+      uStack_58 = CONCAT44(uStack_58._4_4_,0xffffffff);
+      FUN_18156e700(&amp;uStack_50,&amp;uStack_58,uRam000000018561e738);
+      auStackX_10[0] = 0;
+      BasicCompanionAbility__InitializeBehaviour(auStackX_10,0);
+      *(undefined1 *)(param_1 + 0x144) = 1;
+    }
+  }
+  uStack_68 = *param_2;
+  uStack_64 = param_2[1];
+  uStack_60 = param_2[2];
+  uStack_5c = param_2[3];
+  PlayerAbilityBehaviour__OnNotify(param_1,&amp;uStack_68,param_3,param_4,0);
+  return;
+}
+
+
+/* PlayerLinearProjectileAbilityBehaviorRecovery__InitializeProjectile | RVA 0x8a18c0 */
+
+ulonglong PlayerLinearProjectileAbilityBehaviorRecovery__InitializeProjectile(undefined8 param_1)
+
+{
+  ulonglong uVar1;
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  undefined8 uStack_38;
+  undefined8 uStack_30;
+  undefined8 uStack_28;
+  undefined8 uStack_20;
+  undefined8 uStack_18;
+  
+  if (cRam00000001858cd8e9 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x18561e738);
+    cRam00000001858cd8e9 = &#x27;\x01&#x27;;
+  }
+  uStack_48 = 0;
+  uStack_18 = 0;
+  uStack_40 = 0;
+  uStack_38 = 0;
+  uStack_30 = 0;
+  uStack_28 = 0;
+  uStack_20 = 0;
+  func_0x00018063f060(&amp;uStack_40,0);
+  uStack_38 = param_1;
+  func_0x00018063f060(&amp;uStack_38,param_1);
+  uStack_48 = CONCAT44(uStack_48._4_4_,0xffffffff);
+  uVar1 = FUN_18156e700(&amp;uStack_40,&amp;uStack_48,uRam000000018561e738);
+  return uVar1 &amp; 0xffffffffffffff00;
+}
+
+</code></pre></article></html>

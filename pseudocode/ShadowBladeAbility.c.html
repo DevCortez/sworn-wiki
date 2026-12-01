@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>ShadowBladeAbility · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>ShadowBladeAbility</h1><details><summary>Callees (1)</summary><ul><li>ShadowBladeAbility__CreateBehaviour · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* ShadowBladeAbility__CreateBehaviour | RVA 0x8a2ab0 */
+
+longlong ShadowBladeAbility__CreateBehaviour(void)
+
+{
+  longlong lVar1;
+  
+  if (cRam00000001858cd939 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855d4d08);
+    cRam00000001858cd939 = &#x27;\x01&#x27;;
+  }
+  lVar1 = func_0x00018063fe30(uRam00000001855d4d08);
+  *(undefined4 *)(lVar1 + 0xe0) = 0x7f7fffff;
+  BasicCompanionAbility__InitializeBehaviour(lVar1,0);
+  return lVar1;
+}
+
+</code></pre></article></html>

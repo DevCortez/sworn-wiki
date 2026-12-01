@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>CheckAbilityState · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>CheckAbilityState</h1><details><summary>Callers (2)</summary><ul><li>CheckAbilityState__CheckState · <a href="CheckAbilityState.c.html">CheckAbilityState__GetUtility</a> (0.85)</li><li>CheckAbilityState__CheckState · <a href="CheckAbilityState.c.html">CheckAbilityState__OnUpdate</a> (0.85)</li></ul></details><details><summary>Callees (2)</summary><ul><li>CheckAbilityState__GetUtility · <a href="CheckAbilityState.c.html">CheckAbilityState__CheckState</a> (0.85)</li><li>CheckAbilityState__OnUpdate · <a href="CheckAbilityState.c.html">CheckAbilityState__CheckState</a> (0.85)</li></ul></details><pre><code>
+/* CheckAbilityState__GetUtility | RVA 0x1152890 */
+
+void CheckAbilityState__GetUtility(void)
+
+{
+  CheckAbilityState__CheckState();
+  return;
+}
+
+
+/* CheckAbilityState__OnUpdate | RVA 0x11528b0 */
+
+char CheckAbilityState__OnUpdate(undefined8 param_1)
+
+{
+  char cVar1;
+  
+  cVar1 = CheckAbilityState__CheckState(param_1,0);
+  return (cVar1 != &#x27;\0&#x27;) + &#x27;\x01&#x27;;
+}
+
+
+/* CheckAbilityState__CheckState | RVA 0x1152810 */
+
+bool CheckAbilityState__CheckState(longlong param_1)
+
+{
+  code *pcVar1;
+  undefined1 uVar2;
+  longlong lVar3;
+  
+  if (cRam00000001858d27b8 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855a0a20);
+    cRam00000001858d27b8 = &#x27;\x01&#x27;;
+  }
+  lVar3 = *(longlong *)(param_1 + 0x50);
+  if (lVar3 != 0) {
+    if (*(int *)(param_1 + 0x5c) == 0) {
+      lVar3 = FUN_182188690(lVar3,uRam00000001855a0a20);
+      if (lVar3 != 0) {
+        return *(int *)(lVar3 + 0x10) == *(int *)(param_1 + 0x58);
+      }
+    }
+    else {
+      lVar3 = FUN_182188690(lVar3,uRam00000001855a0a20);
+      if (lVar3 != 0) {
+        return *(int *)(lVar3 + 0x10) != *(int *)(param_1 + 0x58);
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  uVar2 = (*pcVar1)();
+  return (bool)uVar2;
+}
+
+</code></pre></article></html>

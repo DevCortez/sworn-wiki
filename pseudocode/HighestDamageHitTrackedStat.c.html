@@ -1,0 +1,134 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>HighestDamageHitTrackedStat · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>HighestDamageHitTrackedStat</h1><pre><code>
+/* HighestDamageHitTrackedStat__OnPlayerSpawned | RVA 0xe4acd0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+longlong * HighestDamageHitTrackedStat__OnPlayerSpawned(undefined8 param_1,longlong param_2)
+
+{
+  ulonglong *puVar1;
+  undefined8 uVar2;
+  code *pcVar3;
+  longlong lVar4;
+  longlong *plVar5;
+  undefined8 uVar6;
+  longlong *plVar7;
+  uint uVar8;
+  bool bVar9;
+  
+  if (cRam00000001858d0c81 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18562b918);
+    FUN_18063fc00(&amp;DAT_1855d4768);
+    FUN_18063fc00(0x185625b40);
+    FUN_18063fc00(&amp;DAT_1855f2738);
+    cRam00000001858d0c81 = &#x27;\x01&#x27;;
+  }
+  if (param_2 != 0) {
+    lVar4 = FUN_180b4df60(param_2,0);
+    if (lVar4 != 0) {
+      plVar5 = (longlong *)FUN_1815fb3d0(lVar4,_DAT_1855d4768);
+      if (plVar5 != (longlong *)0x0) {
+        lVar4 = func_0x00018063f930(*(undefined8 *)
+                                     (*plVar5 +
+                                     ((ulonglong)*(ushort *)(_DAT_1855f2738 + 0x50) + 0x14) * 0x10))
+        ;
+        lVar4 = (**(code **)(lVar4 + 8))(plVar5,lVar4);
+        if (lVar4 != 0) {
+          uVar2 = *(undefined8 *)(lVar4 + 0x18);
+          uVar6 = func_0x00018063fe30(_DAT_18562b918);
+          FUN_180ab9b40(uVar6,param_1,uRam0000000185625b40,0);
+          plVar5 = (longlong *)FUN_183193f40(uVar2,uVar6,0);
+          plVar7 = (longlong *)0x0;
+          if (plVar5 != (longlong *)0x0) {
+            if (*plVar5 == _DAT_18562b918) {
+              plVar7 = plVar5;
+            }
+            if (plVar7 == (longlong *)0x0) {
+              FUN_18063f0a0(plVar5,_DAT_18562b918);
+              pcVar3 = (code *)swi(3);
+              plVar5 = (longlong *)(*pcVar3)();
+              return plVar5;
+            }
+          }
+          *(longlong **)(lVar4 + 0x18) = plVar7;
+          if (_DAT_1858f6558 != 0) {
+            uVar8 = (uint)(lVar4 + 0x18U &gt;&gt; 0xc);
+            puVar1 = (ulonglong *)((ulonglong)((uVar8 &amp; 0x1fffff) &gt;&gt; 6) * 8 + 0x18593ece0);
+            do {
+              plVar5 = (longlong *)*puVar1;
+              LOCK();
+              plVar7 = (longlong *)*puVar1;
+              bVar9 = plVar5 == plVar7;
+              if (bVar9) {
+                *puVar1 = (ulonglong)plVar5 | 1L &lt;&lt; (uVar8 &amp; 0x3f);
+              }
+              else {
+                plVar5 = plVar7;
+              }
+              UNLOCK();
+            } while (!bVar9);
+          }
+          return plVar5;
+        }
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar3 = (code *)swi(3);
+  plVar5 = (longlong *)(*pcVar3)();
+  return plVar5;
+}
+
+
+/* HighestDamageHitTrackedStat__OnApplyOutgoingDamageEffects | RVA 0xe4abd0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void HighestDamageHitTrackedStat__OnApplyOutgoingDamageEffects
+               (undefined8 param_1,undefined8 param_2,longlong param_3,undefined8 param_4,
+               float *param_5)
+
+{
+  code *pcVar1;
+  int iVar2;
+  longlong *plVar3;
+  longlong lVar4;
+  int iVar5;
+  
+  if (cRam00000001858d0c82 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_185597e48);
+    FUN_18063fc00(&amp;DAT_1855f2a28);
+    cRam00000001858d0c82 = &#x27;\x01&#x27;;
+  }
+  if (param_3 != 0) {
+    plVar3 = (longlong *)FUN_181581f40(param_3,_DAT_185597e48);
+    if (plVar3 != (longlong *)0x0) {
+      lVar4 = func_0x00018063f930(*(undefined8 *)
+                                   (*plVar3 +
+                                   ((ulonglong)*(ushort *)(_DAT_1855f2a28 + 0x50) + 0x14) * 0x10));
+      lVar4 = (**(code **)(lVar4 + 8))(plVar3,lVar4);
+      if ((lVar4 == 0) || (*(int *)(lVar4 + 0x20) != 0)) {
+        iVar5 = (int)*param_5;
+        iVar2 = FUN_180e57050(param_1,0);
+        if (iVar2 &lt; iVar5) {
+          FUN_180e56c40(param_1,iVar5,0);
+        }
+        iVar2 = FUN_180e56e70(param_1,0);
+        if (iVar2 &lt; iVar5) {
+          FUN_180e56b20(param_1,iVar5,0);
+        }
+        iVar2 = FUN_180e56d40(param_1,0);
+        if (iVar2 &lt; iVar5) {
+          FUN_180e56990(param_1,iVar5,0);
+        }
+      }
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+</code></pre></article></html>

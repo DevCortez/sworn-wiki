@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>DagonetLungeAbility · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>DagonetLungeAbility</h1><pre><code>
+/* DagonetLungeAbility__CreateBehaviour | RVA 0xdc5710 */
+
+longlong DagonetLungeAbility__CreateBehaviour(longlong param_1)
+
+{
+  code *pcVar1;
+  longlong lVar2;
+  
+  if (cRam00000001858d0767 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x18562b218);
+    cRam00000001858d0767 = &#x27;\x01&#x27;;
+  }
+  lVar2 = func_0x00018063fe30(uRam000000018562b218);
+  func_0x000180c9e780(lVar2,0);
+  if (lVar2 == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    lVar2 = (*pcVar1)();
+    return lVar2;
+  }
+  *(undefined4 *)(lVar2 + 0xd8) = *(undefined4 *)(param_1 + 0x40);
+  *(undefined8 *)(lVar2 + 0xe0) = *(undefined8 *)(param_1 + 0x48);
+  func_0x00018063f060(lVar2 + 0xe0);
+  return lVar2;
+}
+
+</code></pre></article></html>

@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>SwingProjectilePlayerAbility · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>SwingProjectilePlayerAbility</h1><details><summary>Callees (1)</summary><ul><li>SwingProjectilePlayerAbility__InitializeBehaviour · <a href="MeleePlayerAbility.c.html">MeleePlayerAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* SwingProjectilePlayerAbility__CreateBehaviour | RVA 0x8a5690 */
+
+undefined8 SwingProjectilePlayerAbility__CreateBehaviour(void)
+
+{
+  undefined8 uVar1;
+  
+  if (cRam00000001858cd90b == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185603f90);
+    cRam00000001858cd90b = &#x27;\x01&#x27;;
+  }
+  uVar1 = func_0x00018063fe30(uRam0000000185603f90);
+  FUN_18088dc80(uVar1,0);
+  return uVar1;
+}
+
+
+/* SwingProjectilePlayerAbility__InitializeBehaviour | RVA 0x8a56e0 */
+
+void SwingProjectilePlayerAbility__InitializeBehaviour(longlong param_1,longlong *param_2)
+
+{
+  undefined4 uVar1;
+  code *pcVar2;
+  longlong lVar3;
+  longlong lVar4;
+  longlong lVar5;
+  bool bVar6;
+  longlong *plVar7;
+  
+  if (cRam00000001858cd90c == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185603f90);
+    cRam00000001858cd90c = &#x27;\x01&#x27;;
+  }
+  MeleePlayerAbility__InitializeBehaviour(param_1,param_2,0);
+  if (param_2 != (longlong *)0x0) {
+    if ((*(byte *)(*param_2 + 0x130) &lt; *(byte *)(lRam0000000185603f90 + 0x130)) ||
+       (bVar6 = true,
+       *(longlong *)
+        (*(longlong *)(*param_2 + 200) + -8 + (ulonglong)*(byte *)(lRam0000000185603f90 + 0x130) * 8
+        ) != lRam0000000185603f90)) {
+      bVar6 = false;
+    }
+    plVar7 = (longlong *)0x0;
+    if (bVar6) {
+      plVar7 = param_2;
+    }
+    if (plVar7 != (longlong *)0x0) {
+      plVar7[0x33] = *(longlong *)(param_1 + 0xc0);
+      func_0x00018063f060(plVar7 + 0x33);
+      lVar3 = *(longlong *)(param_1 + 0xa0);
+      uVar1 = *(undefined4 *)(param_1 + 0xb8);
+      lVar4 = *(longlong *)(param_1 + 0xa8);
+      lVar5 = *(longlong *)(param_1 + 0xb0);
+      plVar7[0x34] = *(longlong *)(param_1 + 0x98);
+      plVar7[0x35] = lVar3;
+      plVar7[0x36] = lVar4;
+      plVar7[0x37] = lVar5;
+      *(undefined4 *)(plVar7 + 0x38) = uVar1;
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar2 = (code *)swi(3);
+  (*pcVar2)();
+  return;
+}
+
+</code></pre></article></html>

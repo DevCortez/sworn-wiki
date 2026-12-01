@@ -1,0 +1,810 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>SkillTreeFlipMetaUpgrade · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>SkillTreeFlipMetaUpgrade</h1><details><summary>Callers (10)</summary><ul><li>SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__Flip</a> (0.85)</li><li>SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__GetFlipIndex</a> (0.85)</li><li>SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__OnAdd</a> (0.85)</li><li>SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__OnRemove</a> (0.85)</li><li>SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__SetFlipIndex</a> (0.85)</li><li>SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__get_Description</a> (0.85)</li><li>SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__get_Icon</a> (0.85)</li><li>SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__get_LocalizedDescription</a> (0.85)</li><li>SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__get_LocalizedName</a> (0.85)</li><li>SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__get_Name</a> (0.85)</li></ul></details><details><summary>Callees (15)</summary><ul><li>SkillTreeFlipMetaUpgrade__Flip · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__AddMetaUpgrade</a> (0.5)</li><li>SkillTreeFlipMetaUpgrade__Flip · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__HasMetaUpgrade</a> (0.5)</li><li>SkillTreeFlipMetaUpgrade__Flip · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__RemoveMetaUpgrade</a> (0.5)</li><li>SkillTreeFlipMetaUpgrade__Flip · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId</a> (0.85)</li><li>SkillTreeFlipMetaUpgrade__GetFlipIndex · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId</a> (0.85)</li><li>SkillTreeFlipMetaUpgrade__OnAdd · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__AddMetaUpgrade</a> (0.5)</li><li>SkillTreeFlipMetaUpgrade__OnAdd · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId</a> (0.85)</li><li>SkillTreeFlipMetaUpgrade__OnRemove · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__RemoveMetaUpgrade</a> (0.5)</li><li>SkillTreeFlipMetaUpgrade__OnRemove · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId</a> (0.85)</li><li>SkillTreeFlipMetaUpgrade__SetFlipIndex · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId</a> (0.85)</li><li>SkillTreeFlipMetaUpgrade__get_Description · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId</a> (0.85)</li><li>SkillTreeFlipMetaUpgrade__get_Icon · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId</a> (0.85)</li><li>SkillTreeFlipMetaUpgrade__get_LocalizedDescription · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId</a> (0.85)</li><li>SkillTreeFlipMetaUpgrade__get_LocalizedName · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId</a> (0.85)</li><li>SkillTreeFlipMetaUpgrade__get_Name · <a href="SkillTreeFlipMetaUpgrade.c.html">SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId</a> (0.85)</li></ul></details><pre><code>
+/* SkillTreeFlipMetaUpgrade__get_CATEGORY_ID | RVA 0xc95280 */
+
+undefined8 SkillTreeFlipMetaUpgrade__get_CATEGORY_ID(void)
+
+{
+  if (cRam00000001858cfb8f == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855cc848);
+    cRam00000001858cfb8f = &#x27;\x01&#x27;;
+  }
+  return uRam00000001855cc848;
+}
+
+
+/* SkillTreeFlipMetaUpgrade__get_Name | RVA 0xc95530 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void SkillTreeFlipMetaUpgrade__get_Name(longlong param_1)
+
+{
+  longlong lVar1;
+  longlong *plVar2;
+  code *pcVar3;
+  uint uVar4;
+  undefined8 uVar5;
+  
+  lVar1 = *(longlong *)(param_1 + 0x70);
+  if (cRam00000001858cfb90 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855c83f8);
+    cRam00000001858cfb90 = &#x27;\x01&#x27;;
+  }
+  uVar5 = SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId(param_1,0);
+  if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  uVar4 = FUN_180d0b290(uVar5,0);
+  if (lVar1 != 0) {
+    if (*(uint *)(lVar1 + 0x18) &lt;= uVar4) {
+      FUN_18063fe70();
+      pcVar3 = (code *)swi(3);
+      (*pcVar3)();
+      return;
+    }
+    plVar2 = *(longlong **)(lVar1 + 0x20 + (longlong)(int)uVar4 * 8);
+    if (plVar2 != (longlong *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x000180c955ba. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      (**(code **)(*plVar2 + 0x188))(plVar2,*(undefined8 *)(*plVar2 + 400));
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar3 = (code *)swi(3);
+  (*pcVar3)();
+  return;
+}
+
+
+/* SkillTreeFlipMetaUpgrade__get_Description | RVA 0xc952b0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void SkillTreeFlipMetaUpgrade__get_Description(longlong param_1)
+
+{
+  longlong lVar1;
+  longlong *plVar2;
+  code *pcVar3;
+  uint uVar4;
+  undefined8 uVar5;
+  
+  lVar1 = *(longlong *)(param_1 + 0x70);
+  if (cRam00000001858cfb90 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855c83f8);
+    cRam00000001858cfb90 = &#x27;\x01&#x27;;
+  }
+  uVar5 = SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId(param_1,0);
+  if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  uVar4 = FUN_180d0b290(uVar5,0);
+  if (lVar1 != 0) {
+    if (*(uint *)(lVar1 + 0x18) &lt;= uVar4) {
+      FUN_18063fe70();
+      pcVar3 = (code *)swi(3);
+      (*pcVar3)();
+      return;
+    }
+    plVar2 = *(longlong **)(lVar1 + 0x20 + (longlong)(int)uVar4 * 8);
+    if (plVar2 != (longlong *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x000180c9533a. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      (**(code **)(*plVar2 + 0x1a8))(plVar2,*(undefined8 *)(*plVar2 + 0x1b0));
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar3 = (code *)swi(3);
+  (*pcVar3)();
+  return;
+}
+
+
+/* SkillTreeFlipMetaUpgrade__get_LocalizedName | RVA 0xc95490 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void SkillTreeFlipMetaUpgrade__get_LocalizedName(longlong param_1)
+
+{
+  longlong lVar1;
+  longlong *plVar2;
+  code *pcVar3;
+  uint uVar4;
+  undefined8 uVar5;
+  
+  lVar1 = *(longlong *)(param_1 + 0x70);
+  if (cRam00000001858cfb90 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855c83f8);
+    cRam00000001858cfb90 = &#x27;\x01&#x27;;
+  }
+  uVar5 = SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId(param_1,0);
+  if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  uVar4 = FUN_180d0b290(uVar5,0);
+  if (lVar1 != 0) {
+    if (*(uint *)(lVar1 + 0x18) &lt;= uVar4) {
+      FUN_18063fe70();
+      pcVar3 = (code *)swi(3);
+      (*pcVar3)();
+      return;
+    }
+    plVar2 = *(longlong **)(lVar1 + 0x20 + (longlong)(int)uVar4 * 8);
+    if (plVar2 != (longlong *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x000180c9551a. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      (**(code **)(*plVar2 + 0x1c8))(plVar2,*(undefined8 *)(*plVar2 + 0x1d0));
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar3 = (code *)swi(3);
+  (*pcVar3)();
+  return;
+}
+
+
+/* SkillTreeFlipMetaUpgrade__get_LocalizedDescription | RVA 0xc953f0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void SkillTreeFlipMetaUpgrade__get_LocalizedDescription(longlong param_1)
+
+{
+  longlong lVar1;
+  longlong *plVar2;
+  code *pcVar3;
+  uint uVar4;
+  undefined8 uVar5;
+  
+  lVar1 = *(longlong *)(param_1 + 0x70);
+  if (cRam00000001858cfb90 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855c83f8);
+    cRam00000001858cfb90 = &#x27;\x01&#x27;;
+  }
+  uVar5 = SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId(param_1,0);
+  if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  uVar4 = FUN_180d0b290(uVar5,0);
+  if (lVar1 != 0) {
+    if (*(uint *)(lVar1 + 0x18) &lt;= uVar4) {
+      FUN_18063fe70();
+      pcVar3 = (code *)swi(3);
+      (*pcVar3)();
+      return;
+    }
+    plVar2 = *(longlong **)(lVar1 + 0x20 + (longlong)(int)uVar4 * 8);
+    if (plVar2 != (longlong *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x000180c9547a. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      (**(code **)(*plVar2 + 0x1d8))(plVar2,*(undefined8 *)(*plVar2 + 0x1e0));
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar3 = (code *)swi(3);
+  (*pcVar3)();
+  return;
+}
+
+
+/* SkillTreeFlipMetaUpgrade__get_Icon | RVA 0xc95350 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void SkillTreeFlipMetaUpgrade__get_Icon(longlong param_1)
+
+{
+  longlong lVar1;
+  longlong *plVar2;
+  code *pcVar3;
+  uint uVar4;
+  undefined8 uVar5;
+  
+  lVar1 = *(longlong *)(param_1 + 0x70);
+  if (cRam00000001858cfb90 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855c83f8);
+    cRam00000001858cfb90 = &#x27;\x01&#x27;;
+  }
+  uVar5 = SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId(param_1,0);
+  if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  uVar4 = FUN_180d0b290(uVar5,0);
+  if (lVar1 != 0) {
+    if (*(uint *)(lVar1 + 0x18) &lt;= uVar4) {
+      FUN_18063fe70();
+      pcVar3 = (code *)swi(3);
+      (*pcVar3)();
+      return;
+    }
+    plVar2 = *(longlong **)(lVar1 + 0x20 + (longlong)(int)uVar4 * 8);
+    if (plVar2 != (longlong *)0x0) {
+                    /* WARNING: Could not recover jumptable at 0x000180c953da. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      (**(code **)(*plVar2 + 0x1e8))(plVar2,*(undefined8 *)(*plVar2 + 0x1f0));
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar3 = (code *)swi(3);
+  (*pcVar3)();
+  return;
+}
+
+
+/* SkillTreeFlipMetaUpgrade__GetFlipIndex | RVA 0xc94d20 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+undefined8 SkillTreeFlipMetaUpgrade__GetFlipIndex(undefined8 param_1)
+
+{
+  code *pcVar1;
+  char cVar2;
+  longlong lVar3;
+  undefined8 uVar4;
+  longlong alStackX_8 [4];
+  
+  if (cRam00000001858cfb90 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855c83f8);
+    cRam00000001858cfb90 = &#x27;\x01&#x27;;
+  }
+  alStackX_8[0] = SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId(param_1,0);
+  if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  if (DAT_1858cffb5 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18562d370);
+    FUN_18063fc00(&amp;DAT_1855c83f8);
+    FUN_18063fc00(&amp;DAT_1855a5110);
+    FUN_18063fc00(&amp;DAT_1855a5210);
+    DAT_1858cffb5 = &#x27;\x01&#x27;;
+  }
+  if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+    func_0x0001806052a0(_DAT_1855c83f8);
+  }
+  if (((alStackX_8[0] != 0) &amp;&amp; (lVar3 = func_0x000182f866e0(alStackX_8[0],0), lVar3 != 0)) &amp;&amp;
+     (lVar3 = FUN_182f833d0(lVar3,0x20,0x5f,0), lVar3 != 0)) {
+    alStackX_8[0] = FUN_182f85f40(lVar3,0);
+    func_0x00018063f060(alStackX_8,alStackX_8[0]);
+    uVar4 = **(undefined8 **)(_DAT_1855c83f8 + 0xb8);
+    if (*(int *)(_DAT_18562d370 + 0xe0) == 0) {
+      func_0x0001806052a0();
+    }
+    cVar2 = FUN_183fd4cf0(uVar4,0,0);
+    if (cVar2 != &#x27;\0&#x27;) {
+      return 0;
+    }
+    if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+      func_0x0001806052a0();
+    }
+    if (**(longlong **)(_DAT_1855c83f8 + 0xb8) != 0) {
+      if (*(longlong *)(**(longlong **)(_DAT_1855c83f8 + 0xb8) + 0x20) == 0) {
+        return 0;
+      }
+      if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+        func_0x0001806052a0();
+      }
+      if ((**(longlong **)(_DAT_1855c83f8 + 0xb8) != 0) &amp;&amp;
+         (lVar3 = *(longlong *)(**(longlong **)(_DAT_1855c83f8 + 0xb8) + 0x20), lVar3 != 0)) {
+        if (*(longlong *)(lVar3 + 0x10) == 0) {
+          return 0;
+        }
+        if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+          func_0x0001806052a0();
+        }
+        if (((**(longlong **)(_DAT_1855c83f8 + 0xb8) != 0) &amp;&amp;
+            (lVar3 = *(longlong *)(**(longlong **)(_DAT_1855c83f8 + 0xb8) + 0x20), lVar3 != 0)) &amp;&amp;
+           (lVar3 = *(longlong *)(lVar3 + 0x10), lVar3 != 0)) {
+          cVar2 = FUN_182192d80(lVar3,alStackX_8[0],_DAT_1855a5110);
+          if (cVar2 == &#x27;\0&#x27;) {
+            return 0;
+          }
+          if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+            func_0x0001806052a0(_DAT_1855c83f8);
+          }
+          if (((**(longlong **)(_DAT_1855c83f8 + 0xb8) != 0) &amp;&amp;
+              (lVar3 = *(longlong *)(**(longlong **)(_DAT_1855c83f8 + 0xb8) + 0x20), lVar3 != 0)) &amp;&amp;
+             (lVar3 = *(longlong *)(lVar3 + 0x10), lVar3 != 0)) {
+            uVar4 = FUN_182197fe0(lVar3,alStackX_8[0],_DAT_1855a5210);
+            return uVar4;
+          }
+        }
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  uVar4 = (*pcVar1)();
+  return uVar4;
+}
+
+
+/* SkillTreeFlipMetaUpgrade__Flip | RVA 0xc94b00 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void SkillTreeFlipMetaUpgrade__Flip(longlong param_1,longlong param_2)
+
+{
+  undefined1 uVar1;
+  longlong lVar2;
+  code *pcVar3;
+  char cVar4;
+  uint uVar5;
+  longlong lVar6;
+  undefined8 uVar7;
+  uint uVar8;
+  undefined1 auStackX_22 [6];
+  
+  if (cRam00000001858cfb91 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_185618898);
+    cRam00000001858cfb91 = &#x27;\x01&#x27;;
+  }
+  lVar6 = FUN_1816abce0(param_2,_DAT_185618898);
+  if (cRam00000001858cfb90 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855c83f8);
+    cRam00000001858cfb90 = &#x27;\x01&#x27;;
+  }
+  uVar7 = SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId(param_1,0);
+  if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  uVar5 = FUN_180d0b290(uVar7,0);
+  if (*(longlong *)(param_1 + 0x70) != 0) {
+    uVar8 = 0;
+    if ((int)(uVar5 + 1) &lt; *(int *)(*(longlong *)(param_1 + 0x70) + 0x18)) {
+      uVar8 = uVar5 + 1;
+    }
+    if ((lVar6 != 0) &amp;&amp; (*(longlong *)(lVar6 + 0x1a0) != 0)) {
+      uVar1 = *(undefined1 *)(*(longlong *)(lVar6 + 0x1a0) + 0x18);
+      uVar7 = func_0x00018319dae0(param_1,0);
+      if (param_2 != 0) {
+        cVar4 = MetaUpgradeManager__HasMetaUpgrade(param_2,uVar1,uVar7,0);
+        if (cVar4 == &#x27;\0&#x27;) {
+code_r0x000180c94cae:
+          if (cRam00000001858cfb92 == &#x27;\0&#x27;) {
+            FUN_18063fc00(&amp;DAT_1855c83f8);
+            cRam00000001858cfb92 = &#x27;\x01&#x27;;
+          }
+          lVar6 = SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId(param_1,0);
+          if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+            func_0x0001806052a0();
+          }
+          if (DAT_1858cffb2 == &#x27;\0&#x27;) {
+            FUN_18063fc00(&amp;DAT_1855c83f8,uVar8,0);
+            FUN_18063fc00(&amp;DAT_1855a5310);
+            DAT_1858cffb2 = &#x27;\x01&#x27;;
+          }
+          if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+            func_0x0001806052a0(_DAT_1855c83f8);
+          }
+          if (((lVar6 != 0) &amp;&amp; (lVar6 = func_0x000182f866e0(lVar6,0), lVar6 != 0)) &amp;&amp;
+             (lVar6 = FUN_182f833d0(lVar6,0x20,0x5f,0), lVar6 != 0)) {
+            uVar7 = FUN_182f85f40(lVar6,0);
+            func_0x00018063f060(auStackX_22 + -0x1a,uVar7);
+            uVar5 = FUN_180d0b290(uVar7,0);
+            if (uVar8 == uVar5) {
+              return;
+            }
+            if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+              func_0x0001806052a0();
+            }
+            if (((**(longlong **)(_DAT_1855c83f8 + 0xb8) != 0) &amp;&amp;
+                (lVar6 = *(longlong *)(**(longlong **)(_DAT_1855c83f8 + 0xb8) + 0x20), lVar6 != 0))
+               &amp;&amp; (lVar6 = *(longlong *)(lVar6 + 0x10), lVar6 != 0)) {
+              FUN_182198730(lVar6,uVar7,uVar8,_DAT_1855a5310);
+              if (**(longlong **)(_DAT_1855c83f8 + 0xb8) != 0) {
+                lVar6 = *(longlong *)(**(longlong **)(_DAT_1855c83f8 + 0xb8) + 0x38);
+                if (lVar6 != 0) {
+                  (**(code **)(lVar6 + 0x18))
+                            (*(undefined8 *)(lVar6 + 0x40),uVar7,uVar8,uVar5,
+                             *(undefined8 *)(lVar6 + 0x28));
+                }
+                if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+                  func_0x0001806052a0();
+                }
+                if (DAT_1858cd4d3 == &#x27;\0&#x27;) {
+                  FUN_18063fc00(&amp;DAT_1855c83f8);
+                  DAT_1858cd4d3 = &#x27;\x01&#x27;;
+                }
+                if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+                  func_0x0001806052a0();
+                }
+                lVar6 = *(longlong *)(*(longlong *)(_DAT_1855c83f8 + 0xb8) + 0x10);
+                if (lVar6 != 0) {
+                  *(undefined1 *)(lVar6 + 0x10) = 1;
+                  return;
+                }
+              }
+            }
+          }
+          FUN_18063fe80();
+          pcVar3 = (code *)swi(3);
+          (*pcVar3)();
+          return;
+        }
+        lVar2 = *(longlong *)(param_1 + 0x70);
+        if (lVar2 != 0) {
+          if (*(uint *)(lVar2 + 0x18) &lt;= uVar5) {
+code_r0x000180c94d17:
+            FUN_18063fe70();
+            pcVar3 = (code *)swi(3);
+            (*pcVar3)();
+            return;
+          }
+          if (*(longlong *)(lVar6 + 0x1a0) != 0) {
+            lVar2 = *(longlong *)(lVar2 + 0x20 + (longlong)(int)uVar5 * 8);
+            uVar1 = *(undefined1 *)(*(longlong *)(lVar6 + 0x1a0) + 0x18);
+            if (lVar2 != 0) {
+              uVar7 = func_0x00018319dae0(lVar2,0);
+              MetaUpgradeManager__RemoveMetaUpgrade(param_2,uVar1,uVar7,0);
+              lVar2 = *(longlong *)(param_1 + 0x70);
+              if (lVar2 != 0) {
+                if (*(uint *)(lVar2 + 0x18) &lt;= uVar8) goto code_r0x000180c94d17;
+                if (*(longlong *)(lVar6 + 0x1a0) != 0) {
+                  uVar1 = *(undefined1 *)(*(longlong *)(lVar6 + 0x1a0) + 0x18);
+                  lVar6 = *(longlong *)(lVar2 + 0x20 + (longlong)(int)uVar8 * 8);
+                  if (lVar6 != 0) {
+                    uVar7 = func_0x00018319dae0(lVar6,0);
+                    MetaUpgradeManager__AddMetaUpgrade(param_2,uVar1,uVar7,1,0,0);
+                    goto code_r0x000180c94cae;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar3 = (code *)swi(3);
+  (*pcVar3)();
+  return;
+}
+
+
+/* SkillTreeFlipMetaUpgrade__OnAdd | RVA 0xc95030 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void SkillTreeFlipMetaUpgrade__OnAdd(longlong param_1,undefined1 param_2,longlong param_3)
+
+{
+  longlong lVar1;
+  code *pcVar2;
+  uint uVar3;
+  undefined8 uVar4;
+  
+  lVar1 = *(longlong *)(param_1 + 0x70);
+  if (cRam00000001858cfb90 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855c83f8);
+    cRam00000001858cfb90 = &#x27;\x01&#x27;;
+  }
+  uVar4 = SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId(param_1,0);
+  if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  uVar3 = FUN_180d0b290(uVar4,0);
+  if (lVar1 != 0) {
+    if (*(uint *)(lVar1 + 0x18) &lt;= uVar3) {
+      FUN_18063fe70();
+      pcVar2 = (code *)swi(3);
+      (*pcVar2)();
+      return;
+    }
+    lVar1 = *(longlong *)(lVar1 + 0x20 + (longlong)(int)uVar3 * 8);
+    if (lVar1 != 0) {
+      uVar4 = func_0x00018319dae0(lVar1,0);
+      if (param_3 != 0) {
+        MetaUpgradeManager__AddMetaUpgrade(param_3,param_2,uVar4,1,0,0);
+        return;
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar2 = (code *)swi(3);
+  (*pcVar2)();
+  return;
+}
+
+
+/* SkillTreeFlipMetaUpgrade__OnRemove | RVA 0xc95100 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void SkillTreeFlipMetaUpgrade__OnRemove(longlong param_1,undefined1 param_2,longlong param_3)
+
+{
+  code *pcVar1;
+  uint uVar2;
+  int iVar3;
+  undefined8 uVar4;
+  longlong lVar5;
+  undefined1 auStackX_22 [6];
+  
+  if (cRam00000001858cfb90 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855c83f8);
+    cRam00000001858cfb90 = &#x27;\x01&#x27;;
+  }
+  uVar4 = SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId(param_1,0);
+  if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  uVar2 = FUN_180d0b290(uVar4,0);
+  lVar5 = *(longlong *)(param_1 + 0x70);
+  if (lVar5 != 0) {
+    if (*(uint *)(lVar5 + 0x18) &lt;= uVar2) {
+      FUN_18063fe70();
+      pcVar1 = (code *)swi(3);
+      (*pcVar1)();
+      return;
+    }
+    lVar5 = *(longlong *)(lVar5 + 0x20 + (longlong)(int)uVar2 * 8);
+    if ((lVar5 != 0) &amp;&amp; (uVar4 = func_0x00018319dae0(lVar5,0), param_3 != 0)) {
+      MetaUpgradeManager__RemoveMetaUpgrade(param_3,param_2,uVar4,0);
+      if (cRam00000001858cfb92 == &#x27;\0&#x27;) {
+        FUN_18063fc00(&amp;DAT_1855c83f8);
+        cRam00000001858cfb92 = &#x27;\x01&#x27;;
+      }
+      lVar5 = SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId(param_1);
+      if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+        func_0x0001806052a0();
+      }
+      if (DAT_1858cffb2 == &#x27;\0&#x27;) {
+        FUN_18063fc00(&amp;DAT_1855c83f8,0,0);
+        FUN_18063fc00(&amp;DAT_1855a5310);
+        DAT_1858cffb2 = &#x27;\x01&#x27;;
+      }
+      if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+        func_0x0001806052a0(_DAT_1855c83f8);
+      }
+      if (((lVar5 != 0) &amp;&amp; (lVar5 = func_0x000182f866e0(lVar5,0), lVar5 != 0)) &amp;&amp;
+         (lVar5 = FUN_182f833d0(lVar5,0x20,0x5f,0), lVar5 != 0)) {
+        uVar4 = FUN_182f85f40(lVar5,0);
+        func_0x00018063f060(auStackX_22 + -0x1a,uVar4);
+        iVar3 = FUN_180d0b290(uVar4,0);
+        if (iVar3 == 0) {
+          return;
+        }
+        if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+          func_0x0001806052a0();
+        }
+        if (((**(longlong **)(_DAT_1855c83f8 + 0xb8) != 0) &amp;&amp;
+            (lVar5 = *(longlong *)(**(longlong **)(_DAT_1855c83f8 + 0xb8) + 0x20), lVar5 != 0)) &amp;&amp;
+           (lVar5 = *(longlong *)(lVar5 + 0x10), lVar5 != 0)) {
+          FUN_182198730(lVar5,uVar4,0,_DAT_1855a5310);
+          if (**(longlong **)(_DAT_1855c83f8 + 0xb8) != 0) {
+            lVar5 = *(longlong *)(**(longlong **)(_DAT_1855c83f8 + 0xb8) + 0x38);
+            if (lVar5 != 0) {
+              (**(code **)(lVar5 + 0x18))
+                        (*(undefined8 *)(lVar5 + 0x40),uVar4,0,iVar3,*(undefined8 *)(lVar5 + 0x28));
+            }
+            if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+              func_0x0001806052a0();
+            }
+            if (DAT_1858cd4d3 == &#x27;\0&#x27;) {
+              FUN_18063fc00(&amp;DAT_1855c83f8);
+              DAT_1858cd4d3 = &#x27;\x01&#x27;;
+            }
+            if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+              func_0x0001806052a0();
+            }
+            lVar5 = *(longlong *)(*(longlong *)(_DAT_1855c83f8 + 0xb8) + 0x10);
+            if (lVar5 != 0) {
+              *(undefined1 *)(lVar5 + 0x10) = 1;
+              return;
+            }
+          }
+        }
+      }
+      FUN_18063fe80();
+      pcVar1 = (code *)swi(3);
+      (*pcVar1)();
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+
+/* SkillTreeFlipMetaUpgrade__SetFlipIndex | RVA 0xc95210 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void SkillTreeFlipMetaUpgrade__SetFlipIndex(undefined8 param_1,int param_2)
+
+{
+  code *pcVar1;
+  int iVar2;
+  longlong lVar3;
+  undefined8 uVar4;
+  undefined1 auStackX_12 [22];
+  
+  if (cRam00000001858cfb92 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855c83f8);
+    cRam00000001858cfb92 = &#x27;\x01&#x27;;
+  }
+  lVar3 = SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId(param_1,0);
+  if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+    func_0x0001806052a0();
+  }
+  if (DAT_1858cffb2 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855c83f8,param_2,0);
+    FUN_18063fc00(&amp;DAT_1855a5310);
+    DAT_1858cffb2 = &#x27;\x01&#x27;;
+  }
+  if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+    func_0x0001806052a0(_DAT_1855c83f8);
+  }
+  if (((lVar3 != 0) &amp;&amp; (lVar3 = func_0x000182f866e0(lVar3,0), lVar3 != 0)) &amp;&amp;
+     (lVar3 = FUN_182f833d0(lVar3,0x20,0x5f,0), lVar3 != 0)) {
+    uVar4 = FUN_182f85f40(lVar3,0);
+    func_0x00018063f060(auStackX_12 + -10,uVar4);
+    iVar2 = FUN_180d0b290(uVar4,0);
+    if (param_2 == iVar2) {
+      return;
+    }
+    if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+      func_0x0001806052a0();
+    }
+    if (((**(longlong **)(_DAT_1855c83f8 + 0xb8) != 0) &amp;&amp;
+        (lVar3 = *(longlong *)(**(longlong **)(_DAT_1855c83f8 + 0xb8) + 0x20), lVar3 != 0)) &amp;&amp;
+       (lVar3 = *(longlong *)(lVar3 + 0x10), lVar3 != 0)) {
+      FUN_182198730(lVar3,uVar4,param_2,_DAT_1855a5310);
+      if (**(longlong **)(_DAT_1855c83f8 + 0xb8) != 0) {
+        lVar3 = *(longlong *)(**(longlong **)(_DAT_1855c83f8 + 0xb8) + 0x38);
+        if (lVar3 != 0) {
+          (**(code **)(lVar3 + 0x18))
+                    (*(undefined8 *)(lVar3 + 0x40),uVar4,param_2,iVar2,*(undefined8 *)(lVar3 + 0x28)
+                    );
+        }
+        if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+          func_0x0001806052a0();
+        }
+        if (DAT_1858cd4d3 == &#x27;\0&#x27;) {
+          FUN_18063fc00(&amp;DAT_1855c83f8);
+          DAT_1858cd4d3 = &#x27;\x01&#x27;;
+        }
+        if (*(int *)(_DAT_1855c83f8 + 0xe0) == 0) {
+          func_0x0001806052a0();
+        }
+        lVar3 = *(longlong *)(*(longlong *)(_DAT_1855c83f8 + 0xb8) + 0x10);
+        if (lVar3 != 0) {
+          *(undefined1 *)(lVar3 + 0x10) = 1;
+          return;
+        }
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+
+/* SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId | RVA 0xc94d80 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void SkillTreeFlipMetaUpgrade__GetMetaUpgradeFlipIndexSaveId(longlong *param_1)
+
+{
+  code *pcVar1;
+  longlong *plVar2;
+  longlong lVar3;
+  longlong lVar4;
+  longlong *plVar5;
+  undefined8 uVar6;
+  undefined4 auStackX_18 [4];
+  
+  if (cRam00000001858cfb93 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185618670);
+    FUN_18063fc00(&amp;DAT_1855cdda8);
+    FUN_18063fc00(0x1855c92d0);
+    FUN_18063fc00(&amp;DAT_1855adc20);
+    cRam00000001858cfb93 = &#x27;\x01&#x27;;
+  }
+  plVar2 = (longlong *)func_0x00018063f0e0(_DAT_1855cdda8,5);
+  if (cRam00000001858cfb8f == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855cc848);
+    cRam00000001858cfb8f = &#x27;\x01&#x27;;
+  }
+  lVar4 = lRam00000001855cc848;
+  if (plVar2 == (longlong *)0x0) {
+code_r0x000180c94fcd:
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    (*pcVar1)();
+    return;
+  }
+  if ((lRam00000001855cc848 != 0) &amp;&amp;
+     (lVar3 = func_0x00018063f080(lRam00000001855cc848,*(undefined8 *)(*plVar2 + 0x40)), lVar3 == 0)
+     ) {
+    uVar6 = func_0x00018063f910();
+    FUN_18063fe40(uVar6,0);
+    pcVar1 = (code *)swi(3);
+    (*pcVar1)();
+    return;
+  }
+  if ((int)plVar2[3] != 0) {
+    plVar2[4] = lVar4;
+    func_0x00018063f060(plVar2 + 4,lVar4);
+    if ((_DAT_1855adc20 != 0) &amp;&amp;
+       (lVar4 = func_0x00018063f080(_DAT_1855adc20,*(undefined8 *)(*plVar2 + 0x40)), lVar4 == 0)) {
+      uVar6 = func_0x00018063f910();
+      FUN_18063fe40(uVar6,0);
+      pcVar1 = (code *)swi(3);
+      (*pcVar1)();
+      return;
+    }
+    lVar4 = _DAT_1855adc20;
+    if (1 &lt; *(uint *)(plVar2 + 3)) {
+      plVar2[5] = _DAT_1855adc20;
+      func_0x00018063f060(plVar2 + 5,lVar4);
+      auStackX_18[0] = (**(code **)(*param_1 + 0x208))(param_1,*(undefined8 *)(*param_1 + 0x210));
+      lVar4 = func_0x000180605ac0(uRam0000000185618670,auStackX_18);
+      if ((lVar4 != 0) &amp;&amp;
+         (lVar3 = func_0x00018063f080(lVar4,*(undefined8 *)(*plVar2 + 0x40)), lVar3 == 0)) {
+        uVar6 = func_0x00018063f910();
+        FUN_18063fe40(uVar6,0);
+        pcVar1 = (code *)swi(3);
+        (*pcVar1)();
+        return;
+      }
+      if (2 &lt; *(uint *)(plVar2 + 3)) {
+        plVar2[6] = lVar4;
+        func_0x00018063f060(plVar2 + 6,lVar4);
+        if ((_DAT_1855adc20 != 0) &amp;&amp;
+           (lVar4 = func_0x00018063f080(_DAT_1855adc20,*(undefined8 *)(*plVar2 + 0x40)), lVar4 == 0)
+           ) {
+          uVar6 = func_0x00018063f910();
+          FUN_18063fe40(uVar6,0);
+          pcVar1 = (code *)swi(3);
+          (*pcVar1)();
+          return;
+        }
+        lVar4 = _DAT_1855adc20;
+        if (3 &lt; *(uint *)(plVar2 + 3)) {
+          plVar2[7] = _DAT_1855adc20;
+          func_0x00018063f060(plVar2 + 7,lVar4);
+          plVar5 = (longlong *)func_0x00018319dae0(param_1,0);
+          if ((plVar5 == (longlong *)0x0) ||
+             (lVar4 = (**(code **)(*plVar5 + 0x338))(plVar5,*(undefined8 *)(*plVar5 + 0x340)),
+             lVar4 == 0)) goto code_r0x000180c94fcd;
+          lVar4 = FUN_182f85f40(lVar4,0);
+          if ((lVar4 != 0) &amp;&amp;
+             (lVar3 = func_0x00018063f080(lVar4,*(undefined8 *)(*plVar2 + 0x40)), lVar3 == 0)) {
+            uVar6 = func_0x00018063f910();
+            FUN_18063fe40(uVar6,0);
+            pcVar1 = (code *)swi(3);
+            (*pcVar1)();
+            return;
+          }
+          if (4 &lt; *(uint *)(plVar2 + 3)) {
+            plVar2[8] = lVar4;
+            func_0x00018063f060(plVar2 + 8,lVar4);
+            FUN_182f7e330(uRam00000001855c92d0,plVar2,0);
+            return;
+          }
+        }
+      }
+    }
+  }
+  FUN_18063fe70();
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+</code></pre></article></html>

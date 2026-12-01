@@ -1,0 +1,153 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>FarrisSummonRatsAbilityBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>FarrisSummonRatsAbilityBehaviour</h1><details><summary>Callees (3)</summary><ul><li>FarrisSummonRatsAbilityBehaviour__OnNotify · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>FarrisSummonRatsAbilityBehaviour__OnNotify · <a href="MobAbilityBehaviour.c.html">MobAbilityBehaviour__OnNotify</a> (0.5)</li><li>FarrisSummonRatsAbilityBehaviour__OnPrepareData · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* FarrisSummonRatsAbilityBehaviour__OnPrepareData | RVA 0xeedfd0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void FarrisSummonRatsAbilityBehaviour__OnPrepareData(longlong param_1)
+
+{
+  longlong lVar1;
+  code *pcVar2;
+  undefined8 uVar3;
+  undefined4 uStackX_8;
+  undefined2 uStackX_c;
+  undefined4 uStackX_18;
+  undefined2 uStackX_1c;
+  
+  if (cRam00000001858d11bb == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(&amp;DAT_18561cc98);
+    FUN_18063fc00(0x1855fd088);
+    cRam00000001858d11bb = &#x27;\x01&#x27;;
+  }
+  BasicCompanionAbility__InitializeBehaviour(param_1,0);
+  uVar3 = FUN_1816abce0(*(undefined8 *)(param_1 + 0x28),_DAT_185618898);
+  *(undefined8 *)(param_1 + 0xd0) = uVar3;
+  func_0x00018063f060(param_1 + 0xd0,uVar3);
+  uVar3 = FUN_1816abce0(*(undefined8 *)(param_1 + 0x28),_DAT_18561cc98);
+  *(undefined8 *)(param_1 + 0xe0) = uVar3;
+  func_0x00018063f060(param_1 + 0xe0,uVar3);
+  lVar1 = *(longlong *)(param_1 + 0xe0);
+  uStackX_8 = 0;
+  uStackX_c = 0;
+  FUN_1809e1210(&amp;uStackX_8,*(undefined8 *)(param_1 + 0x38),0);
+  if (lVar1 != 0) {
+    uStackX_18 = uStackX_8;
+    uStackX_1c = uStackX_c;
+    uVar3 = FUN_18172c360(lVar1,&amp;uStackX_18,uRam00000001855fd088);
+    *(undefined8 *)(param_1 + 0xd8) = uVar3;
+    func_0x00018063f060(param_1 + 0xd8,uVar3);
+    lVar1 = *(longlong *)(param_1 + 0xd8);
+    if (lVar1 != 0) {
+      if (*(char *)(lVar1 + 0x1e) == &#x27;\0&#x27;) {
+        FUN_180da4880(lVar1,0);
+      }
+      return;
+    }
+  }
+  FUN_18063fe80();
+  pcVar2 = (code *)swi(3);
+  (*pcVar2)();
+  return;
+}
+
+
+/* FarrisSummonRatsAbilityBehaviour__OnNotify | RVA 0xeede50 */
+
+void FarrisSummonRatsAbilityBehaviour__OnNotify
+               (longlong param_1,undefined4 *param_2,longlong *param_3,undefined8 param_4)
+
+{
+  code *pcVar1;
+  char cVar2;
+  undefined1 auStackX_10 [8];
+  undefined4 uStack_58;
+  undefined4 uStack_54;
+  undefined4 uStack_50;
+  undefined4 uStack_4c;
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  longlong alStack_38 [6];
+  
+  if (cRam00000001858d11bc == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855e2e00);
+    cRam00000001858d11bc = &#x27;\x01&#x27;;
+  }
+  uStack_58 = *param_2;
+  uStack_54 = param_2[1];
+  uStack_50 = param_2[2];
+  uStack_4c = param_2[3];
+  auStackX_10[0] = 0;
+  MobAbilityBehaviour__OnNotify(param_1,&amp;uStack_58,param_3,param_4,0);
+  if (param_3 != (longlong *)0x0) {
+    if ((*(byte *)(lRam00000001855e2e00 + 0x130) &lt;= *(byte *)(*param_3 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_3 + 200) + -8 +
+         (ulonglong)*(byte *)(lRam00000001855e2e00 + 0x130) * 8) == lRam00000001855e2e00)) {
+      if (*(longlong *)(param_1 + 0xd0) == 0) {
+        FUN_18063fe80();
+        pcVar1 = (code *)swi(3);
+        (*pcVar1)();
+        return;
+      }
+      cVar2 = func_0x00018121d280(*(longlong *)(param_1 + 0xd0),0);
+      if (cVar2 != &#x27;\0&#x27;) {
+        if (cRam00000001858d11bd == &#x27;\0&#x27;) {
+          FUN_18063fc00(0x185617a38);
+          cRam00000001858d11bd = &#x27;\x01&#x27;;
+        }
+        uStack_48 = 0;
+        alStack_38[4] = 0;
+        uStack_40 = 0;
+        alStack_38[0] = 0;
+        alStack_38[1] = 0;
+        alStack_38[2] = 0;
+        alStack_38[3] = 0;
+        func_0x00018063f060(&amp;uStack_40,0);
+        alStack_38[0] = param_1;
+        func_0x00018063f060(alStack_38,param_1);
+        uStack_48 = CONCAT44(uStack_48._4_4_,0xffffffff);
+        FUN_18156d330(&amp;uStack_40,&amp;uStack_48,uRam0000000185617a38);
+        auStackX_10[0] = 0;
+        BasicCompanionAbility__InitializeBehaviour(auStackX_10,0);
+      }
+    }
+  }
+  return;
+}
+
+
+/* FarrisSummonRatsAbilityBehaviour__SpawnMobs | RVA 0xeee100 */
+
+ulonglong FarrisSummonRatsAbilityBehaviour__SpawnMobs(undefined8 param_1)
+
+{
+  ulonglong uVar1;
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  undefined8 uStack_38;
+  undefined8 uStack_30;
+  undefined8 uStack_28;
+  undefined8 uStack_20;
+  undefined8 uStack_18;
+  
+  if (cRam00000001858d11bd == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185617a38);
+    cRam00000001858d11bd = &#x27;\x01&#x27;;
+  }
+  uStack_48 = 0;
+  uStack_18 = 0;
+  uStack_40 = 0;
+  uStack_38 = 0;
+  uStack_30 = 0;
+  uStack_28 = 0;
+  uStack_20 = 0;
+  func_0x00018063f060(&amp;uStack_40,0);
+  uStack_38 = param_1;
+  func_0x00018063f060(&amp;uStack_38,param_1);
+  uStack_48 = CONCAT44(uStack_48._4_4_,0xffffffff);
+  uVar1 = FUN_18156d330(&amp;uStack_40,&amp;uStack_48,uRam0000000185617a38);
+  return uVar1 &amp; 0xffffffffffffff00;
+}
+
+</code></pre></article></html>

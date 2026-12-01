@@ -1,0 +1,214 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>AllSkillTreeUpgradesTrackedStat · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>AllSkillTreeUpgradesTrackedStat</h1><details><summary>Callers (1)</summary><ul><li>AllSkillTreeUpgradesTrackedStat__CheckForCompletion · <a href="AllSkillTreeUpgradesTrackedStat.c.html">AllSkillTreeUpgradesTrackedStat__OnPlayerSpawned</a> (0.85)</li></ul></details><details><summary>Callees (5)</summary><ul><li>AllSkillTreeUpgradesTrackedStat__CheckForCompletion · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>AllSkillTreeUpgradesTrackedStat__CheckForCompletion · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__HasMetaUpgrade</a> (0.5)</li><li>AllSkillTreeUpgradesTrackedStat__OnMetaUpgradeAdded · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>AllSkillTreeUpgradesTrackedStat__OnMetaUpgradeAdded · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__HasMetaUpgrade</a> (0.5)</li><li>AllSkillTreeUpgradesTrackedStat__OnPlayerSpawned · <a href="AllSkillTreeUpgradesTrackedStat.c.html">AllSkillTreeUpgradesTrackedStat__CheckForCompletion</a> (0.85)</li></ul></details><pre><code>
+/* AllSkillTreeUpgradesTrackedStat__OnPlayerSpawned | RVA 0xe43920 */
+
+void AllSkillTreeUpgradesTrackedStat__OnPlayerSpawned
+               (undefined8 param_1,undefined8 param_2,undefined8 param_3)
+
+{
+  char cVar1;
+  
+  cVar1 = FUN_180e56780(param_1,0);
+  if (cVar1 == &#x27;\0&#x27;) {
+    AllSkillTreeUpgradesTrackedStat__CheckForCompletion(param_1,param_3,0);
+  }
+  return;
+}
+
+
+/* AllSkillTreeUpgradesTrackedStat__OnMetaUpgradeAdded | RVA 0xe43910 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void AllSkillTreeUpgradesTrackedStat__OnMetaUpgradeAdded
+               (longlong param_1,undefined8 param_2,undefined8 param_3,undefined8 param_4)
+
+{
+  undefined1 uVar1;
+  longlong lVar2;
+  longlong lVar3;
+  code *pcVar4;
+  char cVar5;
+  longlong lVar6;
+  longlong lVar7;
+  undefined8 uVar8;
+  uint uVar9;
+  undefined8 uStack_70;
+  undefined8 uStack_68;
+  longlong lStack_60;
+  undefined4 uStack_58;
+  undefined4 uStack_54;
+  undefined4 uStack_50;
+  undefined4 uStack_4c;
+  longlong lStack_48;
+  
+  if (DAT_1858d0c69 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855920f8,param_4,0);
+    FUN_18063fc00(&amp;DAT_1855921f8);
+    FUN_18063fc00(0x1855922f8);
+    FUN_18063fc00(&amp;DAT_18558eea8);
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(&amp;DAT_18561b298);
+    DAT_1858d0c69 = &#x27;\x01&#x27;;
+  }
+  uStack_70 = 0;
+  uStack_68 = 0;
+  lStack_60 = 0;
+  lVar6 = FUN_1816abce0(param_4,_DAT_185618898);
+  lVar7 = FUN_1816abce0(param_4,_DAT_18561b298);
+  if (*(longlong *)(param_1 + 0x30) != 0) {
+    lVar2 = *(longlong *)(*(longlong *)(param_1 + 0x30) + 0x40);
+    uVar9 = 0;
+    if (lVar2 != 0) {
+      do {
+        if ((int)*(uint *)(lVar2 + 0x18) &lt;= (int)uVar9) {
+          FUN_180e56840(param_1,1,0);
+          return;
+        }
+        if (*(uint *)(lVar2 + 0x18) &lt;= uVar9) {
+          FUN_18063fe70();
+LAB_180e438eb:
+          FUN_18063fe80();
+LAB_180e438f1:
+          FUN_18063fe80();
+LAB_180e438f6:
+          FUN_18063fe80();
+LAB_180e438fb:
+          FUN_18063fe80();
+LAB_180e43900:
+          FUN_18063fe80();
+          FUN_18060c1b0();
+          pcVar4 = (code *)swi(3);
+          (*pcVar4)();
+          return;
+        }
+        lVar3 = *(longlong *)(lVar2 + 0x20 + (longlong)(int)uVar9 * 8);
+        if ((lVar3 == 0) || (*(longlong *)(lVar3 + 0x28) == 0)) break;
+        FUN_181c0a8f0(&amp;uStack_58);
+        uStack_70 = CONCAT44(uStack_54,uStack_58);
+        uStack_68 = CONCAT44(uStack_4c,uStack_50);
+        lStack_60 = lStack_48;
+        while (cVar5 = FUN_182daab80(&amp;uStack_70,_DAT_1855921f8), cVar5 != &#x27;\0&#x27;) {
+          if (lVar6 == 0) goto LAB_180e43900;
+          if (*(longlong *)(lVar6 + 0x1a0) == 0) goto LAB_180e438fb;
+          uVar1 = *(undefined1 *)(*(longlong *)(lVar6 + 0x1a0) + 0x18);
+          if (lStack_60 == 0) goto LAB_180e438f6;
+          if (*(longlong *)(lStack_60 + 0x20) == 0) goto LAB_180e438f1;
+          uVar8 = func_0x00018319dae0(*(longlong *)(lStack_60 + 0x20),0);
+          if (lVar7 == 0) goto LAB_180e438eb;
+          cVar5 = MetaUpgradeManager__HasMetaUpgrade(lVar7,uVar1,uVar8,0);
+          if (cVar5 == &#x27;\0&#x27;) {
+            FUN_180e56840(param_1,0,0);
+            BasicCompanionAbility__InitializeBehaviour(&amp;uStack_70,_DAT_1855920f8);
+            return;
+          }
+        }
+        BasicCompanionAbility__InitializeBehaviour(&amp;uStack_70,_DAT_1855920f8);
+        uVar9 = uVar9 + 1;
+      } while( true );
+    }
+  }
+  FUN_18063fe80();
+  pcVar4 = (code *)swi(3);
+  (*pcVar4)();
+  return;
+}
+
+
+/* AllSkillTreeUpgradesTrackedStat__CheckForCompletion | RVA 0xe43680 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void AllSkillTreeUpgradesTrackedStat__CheckForCompletion(longlong param_1,undefined8 param_2)
+
+{
+  undefined1 uVar1;
+  longlong lVar2;
+  longlong lVar3;
+  code *pcVar4;
+  char cVar5;
+  longlong lVar6;
+  longlong lVar7;
+  undefined8 uVar8;
+  uint uVar9;
+  undefined8 uStack_70;
+  undefined8 uStack_68;
+  longlong lStack_60;
+  undefined4 uStack_58;
+  undefined4 uStack_54;
+  undefined4 uStack_50;
+  undefined4 uStack_4c;
+  longlong lStack_48;
+  
+  if (DAT_1858d0c69 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_1855920f8);
+    FUN_18063fc00(&amp;DAT_1855921f8);
+    FUN_18063fc00(0x1855922f8);
+    FUN_18063fc00(&amp;DAT_18558eea8);
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(&amp;DAT_18561b298);
+    DAT_1858d0c69 = &#x27;\x01&#x27;;
+  }
+  uStack_70 = 0;
+  uStack_68 = 0;
+  lStack_60 = 0;
+  lVar6 = FUN_1816abce0(param_2,_DAT_185618898);
+  lVar7 = FUN_1816abce0(param_2,_DAT_18561b298);
+  if (*(longlong *)(param_1 + 0x30) != 0) {
+    lVar2 = *(longlong *)(*(longlong *)(param_1 + 0x30) + 0x40);
+    uVar9 = 0;
+    if (lVar2 != 0) {
+      do {
+        if ((int)*(uint *)(lVar2 + 0x18) &lt;= (int)uVar9) {
+          FUN_180e56840(param_1,1,0);
+          return;
+        }
+        if (*(uint *)(lVar2 + 0x18) &lt;= uVar9) {
+          FUN_18063fe70();
+LAB_180e438eb:
+          FUN_18063fe80();
+LAB_180e438f1:
+          FUN_18063fe80();
+LAB_180e438f6:
+          FUN_18063fe80();
+LAB_180e438fb:
+          FUN_18063fe80();
+LAB_180e43900:
+          FUN_18063fe80();
+          FUN_18060c1b0();
+          pcVar4 = (code *)swi(3);
+          (*pcVar4)();
+          return;
+        }
+        lVar3 = *(longlong *)(lVar2 + 0x20 + (longlong)(int)uVar9 * 8);
+        if ((lVar3 == 0) || (*(longlong *)(lVar3 + 0x28) == 0)) break;
+        FUN_181c0a8f0(&amp;uStack_58);
+        uStack_70 = CONCAT44(uStack_54,uStack_58);
+        uStack_68 = CONCAT44(uStack_4c,uStack_50);
+        lStack_60 = lStack_48;
+        while (cVar5 = FUN_182daab80(&amp;uStack_70,_DAT_1855921f8), cVar5 != &#x27;\0&#x27;) {
+          if (lVar6 == 0) goto LAB_180e43900;
+          if (*(longlong *)(lVar6 + 0x1a0) == 0) goto LAB_180e438fb;
+          uVar1 = *(undefined1 *)(*(longlong *)(lVar6 + 0x1a0) + 0x18);
+          if (lStack_60 == 0) goto LAB_180e438f6;
+          if (*(longlong *)(lStack_60 + 0x20) == 0) goto LAB_180e438f1;
+          uVar8 = func_0x00018319dae0(*(longlong *)(lStack_60 + 0x20),0);
+          if (lVar7 == 0) goto LAB_180e438eb;
+          cVar5 = MetaUpgradeManager__HasMetaUpgrade(lVar7,uVar1,uVar8,0);
+          if (cVar5 == &#x27;\0&#x27;) {
+            FUN_180e56840(param_1,0,0);
+            BasicCompanionAbility__InitializeBehaviour(&amp;uStack_70,_DAT_1855920f8);
+            return;
+          }
+        }
+        BasicCompanionAbility__InitializeBehaviour(&amp;uStack_70,_DAT_1855920f8);
+        uVar9 = uVar9 + 1;
+      } while( true );
+    }
+  }
+  FUN_18063fe80();
+  pcVar4 = (code *)swi(3);
+  (*pcVar4)();
+  return;
+}
+
+</code></pre></article></html>

@@ -1,0 +1,108 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>DamageHandler · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>DamageHandler</h1><pre><code>
+/* DamageHandler__Invoke | RVA 0xab9ac0 */
+
+void DamageHandler__Invoke
+               (longlong param_1,undefined8 param_2,undefined8 param_3,undefined8 *param_4,
+               undefined8 *param_5)
+
+{
+  undefined8 uStack_68;
+  undefined4 uStack_60;
+  undefined8 uStack_58;
+  undefined8 uStack_50;
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  undefined4 uStack_18;
+  
+  uStack_48 = param_4[2];
+  uStack_40 = param_4[3];
+  uStack_28 = *(undefined4 *)(param_4 + 6);
+  uStack_24 = *(undefined4 *)((longlong)param_4 + 0x34);
+  uStack_20 = *(undefined4 *)(param_4 + 7);
+  uStack_1c = *(undefined4 *)((longlong)param_4 + 0x3c);
+  uStack_68 = *param_5;
+  uStack_60 = *(undefined4 *)(param_5 + 1);
+  uStack_18 = *(undefined4 *)(param_4 + 8);
+  uStack_58 = *param_4;
+  uStack_50 = param_4[1];
+  uStack_38 = *(undefined4 *)(param_4 + 4);
+  uStack_34 = *(undefined4 *)((longlong)param_4 + 0x24);
+  uStack_30 = *(undefined4 *)(param_4 + 5);
+  uStack_2c = *(undefined4 *)((longlong)param_4 + 0x2c);
+  (**(code **)(param_1 + 0x18))
+            (*(undefined8 *)(param_1 + 0x40),uStack_28,param_3,&amp;uStack_58,&amp;uStack_68,
+             *(undefined8 *)(param_1 + 0x28));
+  return;
+}
+
+
+/* DamageHandler__BeginInvoke | RVA 0xab99f0 */
+
+void DamageHandler__BeginInvoke
+               (undefined8 param_1,undefined8 param_2,undefined8 param_3,undefined8 param_4,
+               undefined8 param_5,undefined8 param_6,undefined8 param_7)
+
+{
+  undefined8 uStack_38;
+  undefined8 uStack_30;
+  undefined8 uStack_28;
+  undefined8 uStack_20;
+  undefined8 uStack_18;
+  
+  if (cRam00000001858ceb0b == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x18562b818);
+    FUN_18063fc00(0x18562be18);
+    cRam00000001858ceb0b = &#x27;\x01&#x27;;
+  }
+  uStack_18 = 0;
+  uStack_28 = 0;
+  uStack_20 = 0;
+  uStack_38 = param_2;
+  uStack_30 = param_3;
+  uStack_28 = func_0x000180605ac0(uRam000000018562b818,param_4);
+  uStack_20 = func_0x000180605ac0(uRam000000018562be18,param_5);
+  func_0x00018063f8e0(param_1,&amp;uStack_38,param_6,param_7);
+  return;
+}
+
+
+/* DamageHandler__EndInvoke | RVA 0x6da970 */
+
+/* WARNING: Removing unreachable block (ram,0x000180632599) */
+/* WARNING: Removing unreachable block (ram,0x0001806325bd) */
+/* WARNING: Removing unreachable block (ram,0x0001806325d0) */
+/* WARNING: Removing unreachable block (ram,0x0001806325e1) */
+/* WARNING: Removing unreachable block (ram,0x000180632616) */
+/* WARNING: Removing unreachable block (ram,0x0001806325f6) */
+/* WARNING: Removing unreachable block (ram,0x000180632620) */
+/* WARNING: Removing unreachable block (ram,0x000180632624) */
+/* WARNING: Removing unreachable block (ram,0x000180632630) */
+/* WARNING: Removing unreachable block (ram,0x000180632635) */
+
+undefined8 DamageHandler__EndInvoke(undefined8 param_1,undefined8 param_2)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  longlong lStackX_18;
+  undefined1 auStackX_20 [8];
+  
+  uVar2 = FUN_180639fb0(param_2,auStackX_20,&amp;lStackX_18);
+  if (lStackX_18 == 0) {
+    return uVar2;
+  }
+  il2cpp_raise_exception();
+  pcVar1 = (code *)swi(3);
+  uVar2 = (*pcVar1)();
+  return uVar2;
+}
+
+</code></pre></article></html>

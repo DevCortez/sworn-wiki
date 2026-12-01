@@ -1,0 +1,154 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>BlessingConstraintConstant · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>BlessingConstraintConstant</h1><details><summary>Callees (1)</summary><ul><li>BlessingConstraintConstant__OnBlessingChanged · <a href="BlessingConstraint.c.html">BlessingConstraint__IsValid</a> (0.5)</li></ul></details><pre><code>
+/* BlessingConstraintConstant__Awake | RVA 0x9e5ef0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void BlessingConstraintConstant__Awake(longlong param_1)
+
+{
+  undefined8 uVar1;
+  
+  if (cRam00000001858ce2c7 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x18559d930);
+    FUN_18063fc00(&amp;DAT_185618698);
+    FUN_18063fc00(&amp;DAT_185618898);
+    cRam00000001858ce2c7 = &#x27;\x01&#x27;;
+  }
+  uVar1 = FUN_181581ca0(param_1,uRam000000018559d930);
+  *(undefined8 *)(param_1 + 0x40) = uVar1;
+  func_0x00018063f060(param_1 + 0x40,uVar1);
+  uVar1 = FUN_1816abce0(*(undefined8 *)(param_1 + 0x40),_DAT_185618898);
+  *(undefined8 *)(param_1 + 0x50) = uVar1;
+  func_0x00018063f060(param_1 + 0x50,uVar1);
+  uVar1 = FUN_1816abce0(*(undefined8 *)(param_1 + 0x40),_DAT_185618698);
+  *(undefined8 *)(param_1 + 0x48) = uVar1;
+  func_0x00018063f060(param_1 + 0x48,uVar1);
+  *(undefined1 *)(param_1 + 0x59) = 1;
+  return;
+}
+
+
+/* BlessingConstraintConstant__OnEnable | RVA 0x9e62c0 */
+
+void BlessingConstraintConstant__OnEnable(undefined8 param_1)
+
+{
+  undefined8 *puVar1;
+  undefined1 auStack_68 [32];
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  undefined8 uStack_38;
+  undefined8 uStack_30;
+  undefined8 uStack_28;
+  undefined8 uStack_20;
+  undefined8 uStack_18;
+  undefined8 uStack_10;
+  
+  if (cRam00000001858ce2c8 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185629238);
+    cRam00000001858ce2c8 = &#x27;\x01&#x27;;
+  }
+  uStack_48 = 0;
+  uStack_40 = 0;
+  uStack_38 = 0;
+  uStack_30 = 0;
+  uStack_28 = 0;
+  uStack_20 = 0;
+  uStack_18 = 0;
+  uStack_10 = 0;
+  puVar1 = (undefined8 *)FUN_1830330a0(auStack_68,0);
+  uStack_40 = *puVar1;
+  uStack_38 = puVar1[1];
+  uStack_30 = puVar1[2];
+  uStack_28 = puVar1[3];
+  func_0x00018063f060(&amp;uStack_40,0);
+  uStack_20 = param_1;
+  func_0x00018063f060(&amp;uStack_20,param_1);
+  uStack_48 = CONCAT44(uStack_48._4_4_,0xffffffff);
+  FUN_181575870(&amp;uStack_40,&amp;uStack_48,uRam0000000185629238);
+  return;
+}
+
+
+/* BlessingConstraintConstant__OnDisable | RVA 0x9e61b0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void BlessingConstraintConstant__OnDisable(longlong param_1)
+
+{
+  longlong lVar1;
+  code *pcVar2;
+  undefined8 uVar3;
+  undefined8 uVar4;
+  longlong lVar5;
+  longlong lVar6;
+  longlong lVar7;
+  bool bVar8;
+  
+  if (cRam00000001858ce2c9 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_185621668);
+    FUN_18063fc00(0x1855a16d0);
+    cRam00000001858ce2c9 = &#x27;\x01&#x27;;
+  }
+  lVar1 = *(longlong *)(param_1 + 0x48);
+  uVar4 = func_0x00018063fe30(_DAT_185621668);
+  FUN_182cad590(uVar4,param_1,uRam00000001855a16d0,0);
+  if (lVar1 == 0) {
+    FUN_18063fe80();
+    pcVar2 = (code *)swi(3);
+    (*pcVar2)();
+    return;
+  }
+  if (cRam00000001858ce2e4 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_185621668);
+    cRam00000001858ce2e4 = &#x27;\x01&#x27;;
+  }
+  lVar7 = *(longlong *)(lVar1 + 0xd0);
+  do {
+    lVar5 = FUN_183196410(lVar7,uVar4,0);
+    uVar3 = _DAT_185621668;
+    lVar6 = 0;
+    if (lVar5 != 0) {
+      lVar6 = func_0x00018063f080(lVar5,_DAT_185621668);
+      if (lVar6 == 0) {
+        FUN_18063f0a0(lVar5,uVar3);
+        pcVar2 = (code *)swi(3);
+        (*pcVar2)();
+        return;
+      }
+    }
+    lVar6 = FUN_18066d030(lVar1 + 0xd0,lVar6);
+    bVar8 = lVar6 != lVar7;
+    lVar7 = lVar6;
+  } while (bVar8);
+  return;
+}
+
+
+/* BlessingConstraintConstant__OnBlessingChanged | RVA 0x9e6150 */
+
+void BlessingConstraintConstant__OnBlessingChanged(longlong param_1,undefined1 param_2)
+
+{
+  longlong lVar1;
+  code *pcVar2;
+  char cVar3;
+  undefined1 uVar4;
+  
+  cVar3 = func_0x000180cd63c0(param_2,*(undefined1 *)(param_1 + 0x58),0);
+  if (cVar3 != &#x27;\0&#x27;) {
+    lVar1 = *(longlong *)(param_1 + 0x20);
+    uVar4 = BlessingConstraint__IsValid(param_1,0);
+    if (lVar1 == 0) {
+      FUN_18063fe80();
+      pcVar2 = (code *)swi(3);
+      (*pcVar2)();
+      return;
+    }
+    FUN_183fd06d0(lVar1,uVar4,0);
+  }
+  return;
+}
+
+</code></pre></article></html>

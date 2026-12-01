@@ -1,0 +1,313 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>ShopBlessing · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>ShopBlessing</h1><details><summary>Callers (18)</summary><ul><li>ShopBlessing__GetShopBaseEntry · <a href="AreaMapShopBlessing.c.html">AreaMapShopBlessing__GetBlessingStatDescriptionInternal</a> (0.5)</li><li>ShopBlessing__GetShopBaseEntry · <a href="BoarsTuskShopBlessing.c.html">BoarsTuskShopBlessing__GetBlessingStatDescriptionInternal</a> (0.5)</li><li>ShopBlessing__GetShopBaseEntry · <a href="CaltropsShopBlessing.c.html">CaltropsShopBlessing__GetBlessingStatDescriptionInternal</a> (0.5)</li><li>ShopBlessing__GetShopBaseEntry · <a href="CauldronShopBlessing.c.html">CauldronShopBlessing__GetBlessingStatDescriptionInternal</a> (0.5)</li><li>ShopBlessing__GetShopBaseEntry · <a href="ChainmailShopBlessing.c.html">ChainmailShopBlessing__GetBlessingStatDescriptionInternal</a> (0.5)</li><li>ShopBlessing__GetShopBaseEntry · <a href="CoinPurseShopBlessing.c.html">CoinPurseShopBlessing__GetBlessingStatDescriptionInternal</a> (0.5)</li><li>ShopBlessing__GetShopBaseEntry · <a href="CompassShopBlessing.c.html">CompassShopBlessing__GetBlessingStatDescriptionInternal</a> (0.5)</li><li>ShopBlessing__GetShopBaseEntry · <a href="DarkCloakShopBlessing.c.html">DarkCloakShopBlessing__GetBlessingStatDescriptionInternal</a> (0.5)</li><li>ShopBlessing__GetShopBaseEntry · <a href="DewDropShopBlessing.c.html">DewDropShopBlessing__GetBlessingStatDescriptionInternal</a> (0.5)</li><li>ShopBlessing__GetShopBaseEntry · <a href="FlamingRingShopBlessing.c.html">FlamingRingShopBlessing__GetBlessingStatDescriptionInternal</a> (0.5)</li><li>ShopBlessing__GetShopBaseEntry · <a href="FocusingCrystalShopBlessing.c.html">FocusingCrystalShopBlessing__GetBlessingStatDescriptionInternal</a> (0.5)</li><li>ShopBlessing__GetShopBaseEntry · <a href="HoningSteelShopBlessing.c.html">HoningSteelShopBlessing__GetBlessingStatDescriptionInternal</a> (0.5)</li><li>ShopBlessing__GetShopBaseEntry · <a href="LunchBoxShopBlessing.c.html">LunchBoxShopBlessing__GetBlessingStatDescriptionInternal</a> (0.5)</li><li>ShopBlessing__GetShopBaseEntry · <a href="MagicLensShopBlessing.c.html">MagicLensShopBlessing__GetBlessingStatDescriptionInternal</a> (0.5)</li><li>ShopBlessing__GetShopBaseEntry · <a href="SmallVialShopBlessing.c.html">SmallVialShopBlessing__GetBlessingStatDescriptionInternal</a> (0.5)</li><li>ShopBlessing__GetShopBaseEntry · <a href="SnakesFangShopBlessing.c.html">SnakesFangShopBlessing__GetBlessingStatDescriptionInternal</a> (0.5)</li><li>ShopBlessing__GetShopBaseEntry · <a href="VegetableStewShopBlessing.c.html">VegetableStewShopBlessing__GetBlessingStatDescriptionInternal</a> (0.5)</li><li>ShopBlessing__GetShopBaseEntry · <a href="WhetstoneShopBlessing.c.html">WhetstoneShopBlessing__GetBlessingStatDescriptionInternal</a> (0.5)</li></ul></details><details><summary>Callees (4)</summary><ul><li>ShopBlessing__GetBlessingStatDescriptionInternal · <a href="BlessingManager.c.html">BlessingManager__GetBlessingDuration</a> (0.5)</li><li>ShopBlessing__GetBlessingStatDescriptionInternal · <a href="BlessingManager.c.html">BlessingManager__HasBlessing</a> (0.5)</li><li>ShopBlessing__GetShopBaseEntry · <a href="BlessingManager.c.html">BlessingManager__GetBlessingDuration</a> (0.5)</li><li>ShopBlessing__GetShopBaseEntry · <a href="BlessingManager.c.html">BlessingManager__HasBlessing</a> (0.5)</li></ul></details><pre><code>
+/* ShopBlessing__GetBlessingStatDescriptionInternal | RVA 0xa85480 */
+
+undefined8 *
+ShopBlessing__GetBlessingStatDescriptionInternal
+          (undefined8 *param_1,longlong param_2,undefined1 param_3,longlong param_4)
+
+{
+  code *pcVar1;
+  char cVar2;
+  int iVar3;
+  undefined8 uVar4;
+  undefined8 *puVar5;
+  undefined4 uVar6;
+  undefined4 uVar7;
+  undefined8 uStack_128;
+  undefined8 uStack_120;
+  undefined8 uStack_118;
+  undefined8 uStack_110;
+  undefined8 uStack_108;
+  undefined4 uStack_100;
+  undefined4 uStack_fc;
+  undefined8 uStack_f8;
+  undefined8 uStack_f0;
+  undefined8 uStack_e8;
+  undefined8 uStack_e0;
+  undefined8 uStack_d8;
+  undefined8 uStack_d0;
+  undefined8 uStack_c8;
+  undefined8 uStack_c0;
+  undefined8 uStack_b8;
+  undefined8 uStack_b0;
+  undefined8 uStack_a8;
+  undefined8 uStack_a0;
+  undefined8 uStack_98;
+  undefined8 uStack_90;
+  undefined8 uStack_88;
+  undefined8 uStack_80;
+  undefined8 uStack_78;
+  undefined8 uStack_70;
+  undefined8 uStack_68;
+  undefined8 uStack_60;
+  undefined8 uStack_58;
+  undefined8 uStack_50;
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  undefined8 uStack_38;
+  undefined8 uStack_30;
+  undefined8 uStack_28;
+  undefined8 uStack_20;
+  undefined8 uStack_18;
+  undefined8 uStack_10;
+  
+  uVar4 = func_0x00018319dae0(param_2,0);
+  if (param_4 == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    puVar5 = (undefined8 *)(*pcVar1)();
+    return puVar5;
+  }
+  cVar2 = BlessingManager__HasBlessing(param_4,param_3,uVar4,0);
+  if (cVar2 == &#x27;\0&#x27;) {
+    iVar3 = *(int *)(param_2 + 0x78);
+  }
+  else {
+    uVar4 = func_0x00018319dae0(param_2,0);
+    iVar3 = BlessingManager__GetBlessingDuration(param_4,param_3,uVar4,0);
+  }
+  if (iVar3 == 0) {
+    uStack_18._0_4_ = 0;
+    uStack_18._4_4_ = 0;
+    uStack_10._0_4_ = 0;
+    uStack_10._4_4_ = 0;
+    *param_1 = 0;
+    param_1[1] = 0;
+    param_1[2] = 0;
+    param_1[3] = 0;
+    param_1[4] = 0;
+    param_1[5] = 0;
+    param_1[6] = 0;
+    param_1[7] = 0;
+    param_1[8] = 0;
+    param_1[9] = 0;
+    param_1[10] = 0;
+    param_1[0xb] = 0;
+    param_1[0xc] = 0;
+    param_1[0xd] = 0;
+    param_1[0xe] = 0;
+    param_1[0xf] = 0;
+  }
+  else {
+    if (cRam00000001858ce998 == &#x27;\0&#x27;) {
+      FUN_18063fc00(0x1855f62c8);
+      cRam00000001858ce998 = &#x27;\x01&#x27;;
+    }
+    uStack_108 = 0;
+    uStack_128 = 0;
+    uStack_120 = 0;
+    uStack_118 = 0;
+    uStack_110 = 0;
+    uVar4 = func_0x00018319dae0(param_2,0);
+    cVar2 = BlessingManager__HasBlessing(param_4,param_3,uVar4,0);
+    if (cVar2 == &#x27;\0&#x27;) {
+      iVar3 = *(int *)(param_2 + 0x78);
+    }
+    else {
+      uVar4 = func_0x00018319dae0(param_2,0);
+      iVar3 = BlessingManager__GetBlessingDuration(param_4,param_3,uVar4,0);
+    }
+    if (iVar3 == 0) {
+      uStack_128 = 0;
+      uStack_120 = 0;
+      uStack_e8._0_4_ = 0;
+      uStack_e8._4_4_ = 0;
+      uStack_e0._0_4_ = 0;
+      uStack_e0._4_4_ = 0;
+      uVar6 = 0;
+      uVar7 = 0;
+      uStack_100 = 0;
+      uStack_fc = 0;
+    }
+    else {
+      uStack_108 = 0;
+      uStack_128 = 0;
+      uStack_120 = 0;
+      uStack_118 = 0;
+      uStack_110 = 0;
+      uStack_128 = FUN_180f2f3a0(0);
+      func_0x00018063f060(&amp;uStack_128,uStack_128);
+      uStack_f8 = 0;
+      uStack_f0 = 0;
+      uStack_e8 = 0;
+      uStack_e0 = 0;
+      uStack_d8 = 0;
+      uStack_d0 = 0;
+      uStack_120 = CONCAT44(uStack_120._4_4_,(float)iVar3);
+      uStack_c8 = uStack_128;
+      uStack_c0 = CONCAT44(uStack_120._4_4_,(float)iVar3);
+      uStack_a8 = uStack_108;
+      uStack_b8 = uStack_118;
+      uStack_b0 = uStack_110;
+      FUN_181ef3110(&amp;uStack_f8,&amp;uStack_c8,uRam00000001855f62c8);
+      uVar6 = (undefined4)uStack_d8;
+      uVar7 = uStack_d8._4_4_;
+      uStack_100 = (undefined4)uStack_d0;
+      uStack_fc = uStack_d0._4_4_;
+      uStack_128 = uStack_f8;
+      uStack_120 = uStack_f0;
+    }
+    uStack_118 = CONCAT44(uStack_e8._4_4_,(undefined4)uStack_e8);
+    uStack_110 = CONCAT44(uStack_e0._4_4_,(undefined4)uStack_e0);
+    uStack_f8 = 0;
+    uStack_f0 = 0;
+    uStack_e8 = 0;
+    uStack_e0 = 0;
+    uStack_d8 = 0;
+    uStack_d0 = 0;
+    uStack_c8 = 0;
+    uStack_c0 = 0;
+    uStack_98 = 0;
+    uStack_90 = 0;
+    uStack_88 = 0;
+    uStack_80 = 0;
+    uStack_78 = 0;
+    uStack_70 = 0;
+    uStack_68 = 0;
+    uStack_60 = 0;
+    uStack_58 = 0;
+    uStack_50 = 0;
+    uStack_48 = 0;
+    uStack_40 = 0;
+    uStack_38 = 0;
+    uStack_30 = 0;
+    uStack_28 = 0;
+    uStack_20 = 0;
+    uStack_18 = 0;
+    uStack_10 = 0;
+    uStack_b8 = 0;
+    uStack_b0 = 0;
+    uStack_a8 = 0;
+    uStack_a0 = 0;
+    uStack_108 = CONCAT44(uVar7,uVar6);
+    FUN_1809f3cb0(&amp;uStack_98,&amp;uStack_128,&amp;uStack_c8,&amp;uStack_f8,0);
+    *param_1 = uStack_98;
+    param_1[1] = uStack_90;
+    param_1[2] = uStack_88;
+    param_1[3] = uStack_80;
+    param_1[4] = uStack_78;
+    param_1[5] = uStack_70;
+    param_1[6] = uStack_68;
+    param_1[7] = uStack_60;
+    param_1[8] = uStack_58;
+    param_1[9] = uStack_50;
+    param_1[10] = uStack_48;
+    param_1[0xb] = uStack_40;
+    param_1[0xc] = uStack_38;
+    param_1[0xd] = uStack_30;
+    param_1[0xe] = uStack_28;
+    param_1[0xf] = uStack_20;
+  }
+  *(undefined4 *)(param_1 + 0x10) = (undefined4)uStack_18;
+  *(undefined4 *)((longlong)param_1 + 0x84) = uStack_18._4_4_;
+  *(undefined4 *)(param_1 + 0x11) = (undefined4)uStack_10;
+  *(undefined4 *)((longlong)param_1 + 0x8c) = uStack_10._4_4_;
+  return param_1;
+}
+
+
+/* ShopBlessing__GetShopBaseEntry | RVA 0xa85720 */
+
+undefined8 *
+ShopBlessing__GetShopBaseEntry
+          (undefined8 *param_1,longlong param_2,undefined1 param_3,longlong param_4)
+
+{
+  code *pcVar1;
+  char cVar2;
+  int iVar3;
+  undefined8 uVar4;
+  undefined8 *puVar5;
+  undefined8 uStack_98;
+  undefined8 uStack_90;
+  undefined8 uStack_88;
+  undefined8 uStack_80;
+  undefined8 uStack_78;
+  undefined8 uStack_70;
+  undefined8 uStack_68;
+  undefined8 uStack_60;
+  undefined8 uStack_58;
+  undefined8 uStack_50;
+  undefined8 uStack_48;
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  float fStack_30;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  undefined8 uStack_18;
+  
+  if (cRam00000001858ce998 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855f62c8);
+    cRam00000001858ce998 = &#x27;\x01&#x27;;
+  }
+  uStack_78 = 0;
+  uStack_98 = 0;
+  uStack_90 = 0;
+  uStack_88 = 0;
+  uStack_80 = 0;
+  uVar4 = func_0x00018319dae0(param_2,0);
+  if (param_4 == 0) {
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    puVar5 = (undefined8 *)(*pcVar1)();
+    return puVar5;
+  }
+  cVar2 = BlessingManager__HasBlessing(param_4,param_3,uVar4,0);
+  if (cVar2 == &#x27;\0&#x27;) {
+    iVar3 = *(int *)(param_2 + 0x78);
+  }
+  else {
+    uVar4 = func_0x00018319dae0(param_2,0);
+    iVar3 = BlessingManager__GetBlessingDuration(param_4,param_3,uVar4,0);
+  }
+  uStack_50._0_4_ = 0;
+  uStack_50._4_4_ = 0;
+  uStack_48._0_4_ = 0;
+  uStack_48._4_4_ = 0;
+  if (iVar3 == 0) {
+    *param_1 = 0;
+    param_1[1] = 0;
+    param_1[2] = 0;
+    param_1[3] = 0;
+  }
+  else {
+    uStack_78 = 0;
+    uStack_98 = 0;
+    uStack_90 = 0;
+    uStack_88 = 0;
+    uStack_80 = 0;
+    uStack_98 = FUN_180f2f3a0(0);
+    func_0x00018063f060(&amp;uStack_98,uStack_98);
+    fStack_30 = (float)iVar3;
+    uStack_70 = 0;
+    uStack_68 = 0;
+    uStack_60 = 0;
+    uStack_58 = 0;
+    uStack_50 = 0;
+    uStack_48 = 0;
+    uStack_90 = CONCAT44(uStack_90._4_4_,fStack_30);
+    uStack_38 = (undefined4)uStack_98;
+    uStack_34 = uStack_98._4_4_;
+    uStack_2c = uStack_90._4_4_;
+    uStack_18 = uStack_78;
+    uStack_28 = (undefined4)uStack_88;
+    uStack_24 = uStack_88._4_4_;
+    uStack_20 = (undefined4)uStack_80;
+    uStack_1c = uStack_80._4_4_;
+    FUN_181ef3110(&amp;uStack_70,&amp;uStack_38,uRam00000001855f62c8);
+    *param_1 = uStack_70;
+    param_1[1] = uStack_68;
+    param_1[2] = uStack_60;
+    param_1[3] = uStack_58;
+  }
+  *(undefined4 *)(param_1 + 4) = (undefined4)uStack_50;
+  *(undefined4 *)((longlong)param_1 + 0x24) = uStack_50._4_4_;
+  *(undefined4 *)(param_1 + 5) = (undefined4)uStack_48;
+  *(undefined4 *)((longlong)param_1 + 0x2c) = uStack_48._4_4_;
+  return param_1;
+}
+
+</code></pre></article></html>

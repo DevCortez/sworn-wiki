@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>HighestBlessingLevelTrackedStat · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>HighestBlessingLevelTrackedStat</h1><pre><code>
+/* HighestBlessingLevelTrackedStat__OnBlessingAdded | RVA 0xe4aac0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void HighestBlessingLevelTrackedStat__OnBlessingAdded
+               (undefined8 param_1,undefined8 param_2,undefined8 param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined8 auStackX_18 [2];
+  
+  auStackX_18[0] = param_3;
+  if (cRam00000001858d0c80 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855b4e50);
+    FUN_18063fc00(&amp;DAT_1855b4f50);
+    cRam00000001858d0c80 = &#x27;\x01&#x27;;
+  }
+  if ((char)auStackX_18[0] != &#x27;\0&#x27;) {
+    iVar1 = FUN_181ee09c0(auStackX_18,_DAT_1855b4f50);
+    iVar2 = FUN_180e57050(param_1,0);
+    if (iVar2 &lt; iVar1) {
+      uVar3 = FUN_181ee09c0(auStackX_18,_DAT_1855b4f50);
+      FUN_180e56c40(param_1,uVar3,0);
+    }
+    iVar1 = FUN_181ee09c0(auStackX_18,_DAT_1855b4f50);
+    iVar2 = FUN_180e56e70(param_1,0);
+    if (iVar2 &lt; iVar1) {
+      uVar3 = FUN_181ee09c0(auStackX_18,_DAT_1855b4f50);
+      FUN_180e56b20(param_1,uVar3,0);
+    }
+    iVar1 = FUN_181ee09c0(auStackX_18,_DAT_1855b4f50);
+    iVar2 = FUN_180e56d40(param_1,0);
+    if (iVar2 &lt; iVar1) {
+      uVar3 = FUN_181ee09c0(auStackX_18,_DAT_1855b4f50);
+      FUN_180e56990(param_1,uVar3,0);
+    }
+  }
+  return;
+}
+
+</code></pre></article></html>

@@ -1,0 +1,78 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>MosquitoLifestealTackleAbilityBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>MosquitoLifestealTackleAbilityBehaviour</h1><details><summary>Callees (1)</summary><ul><li>MosquitoLifestealTackleAbilityBehaviour__AfterDamage · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* MosquitoLifestealTackleAbilityBehaviour__AfterDamage | RVA 0xef46b0 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void MosquitoLifestealTackleAbilityBehaviour__AfterDamage
+               (longlong param_1,longlong param_2,undefined8 *param_3,float *param_4)
+
+{
+  longlong lVar1;
+  code *pcVar2;
+  char cVar3;
+  longlong lStack_68;
+  float fStack_60;
+  undefined8 uStack_58;
+  undefined8 uStack_50;
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined4 uStack_1c;
+  undefined4 uStack_18;
+  
+  if (cRam00000001858d11ec == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_18562d370);
+    cRam00000001858d11ec = &#x27;\x01&#x27;;
+  }
+  lStack_68 = *(longlong *)param_4;
+  uStack_48 = param_3[2];
+  uStack_40 = param_3[3];
+  fStack_60 = param_4[2];
+  uStack_58 = *param_3;
+  uStack_50 = param_3[1];
+  uStack_28 = *(undefined4 *)(param_3 + 6);
+  uStack_24 = *(undefined4 *)((longlong)param_3 + 0x34);
+  uStack_20 = *(undefined4 *)(param_3 + 7);
+  uStack_1c = *(undefined4 *)((longlong)param_3 + 0x3c);
+  uStack_18 = *(undefined4 *)(param_3 + 8);
+  uStack_38 = *(undefined4 *)(param_3 + 4);
+  uStack_34 = *(undefined4 *)((longlong)param_3 + 0x24);
+  uStack_30 = *(undefined4 *)(param_3 + 5);
+  uStack_2c = *(undefined4 *)((longlong)param_3 + 0x2c);
+  BasicCompanionAbility__InitializeBehaviour(param_1,param_2,&amp;uStack_58,&amp;lStack_68,0);
+  if (0.0 &lt; *param_4) {
+    if (*(int *)(_DAT_18562d370 + 0xe0) == 0) {
+      func_0x0001806052a0();
+    }
+    cVar3 = FUN_183fd4e90(param_2,0,0);
+    if (cVar3 != &#x27;\0&#x27;) {
+      if (param_2 == 0) {
+code_r0x000180ef480c:
+        FUN_18063fe80();
+        pcVar2 = (code *)swi(3);
+        (*pcVar2)();
+        return;
+      }
+      cVar3 = FUN_184291390(param_2);
+      if (cVar3 != &#x27;\0&#x27;) {
+        lVar1 = *(longlong *)(param_1 + 0x38);
+        lStack_68 = 0;
+        if (lVar1 == 0) goto code_r0x000180ef480c;
+        fStack_60 = 0.0;
+        lStack_68 = (ulonglong)(uint)(*(float *)(lVar1 + 0xbc) * *(float *)(param_1 + 0xf8)) &lt;&lt; 0x20
+        ;
+        FUN_180abfcb0(lVar1,&amp;lStack_68,0);
+        FUN_180f59b00(*(undefined8 *)(param_1 + 0x108),*(undefined8 *)(param_1 + 0x38),1,0);
+      }
+    }
+  }
+  return;
+}
+
+</code></pre></article></html>

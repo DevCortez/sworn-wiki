@@ -1,0 +1,195 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>CurseCrystalTrapEntityAbilityBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>CurseCrystalTrapEntityAbilityBehaviour</h1><details><summary>Callees (1)</summary><ul><li>CurseCrystalTrapEntityAbilityBehaviour__OnNotify · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* CurseCrystalTrapEntityAbilityBehaviour__OnPrepareAbility | RVA 0xa61a90 */
+
+/* WARNING: Possible PIC construction at 0x000180a61adc: Changing call to branch */
+/* WARNING: Removing unreachable block (ram,0x000180a61ae1) */
+/* WARNING: Removing unreachable block (ram,0x000180a61b15) */
+/* WARNING: Removing unreachable block (ram,0x000180a61af6) */
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+ulonglong CurseCrystalTrapEntityAbilityBehaviour__OnPrepareAbility(longlong param_1)
+
+{
+  ulonglong *puVar1;
+  ulonglong uVar2;
+  ulonglong uVar3;
+  uint uVar4;
+  bool bVar5;
+  
+  if (cRam00000001858ce7a3 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(0x185619798);
+    cRam00000001858ce7a3 = &#x27;\x01&#x27;;
+  }
+  uVar3 = FUN_1816abce0(*(undefined8 *)(param_1 + 0x28),uRam0000000185619798);
+  *(ulonglong *)(param_1 + 0x48) = uVar3;
+  if (_DAT_1858f6558 != 0) {
+    uVar4 = (uint)(param_1 + 0x48U &gt;&gt; 0xc);
+    puVar1 = (ulonglong *)((ulonglong)((uVar4 &amp; 0x1fffff) &gt;&gt; 6) * 8 + 0x18593ece0);
+    do {
+      uVar3 = *puVar1;
+      LOCK();
+      uVar2 = *puVar1;
+      bVar5 = uVar3 == uVar2;
+      if (bVar5) {
+        *puVar1 = uVar3 | 1L &lt;&lt; (uVar4 &amp; 0x3f);
+      }
+      else {
+        uVar3 = uVar2;
+      }
+      UNLOCK();
+    } while (!bVar5);
+  }
+  return uVar3;
+}
+
+
+/* CurseCrystalTrapEntityAbilityBehaviour__OnNotify | RVA 0xa61770 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void CurseCrystalTrapEntityAbilityBehaviour__OnNotify
+               (longlong param_1,undefined8 param_2,longlong *param_3,ulonglong param_4)
+
+{
+  undefined8 uVar1;
+  undefined4 uVar2;
+  code *pcVar3;
+  undefined8 uVar4;
+  char cVar5;
+  longlong lVar6;
+  undefined8 *puVar7;
+  longlong lVar8;
+  undefined8 uVar9;
+  ulonglong uStackX_20;
+  undefined8 uStack_78;
+  undefined4 uStack_70;
+  undefined8 uStack_68;
+  undefined8 uStack_60;
+  undefined8 uStack_58;
+  undefined8 uStack_50;
+  longlong alStack_48 [8];
+  
+  uStackX_20 = param_4;
+  if (cRam00000001858ce7a4 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855e2e00);
+    FUN_18063fc00(0x1855948b0);
+    FUN_18063fc00(0x185615b20);
+    FUN_18063fc00(&amp;DAT_1855b22e8);
+    FUN_18063fc00(&amp;DAT_1855d6bd0);
+    cRam00000001858ce7a4 = &#x27;\x01&#x27;;
+  }
+  uStackX_20 = uStackX_20 &amp; 0xffffffffffffff00;
+  if (param_3 != (longlong *)0x0) {
+    if ((*(byte *)(lRam00000001855e2e00 + 0x130) &lt;= *(byte *)(*param_3 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_3 + 200) + -8 +
+         (ulonglong)*(byte *)(lRam00000001855e2e00 + 0x130) * 8) == lRam00000001855e2e00)) {
+      if (*(longlong *)(param_1 + 0x28) != 0) {
+        cVar5 = func_0x00018121d280(*(longlong *)(param_1 + 0x28),0);
+        if (cVar5 == &#x27;\0&#x27;) {
+          return;
+        }
+        if (*(longlong *)(param_1 + 0x50) != 0) {
+          cVar5 = func_0x000180c3b180(*(longlong *)(param_1 + 0x50),0);
+          if (cVar5 == &#x27;\0&#x27;) {
+            return;
+          }
+          if (*(int *)(lRam0000000185615b20 + 0xe0) == 0) {
+            func_0x0001806052a0(lRam0000000185615b20);
+          }
+          uVar9 = **(undefined8 **)(lRam0000000185615b20 + 0xb8);
+          uVar4 = (*(undefined8 **)(lRam0000000185615b20 + 0xb8))[1];
+          if ((*(longlong *)(param_1 + 0x28) != 0) &amp;&amp;
+             (lVar6 = FUN_183fca160(*(longlong *)(param_1 + 0x28),0), lVar6 != 0)) {
+            puVar7 = (undefined8 *)FUN_183fe5ad0(&amp;uStack_78,lVar6,0);
+            uVar1 = *puVar7;
+            uVar2 = *(undefined4 *)(puVar7 + 1);
+            lVar6 = func_0x00018063f0e0(_DAT_1855d6bd0,1);
+            if ((*(longlong *)(param_1 + 0x28) != 0) &amp;&amp;
+               ((lVar8 = FUN_183fca160(*(longlong *)(param_1 + 0x28),0), lVar8 != 0 &amp;&amp;
+                (puVar7 = (undefined8 *)FUN_183fe5ad0(&amp;uStack_78,lVar8,0), lVar6 != 0)))) {
+              if (*(int *)(lVar6 + 0x18) == 0) {
+                FUN_18063fe70();
+                pcVar3 = (code *)swi(3);
+                (*pcVar3)();
+                return;
+              }
+              *(undefined8 *)(lVar6 + 0x20) = *puVar7;
+              *(undefined4 *)(lVar6 + 0x28) = *(undefined4 *)(puVar7 + 1);
+              if (*(int *)(_DAT_1855b22e8 + 0xe0) == 0) {
+                func_0x0001806052a0();
+              }
+              uStack_78 = uVar1;
+              uStack_70 = uVar2;
+              uStack_68 = uVar9;
+              uStack_60 = uVar4;
+              uVar9 = FUN_180f54cb0(&amp;uStack_68,1,&amp;uStack_78,lVar6,_UNK_18436da4c,_UNK_18436e8dc,0,
+                                    _UNK_18436e8e0,0);
+              uVar9 = FUN_1815ed670(uVar9,uRam00000001855948b0);
+              *(undefined8 *)(param_1 + 0x58) = uVar9;
+              func_0x00018063f060(param_1 + 0x58,uVar9);
+              if (cRam00000001858ce7a5 == &#x27;\0&#x27;) {
+                FUN_18063fc00(0x185614138);
+                cRam00000001858ce7a5 = &#x27;\x01&#x27;;
+              }
+              uStack_58 = 0;
+              uStack_50 = 0;
+              alStack_48[0] = 0;
+              alStack_48[1] = 0;
+              alStack_48[2] = 0;
+              alStack_48[3] = 0;
+              func_0x00018063f060(&amp;uStack_50,0);
+              alStack_48[0] = param_1;
+              func_0x00018063f060(alStack_48,param_1);
+              uStack_58 = CONCAT44(uStack_58._4_4_,0xffffffff);
+              FUN_18156c8f0(&amp;uStack_50,&amp;uStack_58,uRam0000000185614138);
+              uStackX_20 = uStackX_20 &amp; 0xffffffffffffff00;
+              BasicCompanionAbility__InitializeBehaviour(&amp;uStackX_20,0);
+              return;
+            }
+          }
+        }
+      }
+      FUN_18063fe80();
+      pcVar3 = (code *)swi(3);
+      (*pcVar3)();
+      return;
+    }
+  }
+  return;
+}
+
+
+/* CurseCrystalTrapEntityAbilityBehaviour__RunMortars | RVA 0xa61b20 */
+
+ulonglong CurseCrystalTrapEntityAbilityBehaviour__RunMortars(undefined8 param_1)
+
+{
+  ulonglong uVar1;
+  undefined8 uStack_38;
+  undefined8 uStack_30;
+  undefined8 uStack_28;
+  undefined8 uStack_20;
+  undefined8 uStack_18;
+  undefined8 uStack_10;
+  
+  if (cRam00000001858ce7a5 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185614138);
+    cRam00000001858ce7a5 = &#x27;\x01&#x27;;
+  }
+  uStack_38 = 0;
+  uStack_30 = 0;
+  uStack_28 = 0;
+  uStack_20 = 0;
+  uStack_18 = 0;
+  uStack_10 = 0;
+  func_0x00018063f060(&amp;uStack_30,0);
+  uStack_28 = param_1;
+  func_0x00018063f060(&amp;uStack_28,param_1);
+  uStack_38 = CONCAT44(uStack_38._4_4_,0xffffffff);
+  uVar1 = FUN_18156c8f0(&amp;uStack_30,&amp;uStack_38,uRam0000000185614138);
+  return uVar1 &amp; 0xffffffffffffff00;
+}
+
+</code></pre></article></html>

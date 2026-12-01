@@ -1,0 +1,185 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>MultiProjectileMobAbilityBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>MultiProjectileMobAbilityBehaviour</h1><details><summary>Callees (3)</summary><ul><li>MultiProjectileMobAbilityBehaviour__OnNotify · <a href="ArcaneBladeSecondaryAbilityBehaviour.c.html">ArcaneBladeSecondaryAbilityBehaviour__OnAbilityStart</a> (0.5)</li><li>MultiProjectileMobAbilityBehaviour__OnNotify · <a href="BasicMobAbilityBehaviour.c.html">BasicMobAbilityBehaviour__OnNotify</a> (0.5)</li><li>MultiProjectileMobAbilityBehaviour__SpawnManager · <a href="ArcaneBladeSecondaryAbilityBehaviour.c.html">ArcaneBladeSecondaryAbilityBehaviour__OnAbilityStart</a> (0.5)</li></ul></details><pre><code>
+/* MultiProjectileMobAbilityBehaviour__OnNotify | RVA 0x1146750 */
+
+void MultiProjectileMobAbilityBehaviour__OnNotify
+               (longlong param_1,undefined8 *param_2,longlong *param_3,undefined8 param_4)
+
+{
+  undefined2 uVar1;
+  undefined4 uVar2;
+  code *pcVar3;
+  char cVar4;
+  longlong lVar5;
+  undefined8 uVar6;
+  longlong lVar7;
+  longlong lVar8;
+  undefined8 *puVar9;
+  ulonglong in_stack_ffffffffffffff98;
+  undefined8 uStack_58;
+  undefined8 uStack_50;
+  undefined8 uStack_48;
+  undefined8 uStack_40;
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  
+  if (cRam00000001858d27ad == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855e2e00);
+    FUN_18063fc00(0x1855de9c8);
+    cRam00000001858d27ad = &#x27;\x01&#x27;;
+  }
+  if (param_3 != (longlong *)0x0) {
+    if ((*(byte *)(lRam00000001855de9c8 + 0x130) &lt;= *(byte *)(*param_3 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_3 + 200) + -8 +
+         (ulonglong)*(byte *)(lRam00000001855de9c8 + 0x130) * 8) == lRam00000001855de9c8)) {
+      if (*(longlong *)(param_1 + 0x28) == 0) goto code_r0x0001811469e7;
+      cVar4 = func_0x00018121d280(*(longlong *)(param_1 + 0x28),0);
+      if (cVar4 == &#x27;\0&#x27;) {
+        return;
+      }
+      if (cRam00000001858d27ae == &#x27;\0&#x27;) {
+        FUN_18063fc00(0x185593060);
+        FUN_18063fc00(0x1855950e0);
+        cRam00000001858d27ae = &#x27;\x01&#x27;;
+      }
+      if (*(longlong *)(param_1 + 0x28) == 0) goto code_r0x0001811469e7;
+      uStack_48 = 0;
+      uStack_40 = 0;
+      uStack_38 = 0;
+      uStack_58 = 0;
+      uStack_50 = 0;
+      lVar5 = FUN_184290f50(*(longlong *)(param_1 + 0x28),*(undefined8 *)(param_1 + 0xf8),&amp;uStack_58
+                            ,&amp;uStack_48,in_stack_ffffffffffffff98 &amp; 0xffffffffffff0000,0);
+      if (lVar5 == 0) goto code_r0x0001811469e7;
+      uVar6 = FUN_181581f40(lVar5,uRam0000000185593060);
+      *(undefined8 *)(param_1 + 0x110) = uVar6;
+      func_0x00018063f060(param_1 + 0x110,uVar6);
+      lVar5 = *(longlong *)(param_1 + 0x110);
+      if (*(longlong *)(param_1 + 0x28) == 0) goto code_r0x0001811469e7;
+      uVar1 = *(undefined2 *)(*(longlong *)(param_1 + 0x28) + 0x50);
+      lVar7 = func_0x00018063fe30(uRam00000001855950e0);
+      ArcaneBladeSecondaryAbilityBehaviour__OnAbilityStart(lVar7,0);
+      if ((*(longlong *)(param_1 + 0x28) == 0) ||
+         (lVar8 = FUN_183fca160(*(longlong *)(param_1 + 0x28),0), lVar8 == 0))
+      goto code_r0x0001811469e7;
+      puVar9 = (undefined8 *)FUN_183fe54f0(&amp;uStack_58,lVar8,0);
+      uVar2 = *(undefined4 *)(puVar9 + 1);
+      if (lVar7 == 0) goto code_r0x0001811469e7;
+      *(undefined8 *)(lVar7 + 0x10) = *puVar9;
+      *(undefined4 *)(lVar7 + 0x18) = uVar2;
+      if (lVar5 == 0) goto code_r0x0001811469e7;
+      uStack_48 = *(undefined8 *)(param_1 + 0xd8);
+      uStack_40 = *(undefined8 *)(param_1 + 0xe0);
+      uStack_38 = *(undefined4 *)(param_1 + 0xe8);
+      uStack_34 = *(undefined4 *)(param_1 + 0xec);
+      uStack_30 = *(undefined4 *)(param_1 + 0xf0);
+      uStack_2c = *(undefined4 *)(param_1 + 0xf4);
+      FUN_18091d6b0(lVar5,uVar1,lVar7,&amp;uStack_48,0);
+    }
+    if ((*(byte *)(lRam00000001855e2e00 + 0x130) &lt;= *(byte *)(*param_3 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_3 + 200) + -8 +
+         (ulonglong)*(byte *)(lRam00000001855e2e00 + 0x130) * 8) == lRam00000001855e2e00)) {
+      if (*(longlong *)(param_1 + 0x28) != 0) {
+        cVar4 = func_0x00018121d280(*(longlong *)(param_1 + 0x28),0);
+        if (cVar4 == &#x27;\0&#x27;) {
+          return;
+        }
+        if (*(longlong *)(param_1 + 0x110) != 0) {
+          FUN_18091ee10(*(longlong *)(param_1 + 0x110),0);
+          goto code_r0x0001811469a0;
+        }
+      }
+code_r0x0001811469e7:
+      FUN_18063fe80();
+      pcVar3 = (code *)swi(3);
+      (*pcVar3)();
+      return;
+    }
+  }
+code_r0x0001811469a0:
+  uStack_58 = *param_2;
+  uStack_50 = param_2[1];
+  BasicMobAbilityBehaviour__OnNotify(param_1,&amp;uStack_58,param_3,param_4,0);
+  return;
+}
+
+
+/* MultiProjectileMobAbilityBehaviour__SpawnManager | RVA 0x11469f0 */
+
+void MultiProjectileMobAbilityBehaviour__SpawnManager(longlong param_1)
+
+{
+  undefined2 uVar1;
+  undefined4 uVar2;
+  code *pcVar3;
+  longlong lVar4;
+  undefined8 uVar5;
+  longlong lVar6;
+  longlong lVar7;
+  undefined8 *puVar8;
+  ulonglong in_stack_ffffffffffffffb8;
+  undefined8 uStack_38;
+  undefined8 uStack_30;
+  undefined8 uStack_28;
+  undefined8 uStack_20;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  
+  if (cRam00000001858d27ae == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x185593060);
+    FUN_18063fc00(0x1855950e0);
+    cRam00000001858d27ae = &#x27;\x01&#x27;;
+  }
+  if (*(longlong *)(param_1 + 0x28) != 0) {
+    uStack_28 = 0;
+    uStack_20 = 0;
+    uStack_18 = 0;
+    uStack_38 = 0;
+    uStack_30 = 0;
+    lVar4 = FUN_184290f50(*(longlong *)(param_1 + 0x28),*(undefined8 *)(param_1 + 0xf8),&amp;uStack_38,
+                          &amp;uStack_28,in_stack_ffffffffffffffb8 &amp; 0xffffffffffff0000,0);
+    if (lVar4 != 0) {
+      uVar5 = FUN_181581f40(lVar4,uRam0000000185593060);
+      *(undefined8 *)(param_1 + 0x110) = uVar5;
+      func_0x00018063f060(param_1 + 0x110,uVar5);
+      lVar4 = *(longlong *)(param_1 + 0x110);
+      if (*(longlong *)(param_1 + 0x28) != 0) {
+        uVar1 = *(undefined2 *)(*(longlong *)(param_1 + 0x28) + 0x50);
+        lVar6 = func_0x00018063fe30(uRam00000001855950e0);
+        ArcaneBladeSecondaryAbilityBehaviour__OnAbilityStart(lVar6,0);
+        if (*(longlong *)(param_1 + 0x28) != 0) {
+          lVar7 = FUN_183fca160(*(longlong *)(param_1 + 0x28),0);
+          if (lVar7 != 0) {
+            puVar8 = (undefined8 *)FUN_183fe54f0(&amp;uStack_38,lVar7,0);
+            uVar2 = *(undefined4 *)(puVar8 + 1);
+            if (lVar6 != 0) {
+              *(undefined8 *)(lVar6 + 0x10) = *puVar8;
+              *(undefined4 *)(lVar6 + 0x18) = uVar2;
+              if (lVar4 != 0) {
+                uStack_28 = *(undefined8 *)(param_1 + 0xd8);
+                uStack_20 = *(undefined8 *)(param_1 + 0xe0);
+                uStack_18 = *(undefined4 *)(param_1 + 0xe8);
+                uStack_14 = *(undefined4 *)(param_1 + 0xec);
+                uStack_10 = *(undefined4 *)(param_1 + 0xf0);
+                uStack_c = *(undefined4 *)(param_1 + 0xf4);
+                FUN_18091d6b0(lVar4,uVar1,lVar6,&amp;uStack_28,0);
+                return;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  FUN_18063fe80();
+  pcVar3 = (code *)swi(3);
+  (*pcVar3)();
+  return;
+}
+
+</code></pre></article></html>

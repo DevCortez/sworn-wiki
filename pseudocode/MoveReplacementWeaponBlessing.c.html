@@ -1,0 +1,108 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>MoveReplacementWeaponBlessing · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>MoveReplacementWeaponBlessing</h1><details><summary>Callees (4)</summary><ul><li>MoveReplacementWeaponBlessing__OnAdd · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>MoveReplacementWeaponBlessing__OnAdd · <a href="PlayerWeapon.c.html">PlayerWeapon__ApplyLoadout</a> (0.5)</li><li>MoveReplacementWeaponBlessing__OnRemove · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>MoveReplacementWeaponBlessing__OnRemove · <a href="PlayerWeapon.c.html">PlayerWeapon__ApplyLoadout</a> (0.5)</li></ul></details><pre><code>
+/* MoveReplacementWeaponBlessing__OnRemove | RVA 0xaa8d90 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void MoveReplacementWeaponBlessing__OnRemove
+               (undefined8 param_1,undefined1 param_2,undefined8 param_3)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  char cVar3;
+  longlong lVar4;
+  
+  if (cRam00000001858cea07 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855d3008);
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(&amp;DAT_18562d370);
+    cRam00000001858cea07 = &#x27;\x01&#x27;;
+  }
+  BasicCompanionAbility__InitializeBehaviour(param_1,param_2,param_3,0);
+  lVar4 = FUN_1816abce0(param_3,_DAT_185618898);
+  if (lVar4 == 0) {
+code_r0x000180aa8ec4:
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    (*pcVar1)();
+    return;
+  }
+  lVar4 = FUN_180b41790(lVar4,param_2,0);
+  if (lVar4 != 0) {
+    uVar2 = FUN_180b4df60(lVar4,0);
+    if (*(int *)(_DAT_18562d370 + 0xe0) == 0) {
+      func_0x0001806052a0();
+    }
+    cVar3 = FUN_183fd4e90(uVar2,0,0);
+    if (cVar3 != &#x27;\0&#x27;) {
+      lVar4 = FUN_1816abce0(param_3,_DAT_185618898);
+      if ((((lVar4 != 0) &amp;&amp; (lVar4 = FUN_180b41790(lVar4,param_2,0), lVar4 != 0)) &amp;&amp;
+          (lVar4 = FUN_180b4df60(lVar4,0), lVar4 != 0)) &amp;&amp;
+         (lVar4 = FUN_1815fb3d0(lVar4,uRam00000001855d3008), lVar4 != 0)) {
+        cVar3 = FUN_184291390(lVar4,0);
+        if (cVar3 == &#x27;\0&#x27;) {
+          return;
+        }
+        PlayerWeapon__ApplyLoadout(lVar4,0);
+        return;
+      }
+      goto code_r0x000180aa8ec4;
+    }
+  }
+  return;
+}
+
+
+/* MoveReplacementWeaponBlessing__OnAdd | RVA 0xaa8c50 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+void MoveReplacementWeaponBlessing__OnAdd(undefined8 param_1,undefined1 param_2,undefined8 param_3)
+
+{
+  code *pcVar1;
+  undefined8 uVar2;
+  char cVar3;
+  longlong lVar4;
+  
+  if (cRam00000001858cea08 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855d3008);
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(&amp;DAT_18562d370);
+    cRam00000001858cea08 = &#x27;\x01&#x27;;
+  }
+  BasicCompanionAbility__InitializeBehaviour(param_1,param_2,param_3,0);
+  lVar4 = FUN_1816abce0(param_3,_DAT_185618898);
+  if (lVar4 == 0) {
+code_r0x000180aa8d84:
+    FUN_18063fe80();
+    pcVar1 = (code *)swi(3);
+    (*pcVar1)();
+    return;
+  }
+  lVar4 = FUN_180b41790(lVar4,param_2,0);
+  if (lVar4 != 0) {
+    uVar2 = FUN_180b4df60(lVar4,0);
+    if (*(int *)(_DAT_18562d370 + 0xe0) == 0) {
+      func_0x0001806052a0();
+    }
+    cVar3 = FUN_183fd4e90(uVar2,0,0);
+    if (cVar3 != &#x27;\0&#x27;) {
+      lVar4 = FUN_1816abce0(param_3,_DAT_185618898);
+      if ((((lVar4 != 0) &amp;&amp; (lVar4 = FUN_180b41790(lVar4,param_2,0), lVar4 != 0)) &amp;&amp;
+          (lVar4 = FUN_180b4df60(lVar4,0), lVar4 != 0)) &amp;&amp;
+         (lVar4 = FUN_1815fb3d0(lVar4,uRam00000001855d3008), lVar4 != 0)) {
+        cVar3 = FUN_184291390(lVar4,0);
+        if (cVar3 == &#x27;\0&#x27;) {
+          return;
+        }
+        PlayerWeapon__ApplyLoadout(lVar4,0);
+        return;
+      }
+      goto code_r0x000180aa8d84;
+    }
+  }
+  return;
+}
+
+</code></pre></article></html>

@@ -1,0 +1,86 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>CharacterBlessing · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>CharacterBlessing</h1><details><summary>Callers (4)</summary><ul><li>CharacterBlessing__IsValid · <a href="HuntersHornShopBlessing.c.html">HuntersHornShopBlessing__IsValid</a> (0.5)</li><li>CharacterBlessing__IsValid · <a href="PlusUltimateDamage.c.html">PlusUltimateDamage__IsValid</a> (0.5)</li><li>CharacterBlessing__IsValid · <a href="PlusUltimateDamage2.c.html">PlusUltimateDamage2__IsValid</a> (0.5)</li><li>CharacterBlessing__IsValid · <a href="PlusUltimateMinusDamageResist.c.html">PlusUltimateMinusDamageResist__IsValid</a> (0.5)</li></ul></details><details><summary>Callees (2)</summary><ul><li>CharacterBlessing__IsValid · <a href="Blessing.c.html">Blessing__IsValid</a> (0.5)</li><li>CharacterBlessing__IsValid · <a href="BlessingManager.c.html">BlessingManager__HasBlessing</a> (0.5)</li></ul></details><pre><code>
+/* CharacterBlessing__IsValid | RVA 0xa01480 */
+
+ulonglong CharacterBlessing__IsValid
+                    (longlong param_1,undefined1 param_2,longlong param_3,undefined8 param_4,
+                    undefined8 param_5,undefined1 param_6)
+
+{
+  code *pcVar1;
+  char cVar2;
+  uint uVar3;
+  longlong lVar4;
+  undefined8 uVar5;
+  ulonglong uVar6;
+  uint uVar7;
+  longlong lVar8;
+  longlong *plVar9;
+  
+  lVar4 = *(longlong *)(param_1 + 0x48);
+  uVar7 = 0;
+  if (lVar4 != 0) {
+    lVar8 = 0x20;
+    for (; (int)uVar7 &lt; *(int *)(lVar4 + 0x18); uVar7 = uVar7 + 1) {
+      lVar4 = *(longlong *)(param_1 + 0x48);
+      if (lVar4 == 0) goto code_r0x000180a0164b;
+      if (*(uint *)(lVar4 + 0x18) &lt;= uVar7) goto code_r0x000180a01651;
+      if ((*(longlong *)(lVar8 + lVar4) == 0) ||
+         (uVar5 = func_0x00018319dae0(*(longlong *)(lVar8 + lVar4),0), param_3 == 0))
+      goto code_r0x000180a0164b;
+      cVar2 = BlessingManager__HasBlessing(param_3,param_2,uVar5,0);
+      if (cVar2 != &#x27;\0&#x27;) break;
+      if (*(longlong *)(param_1 + 0x48) == 0) goto code_r0x000180a0164b;
+      uVar3 = *(int *)(*(longlong *)(param_1 + 0x48) + 0x18) - 1;
+      uVar6 = (ulonglong)uVar3;
+      if (uVar7 == uVar3) goto code_r0x000180a015f5;
+      lVar4 = *(longlong *)(param_1 + 0x48);
+      lVar8 = lVar8 + 8;
+    }
+    lVar4 = *(longlong *)(param_1 + 0x50);
+    uVar7 = 0;
+    if (lVar4 != 0) {
+      plVar9 = (longlong *)(lVar4 + 0x20);
+      for (; (int)uVar7 &lt; *(int *)(lVar4 + 0x18); uVar7 = uVar7 + 1) {
+        if (*(uint *)(lVar4 + 0x18) &lt;= uVar7) goto code_r0x000180a01651;
+        if ((*plVar9 == 0) || (uVar5 = func_0x00018319dae0(*plVar9,0), param_3 == 0))
+        goto code_r0x000180a0164b;
+        uVar6 = BlessingManager__HasBlessing(param_3,param_2,uVar5,0);
+        if ((char)uVar6 == &#x27;\0&#x27;) goto code_r0x000180a015f5;
+        plVar9 = plVar9 + 1;
+      }
+      lVar4 = *(longlong *)(param_1 + 0x58);
+      uVar7 = 0;
+      if (lVar4 != 0) {
+        plVar9 = (longlong *)(lVar4 + 0x20);
+        do {
+          if (*(int *)(lVar4 + 0x18) &lt;= (int)uVar7) {
+            uVar6 = Blessing__IsValid(param_1,param_2,param_3,param_4,param_5,param_6,0);
+            return uVar6;
+          }
+          if (*(uint *)(lVar4 + 0x18) &lt;= uVar7) {
+code_r0x000180a01651:
+            FUN_18063fe70();
+            pcVar1 = (code *)swi(3);
+            uVar6 = (*pcVar1)();
+            return uVar6;
+          }
+          if ((*plVar9 == 0) || (uVar5 = func_0x00018319dae0(*plVar9,0), param_3 == 0)) break;
+          uVar6 = BlessingManager__HasBlessing(param_3,param_2,uVar5,0);
+          if ((char)uVar6 != &#x27;\0&#x27;) {
+code_r0x000180a015f5:
+            return uVar6 &amp; 0xffffffffffffff00;
+          }
+          uVar7 = uVar7 + 1;
+          plVar9 = plVar9 + 1;
+        } while( true );
+      }
+    }
+  }
+code_r0x000180a0164b:
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  uVar6 = (*pcVar1)();
+  return uVar6;
+}
+
+</code></pre></article></html>

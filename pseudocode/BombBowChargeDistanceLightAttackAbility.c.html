@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>BombBowChargeDistanceLightAttackAbility · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>BombBowChargeDistanceLightAttackAbility</h1><details><summary>Callees (1)</summary><ul><li>BombBowChargeDistanceLightAttackAbility__InitializeBehaviour · <a href="BranchingPlayerAbility.c.html">BranchingPlayerAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+/* BombBowChargeDistanceLightAttackAbility__CreateBehaviour | RVA 0x984800 */
+
+undefined8 BombBowChargeDistanceLightAttackAbility__CreateBehaviour(void)
+
+{
+  undefined8 uVar1;
+  
+  if (cRam00000001858cdf55 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855b42f0);
+    cRam00000001858cdf55 = &#x27;\x01&#x27;;
+  }
+  uVar1 = func_0x00018063fe30(uRam00000001855b42f0);
+  func_0x00018081e210(uVar1,0);
+  return uVar1;
+}
+
+
+/* BombBowChargeDistanceLightAttackAbility__InitializeBehaviour | RVA 0x984850 */
+
+void BombBowChargeDistanceLightAttackAbility__InitializeBehaviour
+               (longlong param_1,longlong *param_2)
+
+{
+  if (cRam00000001858cdf56 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855b42f0);
+    cRam00000001858cdf56 = &#x27;\x01&#x27;;
+  }
+  BranchingPlayerAbility__InitializeBehaviour(param_1,param_2,0);
+  if (param_2 != (longlong *)0x0) {
+    if ((*(byte *)(lRam00000001855b42f0 + 0x130) &lt;= *(byte *)(*param_2 + 0x130)) &amp;&amp;
+       (*(longlong *)
+         (*(longlong *)(*param_2 + 200) + -8 +
+         (ulonglong)*(byte *)(lRam00000001855b42f0 + 0x130) * 8) == lRam00000001855b42f0)) {
+      *(undefined4 *)(param_2 + 0x21) = *(undefined4 *)(param_1 + 0x80);
+      *(undefined4 *)((longlong)param_2 + 0x10c) = *(undefined4 *)(param_1 + 0x84);
+      *(undefined4 *)(param_2 + 0x22) = *(undefined4 *)(param_1 + 0x88);
+      *(undefined4 *)((longlong)param_2 + 0x114) = *(undefined4 *)(param_1 + 0x8c);
+      *(undefined4 *)(param_2 + 0x23) = *(undefined4 *)(param_1 + 0x90);
+      *(undefined4 *)((longlong)param_2 + 0x11c) = *(undefined4 *)(param_1 + 0x94);
+      *(undefined4 *)(param_2 + 0x24) = *(undefined4 *)(param_1 + 0x98);
+      *(undefined4 *)((longlong)param_2 + 0x124) = *(undefined4 *)(param_1 + 0x9c);
+      *(undefined4 *)(param_2 + 0x25) = *(undefined4 *)(param_1 + 0xa0);
+      *(undefined4 *)((longlong)param_2 + 300) = *(undefined4 *)(param_1 + 0xa4);
+    }
+  }
+  return;
+}
+
+</code></pre></article></html>

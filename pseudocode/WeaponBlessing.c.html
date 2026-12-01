@@ -1,0 +1,119 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>WeaponBlessing · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>WeaponBlessing</h1><details><summary>Callees (4)</summary><ul><li>WeaponBlessing__IsValid · <a href="Blessing.c.html">Blessing__IsValid</a> (0.5)</li><li>WeaponBlessing__IsValid · <a href="BlessingManager.c.html">BlessingManager__HasBlessing</a> (0.5)</li><li>WeaponBlessing__IsValid · <a href="MetaUpgradeManager.c.html">MetaUpgradeManager__HasMetaUpgrade</a> (0.5)</li><li>WeaponBlessing__IsValid · <a href="TomeHeavyDamageRampingStatusBehavior.c.html">TomeHeavyDamageRampingStatusBehavior__get_Charges</a> (0.5)</li></ul></details><pre><code>
+/* WeaponBlessing__IsValid | RVA 0xab0250 */
+
+/* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
+
+ulonglong WeaponBlessing__IsValid
+                    (longlong param_1,undefined1 param_2,longlong param_3,undefined8 param_4,
+                    undefined8 param_5,undefined1 param_6)
+
+{
+  code *pcVar1;
+  char cVar2;
+  uint uVar3;
+  longlong lVar4;
+  ulonglong uVar5;
+  undefined8 uVar6;
+  uint uVar7;
+  longlong lVar8;
+  longlong lVar9;
+  longlong *plVar10;
+  
+  if (cRam00000001858cea41 == &#x27;\0&#x27;) {
+    FUN_18063fc00(&amp;DAT_185618898);
+    FUN_18063fc00(&amp;DAT_18561b298);
+    cRam00000001858cea41 = &#x27;\x01&#x27;;
+  }
+  lVar4 = FUN_1816abce0(param_3,_DAT_185618898);
+  if ((lVar4 != 0) &amp;&amp; (lVar4 = FUN_180b41790(lVar4,param_2,0), lVar4 != 0)) {
+    uVar5 = TomeHeavyDamageRampingStatusBehavior__get_Charges(lVar4,0);
+    if ((int)uVar5 != *(int *)(param_1 + 0x48)) {
+code_r0x000180ab0527:
+      return uVar5 &amp; 0xffffffffffffff00;
+    }
+    lVar4 = *(longlong *)(param_1 + 0x50);
+    uVar7 = 0;
+    if (lVar4 != 0) {
+      lVar8 = 0x20;
+      lVar9 = 0x20;
+      for (; (int)uVar7 &lt; *(int *)(lVar4 + 0x18); uVar7 = uVar7 + 1) {
+        lVar4 = *(longlong *)(param_1 + 0x50);
+        if (lVar4 == 0) goto code_r0x000180ab052b;
+        if (*(uint *)(lVar4 + 0x18) &lt;= uVar7) goto code_r0x000180ab0531;
+        if ((*(longlong *)(lVar9 + lVar4) == 0) ||
+           (uVar6 = func_0x00018319dae0(*(longlong *)(lVar9 + lVar4),0), param_3 == 0))
+        goto code_r0x000180ab052b;
+        cVar2 = BlessingManager__HasBlessing(param_3,param_2,uVar6,0);
+        if (cVar2 != &#x27;\0&#x27;) break;
+        if (*(longlong *)(param_1 + 0x50) == 0) goto code_r0x000180ab052b;
+        uVar3 = *(int *)(*(longlong *)(param_1 + 0x50) + 0x18) - 1;
+        uVar5 = (ulonglong)uVar3;
+        if (uVar7 == uVar3) goto code_r0x000180ab0527;
+        lVar4 = *(longlong *)(param_1 + 0x50);
+        lVar9 = lVar9 + 8;
+      }
+      lVar4 = *(longlong *)(param_1 + 0x58);
+      uVar7 = 0;
+      if (lVar4 != 0) {
+        plVar10 = (longlong *)(lVar4 + 0x20);
+        for (; (int)uVar7 &lt; *(int *)(lVar4 + 0x18); uVar7 = uVar7 + 1) {
+          if (*(uint *)(lVar4 + 0x18) &lt;= uVar7) goto code_r0x000180ab0531;
+          if ((*plVar10 == 0) || (uVar6 = func_0x00018319dae0(*plVar10,0), param_3 == 0))
+          goto code_r0x000180ab052b;
+          uVar5 = BlessingManager__HasBlessing(param_3,param_2,uVar6);
+          if ((char)uVar5 == &#x27;\0&#x27;) goto code_r0x000180ab0527;
+          plVar10 = plVar10 + 1;
+        }
+        lVar4 = *(longlong *)(param_1 + 0x60);
+        uVar7 = 0;
+        if (lVar4 != 0) {
+          plVar10 = (longlong *)(lVar4 + 0x20);
+          for (; (int)uVar7 &lt; *(int *)(lVar4 + 0x18); uVar7 = uVar7 + 1) {
+            if (*(uint *)(lVar4 + 0x18) &lt;= uVar7) goto code_r0x000180ab0531;
+            if ((*plVar10 == 0) || (uVar6 = func_0x00018319dae0(*plVar10,0), param_3 == 0))
+            goto code_r0x000180ab052b;
+            uVar5 = BlessingManager__HasBlessing(param_3,param_2,uVar6);
+            if ((char)uVar5 != &#x27;\0&#x27;) goto code_r0x000180ab0527;
+            plVar10 = plVar10 + 1;
+          }
+          lVar9 = FUN_1816abce0(param_3);
+          lVar4 = *(longlong *)(param_1 + 0x68);
+          uVar7 = 0;
+          if (lVar4 != 0) {
+            for (; (int)uVar7 &lt; *(int *)(lVar4 + 0x18); uVar7 = uVar7 + 1) {
+              lVar4 = *(longlong *)(param_1 + 0x68);
+              if (lVar4 == 0) goto code_r0x000180ab052b;
+              if (*(uint *)(lVar4 + 0x18) &lt;= uVar7) {
+code_r0x000180ab0531:
+                FUN_18063fe70();
+                pcVar1 = (code *)swi(3);
+                uVar5 = (*pcVar1)();
+                return uVar5;
+              }
+              if ((*(longlong *)(lVar4 + lVar8) == 0) ||
+                 (uVar6 = func_0x00018319dae0(*(longlong *)(lVar4 + lVar8),0), lVar9 == 0))
+              goto code_r0x000180ab052b;
+              cVar2 = MetaUpgradeManager__HasMetaUpgrade(lVar9,param_2,uVar6,0);
+              if (cVar2 != &#x27;\0&#x27;) break;
+              if (*(longlong *)(param_1 + 0x68) == 0) goto code_r0x000180ab052b;
+              uVar3 = *(int *)(*(longlong *)(param_1 + 0x68) + 0x18) - 1;
+              uVar5 = (ulonglong)uVar3;
+              if (uVar7 == uVar3) goto code_r0x000180ab0527;
+              lVar4 = *(longlong *)(param_1 + 0x68);
+              lVar8 = lVar8 + 8;
+            }
+            uVar5 = Blessing__IsValid(param_1,param_2,param_3,param_4,param_5,param_6,0);
+            return uVar5;
+          }
+        }
+      }
+    }
+  }
+code_r0x000180ab052b:
+  FUN_18063fe80();
+  pcVar1 = (code *)swi(3);
+  uVar5 = (*pcVar1)();
+  return uVar5;
+}
+
+</code></pre></article></html>

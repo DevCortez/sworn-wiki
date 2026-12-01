@@ -1,0 +1,218 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>HiltOfTheSwordMasterWeaponStatus · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>HiltOfTheSwordMasterWeaponStatus</h1><details><summary>Callers (3)</summary><ul><li>HiltOfTheSwordMasterWeaponStatus__Initialize · <a href="HiltOfTheSwordMasterWeaponUpgrade.c.html">HiltOfTheSwordMasterWeaponUpgrade__OnWeaponMetaUpgradeActivated</a> (0.5)</li><li>HiltOfTheSwordMasterWeaponStatus__SyncInitialize · <a href="HiltOfTheSwordMasterWeaponStatus.c.html">HiltOfTheSwordMasterWeaponStatus__HandleRpc</a> (0.85)</li><li>HiltOfTheSwordMasterWeaponStatus__SyncInitialize · <a href="HiltOfTheSwordMasterWeaponStatus.c.html">HiltOfTheSwordMasterWeaponStatus__SyncInitialize_INVOKE</a> (0.85)</li></ul></details><details><summary>Callees (2)</summary><ul><li>HiltOfTheSwordMasterWeaponStatus__HandleRpc · <a href="HiltOfTheSwordMasterWeaponStatus.c.html">HiltOfTheSwordMasterWeaponStatus__SyncInitialize</a> (0.85)</li><li>HiltOfTheSwordMasterWeaponStatus__SyncInitialize_INVOKE · <a href="HiltOfTheSwordMasterWeaponStatus.c.html">HiltOfTheSwordMasterWeaponStatus__SyncInitialize</a> (0.85)</li></ul></details><pre><code>
+/* HiltOfTheSwordMasterWeaponStatus__set_Value | RVA 0xcada00 */
+
+void HiltOfTheSwordMasterWeaponStatus__set_Value(longlong param_1,undefined4 param_2)
+
+{
+  *(undefined4 *)(param_1 + 0x28) = param_2;
+  return;
+}
+
+
+/* HiltOfTheSwordMasterWeaponStatus__Initialize | RVA 0xd8a790 */
+
+void HiltOfTheSwordMasterWeaponStatus__Initialize(longlong param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  bool bVar2;
+  undefined8 auStackX_8 [4];
+  undefined8 uStack_68;
+  undefined8 uStack_60;
+  undefined8 uStack_58;
+  undefined8 uStack_38;
+  
+  bVar2 = cRam00000001858d0479 == &#x27;\0&#x27;;
+  *(undefined4 *)(param_1 + 0x28) = param_2;
+  uStack_38 = 0;
+  if (bVar2) {
+    FUN_18063fc00(0x1855f9730);
+    cRam00000001858d0479 = &#x27;\x01&#x27;;
+  }
+  auStackX_8[0] = 0;
+  FUN_181703a70(auStackX_8,param_2,uRam00000001855f9730);
+  uStack_58 = uStack_38;
+  uStack_68 = 0;
+  uStack_60 = 0;
+  iVar1 = func_0x000180710b30(param_1,0);
+  FUN_180d32440(param_1,iVar1 + 1,auStackX_8[0],&amp;uStack_68,0);
+  func_0x0001842a67b0(auStackX_8,0);
+  return;
+}
+
+
+/* HiltOfTheSwordMasterWeaponStatus__SyncInitialize | RVA 0xd8a970 */
+
+void HiltOfTheSwordMasterWeaponStatus__SyncInitialize
+               (undefined8 param_1,undefined4 param_2,undefined4 *param_3)
+
+{
+  int iVar1;
+  undefined8 auStackX_18 [2];
+  undefined4 uStack_38;
+  undefined4 uStack_34;
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  undefined8 uStack_28;
+  
+  if (cRam00000001858d0479 == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855f9730);
+    cRam00000001858d0479 = &#x27;\x01&#x27;;
+  }
+  auStackX_18[0] = 0;
+  FUN_181703a70(auStackX_18,param_2,uRam00000001855f9730);
+  uStack_38 = *param_3;
+  uStack_34 = param_3[1];
+  uStack_30 = param_3[2];
+  uStack_2c = param_3[3];
+  uStack_28 = *(undefined8 *)(param_3 + 4);
+  iVar1 = func_0x000180710b30(param_1,0);
+  FUN_180d32440(param_1,iVar1 + 1,auStackX_18[0],&amp;uStack_38,0);
+  func_0x0001842a67b0(auStackX_18,0);
+  return;
+}
+
+
+/* HiltOfTheSwordMasterWeaponStatus__HandleRpc | RVA 0xd8a5d0 */
+
+undefined8
+HiltOfTheSwordMasterWeaponStatus__HandleRpc
+          (longlong param_1,char param_2,undefined8 param_3,undefined8 *param_4)
+
+{
+  undefined8 *puVar1;
+  code *pcVar2;
+  char cVar3;
+  undefined4 uVar4;
+  undefined4 *puVar5;
+  undefined8 uVar6;
+  undefined8 auStackX_18 [2];
+  undefined8 uStack_78;
+  undefined8 uStack_70;
+  undefined8 uStack_68;
+  undefined4 uStack_58;
+  undefined4 uStack_54;
+  undefined4 uStack_50;
+  undefined4 uStack_4c;
+  undefined8 uStack_48;
+  undefined1 auStack_38 [48];
+  
+  auStackX_18[0] = param_3;
+  if (cRam00000001858d047a == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855b7158);
+    cRam00000001858d047a = &#x27;\x01&#x27;;
+  }
+  uStack_78 = *param_4;
+  uStack_70 = param_4[1];
+  uStack_68 = param_4[2];
+  cVar3 = func_0x000180710b30(param_1,param_2,auStackX_18[0],&amp;uStack_78,0);
+  if (cVar3 == &#x27;\0&#x27;) {
+    cVar3 = func_0x000180710b30(param_1,0);
+    if ((char)(param_2 - cVar3) == &#x27;\x01&#x27;) {
+      uVar4 = FUN_1816eb630(auStackX_18,uRam00000001855b7158);
+      uStack_58 = *(undefined4 *)param_4;
+      uStack_54 = *(undefined4 *)((longlong)param_4 + 4);
+      uStack_50 = *(undefined4 *)(param_4 + 1);
+      uStack_4c = *(undefined4 *)((longlong)param_4 + 0xc);
+      uStack_48 = param_4[2];
+      if (cRam00000001858d047b == &#x27;\0&#x27;) {
+        FUN_18063fc00(0x1855c2fb0);
+        cRam00000001858d047b = &#x27;\x01&#x27;;
+      }
+      uStack_68 = 0;
+      uStack_78 = 0;
+      uStack_70 = 0;
+      if (*(longlong *)(param_1 + 0x20) == 0) {
+        FUN_18063fe80();
+        pcVar2 = (code *)swi(3);
+        uVar6 = (*pcVar2)();
+        return uVar6;
+      }
+      cVar3 = func_0x00018121d280(*(longlong *)(param_1 + 0x20),0);
+      if (cVar3 != &#x27;\0&#x27;) {
+        if (*(int *)(lRam00000001855c2fb0 + 0xe0) == 0) {
+          func_0x0001806052a0(lRam00000001855c2fb0);
+        }
+        puVar1 = *(undefined8 **)(lRam00000001855c2fb0 + 0xb8);
+        uStack_78 = *puVar1;
+        uStack_70 = puVar1[1];
+        uStack_68 = puVar1[2];
+        puVar5 = (undefined4 *)FUN_1842a76b0(auStack_38,&amp;uStack_78,uStack_48._1_1_,0);
+        uStack_48 = *(undefined8 *)(puVar5 + 4);
+        uStack_58 = *puVar5;
+        uStack_54 = puVar5[1];
+        uStack_50 = puVar5[2];
+        uStack_4c = puVar5[3];
+        HiltOfTheSwordMasterWeaponStatus__SyncInitialize(param_1,uVar4,&amp;uStack_58,0);
+      }
+      *(undefined4 *)(param_1 + 0x28) = uVar4;
+      FUN_180d29d30(param_1,0);
+      uVar6 = 1;
+    }
+    else {
+      uVar6 = 0;
+    }
+  }
+  else {
+    uVar6 = 1;
+  }
+  return uVar6;
+}
+
+
+/* HiltOfTheSwordMasterWeaponStatus__SyncInitialize_INVOKE | RVA 0xd8a860 */
+
+void HiltOfTheSwordMasterWeaponStatus__SyncInitialize_INVOKE
+               (longlong param_1,undefined8 param_2,longlong param_3)
+
+{
+  undefined8 *puVar1;
+  code *pcVar2;
+  char cVar3;
+  undefined4 *puVar4;
+  undefined8 uStack_78;
+  undefined8 uStack_70;
+  undefined8 uStack_68;
+  undefined4 uStack_58;
+  undefined4 uStack_54;
+  undefined4 uStack_50;
+  undefined4 uStack_4c;
+  undefined8 uStack_48;
+  undefined1 auStack_38 [48];
+  
+  if (cRam00000001858d047b == &#x27;\0&#x27;) {
+    FUN_18063fc00(0x1855c2fb0);
+    cRam00000001858d047b = &#x27;\x01&#x27;;
+  }
+  uStack_68 = 0;
+  uStack_78 = 0;
+  uStack_70 = 0;
+  if (*(longlong *)(param_1 + 0x20) == 0) {
+    FUN_18063fe80();
+    pcVar2 = (code *)swi(3);
+    (*pcVar2)();
+    return;
+  }
+  cVar3 = func_0x00018121d280(*(longlong *)(param_1 + 0x20),0);
+  if (cVar3 != &#x27;\0&#x27;) {
+    if (*(int *)(lRam00000001855c2fb0 + 0xe0) == 0) {
+      func_0x0001806052a0(lRam00000001855c2fb0);
+    }
+    puVar1 = *(undefined8 **)(lRam00000001855c2fb0 + 0xb8);
+    uStack_78 = *puVar1;
+    uStack_70 = puVar1[1];
+    uStack_68 = puVar1[2];
+    puVar4 = (undefined4 *)FUN_1842a76b0(auStack_38,&amp;uStack_78,*(undefined1 *)(param_3 + 0x11),0);
+    uStack_48 = *(undefined8 *)(puVar4 + 4);
+    uStack_58 = *puVar4;
+    uStack_54 = puVar4[1];
+    uStack_50 = puVar4[2];
+    uStack_4c = puVar4[3];
+    HiltOfTheSwordMasterWeaponStatus__SyncInitialize(param_1,param_2,&amp;uStack_58,0);
+  }
+  *(int *)(param_1 + 0x28) = (int)param_2;
+  FUN_180d29d30(param_1,0);
+  return;
+}
+
+</code></pre></article></html>
