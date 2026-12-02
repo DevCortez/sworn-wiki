@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>PlayerBlessingEntity · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>PlayerBlessingEntity</h1><details><summary>Callers (8)</summary><ul><li>PlayerBlessingEntity__InitializeInternal · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__HandleRpc</a> (0.85)</li><li>PlayerBlessingEntity__InitializeInternal · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__Initialize</a> (0.85)</li><li>PlayerBlessingEntity__InitializeInternal · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__SyncInitialize_INVOKE</a> (0.85)</li><li>PlayerBlessingEntity__InitializeInternal · <a href="PlayerRingAttackEntity.c.html">PlayerRingAttackEntity__HandleRpc</a> (0.5)</li><li>PlayerBlessingEntity__SyncInitialize · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__HandleRpc</a> (0.85)</li><li>PlayerBlessingEntity__SyncInitialize · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__Initialize</a> (0.85)</li><li>PlayerBlessingEntity__SyncInitialize · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__SyncInitialize_INVOKE</a> (0.85)</li><li>PlayerBlessingEntity__SyncInitialize · <a href="PlayerRingAttackEntity.c.html">PlayerRingAttackEntity__HandleRpc</a> (0.5)</li></ul></details><details><summary>Callees (10)</summary><ul><li>PlayerBlessingEntity__HandleRpc · <a href="BasicAbilityEntity.c.html">BasicAbilityEntity__HandleRpc</a> (0.5)</li><li>PlayerBlessingEntity__HandleRpc · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__InitializeInternal</a> (0.85)</li><li>PlayerBlessingEntity__HandleRpc · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__SyncInitialize</a> (0.85)</li><li>PlayerBlessingEntity__HandleRpc · <a href="TripleSpearAttackEntity.c.html">TripleSpearAttackEntity__MaxRpcHeader</a> (0.5)</li><li>PlayerBlessingEntity__Initialize · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__InitializeInternal</a> (0.85)</li><li>PlayerBlessingEntity__Initialize · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__SyncInitialize</a> (0.85)</li><li>PlayerBlessingEntity__MaxRpcHeader · <a href="TripleSpearAttackEntity.c.html">TripleSpearAttackEntity__MaxRpcHeader</a> (0.5)</li><li>PlayerBlessingEntity__SyncInitialize · <a href="TripleSpearAttackEntity.c.html">TripleSpearAttackEntity__MaxRpcHeader</a> (0.5)</li><li>PlayerBlessingEntity__SyncInitialize_INVOKE · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__InitializeInternal</a> (0.85)</li><li>PlayerBlessingEntity__SyncInitialize_INVOKE · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__SyncInitialize</a> (0.85)</li></ul></details><pre><code>
-/* PlayerBlessingEntity__get_blessingDamage | RVA 0xa215e0 */
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>PlayerBlessingEntity · SWORN</title><body data-root="../"><article style="margin:2rem auto;padding:0 1rem"><div class="bar"><input type="search" id="search" aria-label="Search the wiki" placeholder="Search the wiki" autocomplete="off"><div id="results" hidden></div></div><a href="../GRAPH.html">Code graph</a><h1>PlayerBlessingEntity</h1><details><summary>Callers (8)</summary><ul><li>PlayerBlessingEntity__InitializeInternal · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__HandleRpc</a> (0.85)</li><li>PlayerBlessingEntity__InitializeInternal · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__Initialize</a> (0.85)</li><li>PlayerBlessingEntity__InitializeInternal · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__SyncInitialize_INVOKE</a> (0.85)</li><li>PlayerBlessingEntity__InitializeInternal · <a href="PlayerRingAttackEntity.c.html">PlayerRingAttackEntity__HandleRpc</a> (0.5)</li><li>PlayerBlessingEntity__SyncInitialize · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__HandleRpc</a> (0.85)</li><li>PlayerBlessingEntity__SyncInitialize · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__Initialize</a> (0.85)</li><li>PlayerBlessingEntity__SyncInitialize · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__SyncInitialize_INVOKE</a> (0.85)</li><li>PlayerBlessingEntity__SyncInitialize · <a href="PlayerRingAttackEntity.c.html">PlayerRingAttackEntity__HandleRpc</a> (0.5)</li></ul></details><details><summary>Callees (10)</summary><ul><li>PlayerBlessingEntity__HandleRpc · <a href="BasicAbilityEntity.c.html">BasicAbilityEntity__HandleRpc</a> (0.5)</li><li>PlayerBlessingEntity__HandleRpc · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__InitializeInternal</a> (0.85)</li><li>PlayerBlessingEntity__HandleRpc · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__SyncInitialize</a> (0.85)</li><li>PlayerBlessingEntity__HandleRpc · <a href="TripleSpearAttackEntity.c.html">TripleSpearAttackEntity__MaxRpcHeader</a> (0.5)</li><li>PlayerBlessingEntity__Initialize · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__InitializeInternal</a> (0.85)</li><li>PlayerBlessingEntity__Initialize · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__SyncInitialize</a> (0.85)</li><li>PlayerBlessingEntity__MaxRpcHeader · <a href="TripleSpearAttackEntity.c.html">TripleSpearAttackEntity__MaxRpcHeader</a> (0.5)</li><li>PlayerBlessingEntity__SyncInitialize · <a href="TripleSpearAttackEntity.c.html">TripleSpearAttackEntity__MaxRpcHeader</a> (0.5)</li><li>PlayerBlessingEntity__SyncInitialize_INVOKE · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__InitializeInternal</a> (0.85)</li><li>PlayerBlessingEntity__SyncInitialize_INVOKE · <a href="PlayerBlessingEntity.c.html">PlayerBlessingEntity__SyncInitialize</a> (0.85)</li></ul></details><pre><code>
+<span id="rva-0xa215e0">/* PlayerBlessingEntity__get_blessingDamage | RVA 0xa215e0 */</span>
 
 undefined4 PlayerBlessingEntity__get_blessingDamage(longlong param_1)
 
@@ -8,7 +8,7 @@ undefined4 PlayerBlessingEntity__get_blessingDamage(longlong param_1)
 }
 
 
-/* PlayerBlessingEntity__set_blessingDamage | RVA 0xb89a60 */
+<span id="rva-0xb89a60">/* PlayerBlessingEntity__set_blessingDamage | RVA 0xb89a60 */</span>
 
 void PlayerBlessingEntity__set_blessingDamage(longlong param_1,undefined4 param_2)
 
@@ -18,7 +18,7 @@ void PlayerBlessingEntity__set_blessingDamage(longlong param_1,undefined4 param_
 }
 
 
-/* PlayerBlessingEntity__Initialize | RVA 0xb895f0 */
+<span id="rva-0xb895f0">/* PlayerBlessingEntity__Initialize | RVA 0xb895f0 */</span>
 
 void PlayerBlessingEntity__Initialize
                (undefined8 param_1,undefined8 *param_2,ulonglong param_3,undefined4 param_4,
@@ -48,7 +48,7 @@ void PlayerBlessingEntity__Initialize
 }
 
 
-/* PlayerBlessingEntity__InitializeInternal | RVA 0xb894a0 */
+<span id="rva-0xb894a0">/* PlayerBlessingEntity__InitializeInternal | RVA 0xb894a0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -98,7 +98,7 @@ void PlayerBlessingEntity__InitializeInternal
 }
 
 
-/* PlayerBlessingEntity__OnStart | RVA 0xb89720 */
+<span id="rva-0xb89720">/* PlayerBlessingEntity__OnStart | RVA 0xb89720 */</span>
 
 void PlayerBlessingEntity__OnStart(longlong param_1)
 
@@ -120,7 +120,7 @@ void PlayerBlessingEntity__OnStart(longlong param_1)
 }
 
 
-/* PlayerBlessingEntity__SyncInitialize | RVA 0xb89920 */
+<span id="rva-0xb89920">/* PlayerBlessingEntity__SyncInitialize | RVA 0xb89920 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -174,7 +174,7 @@ void PlayerBlessingEntity__SyncInitialize
 }
 
 
-/* PlayerBlessingEntity__HandleRpc | RVA 0xb89250 */
+<span id="rva-0xb89250">/* PlayerBlessingEntity__HandleRpc | RVA 0xb89250 */</span>
 
 undefined8
 PlayerBlessingEntity__HandleRpc
@@ -267,7 +267,7 @@ PlayerBlessingEntity__HandleRpc
 }
 
 
-/* PlayerBlessingEntity__SyncInitialize_INVOKE | RVA 0xb89770 */
+<span id="rva-0xb89770">/* PlayerBlessingEntity__SyncInitialize_INVOKE | RVA 0xb89770 */</span>
 
 void PlayerBlessingEntity__SyncInitialize_INVOKE
                (undefined8 param_1,undefined8 *param_2,undefined1 param_3,undefined4 param_4,
@@ -318,7 +318,7 @@ void PlayerBlessingEntity__SyncInitialize_INVOKE
 }
 
 
-/* PlayerBlessingEntity__MaxRpcHeader | RVA 0xb89700 */
+<span id="rva-0xb89700">/* PlayerBlessingEntity__MaxRpcHeader | RVA 0xb89700 */</span>
 
 char PlayerBlessingEntity__MaxRpcHeader(undefined8 param_1)
 
@@ -329,4 +329,4 @@ char PlayerBlessingEntity__MaxRpcHeader(undefined8 param_1)
   return cVar1 + &#x27;\x01&#x27;;
 }
 
-</code></pre></article></html>
+</code></pre></article><script src="../search.js"></script></body></html>

@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>KingArthurBeamAbilityBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>KingArthurBeamAbilityBehaviour</h1><details><summary>Callers (4)</summary><ul><li>KingArthurBeamAbilityBehaviour__FadeOutCycle · <a href="KingArthurBeamAbilityBehaviour.c.html">KingArthurBeamAbilityBehaviour__OnAbilityUpdate</a> (0.85)</li><li>KingArthurBeamAbilityBehaviour__FadeOutCycle · <a href="KingArthurBeamAbilityBehaviour.c.html">KingArthurBeamAbilityBehaviour__OnFreeze</a> (0.85)</li><li>KingArthurBeamAbilityBehaviour__FadeOutCycle · <a href="KingArthurBeamAbilityBehaviour.c.html">KingArthurBeamAbilityBehaviour__OnStunned</a> (0.85)</li><li>KingArthurBeamAbilityBehaviour__HitLocalPlayer · <a href="KingArthurBeamAbilityBehaviour.c.html">KingArthurBeamAbilityBehaviour__OnAbilityUpdate</a> (0.85)</li></ul></details><details><summary>Callees (11)</summary><ul><li>KingArthurBeamAbilityBehaviour__FadeOutCycle · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>KingArthurBeamAbilityBehaviour__OnAbilityUpdate · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>KingArthurBeamAbilityBehaviour__OnAbilityUpdate · <a href="KingArthurBeamAbilityBehaviour.c.html">KingArthurBeamAbilityBehaviour__FadeOutCycle</a> (0.85)</li><li>KingArthurBeamAbilityBehaviour__OnAbilityUpdate · <a href="KingArthurBeamAbilityBehaviour.c.html">KingArthurBeamAbilityBehaviour__HitLocalPlayer</a> (0.85)</li><li>KingArthurBeamAbilityBehaviour__OnBehaviourComplete · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>KingArthurBeamAbilityBehaviour__OnFreeze · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>KingArthurBeamAbilityBehaviour__OnFreeze · <a href="KingArthurBeamAbilityBehaviour.c.html">KingArthurBeamAbilityBehaviour__FadeOutCycle</a> (0.85)</li><li>KingArthurBeamAbilityBehaviour__OnNotify · <a href="MobAbilityBehaviour.c.html">MobAbilityBehaviour__OnNotify</a> (0.5)</li><li>KingArthurBeamAbilityBehaviour__OnPrepareAbility · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>KingArthurBeamAbilityBehaviour__OnStunned · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>KingArthurBeamAbilityBehaviour__OnStunned · <a href="KingArthurBeamAbilityBehaviour.c.html">KingArthurBeamAbilityBehaviour__FadeOutCycle</a> (0.85)</li></ul></details><pre><code>
-/* KingArthurBeamAbilityBehaviour__OnPrepareAbility | RVA 0xdcd160 */
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>KingArthurBeamAbilityBehaviour · SWORN</title><body data-root="../"><article style="margin:2rem auto;padding:0 1rem"><div class="bar"><input type="search" id="search" aria-label="Search the wiki" placeholder="Search the wiki" autocomplete="off"><div id="results" hidden></div></div><a href="../GRAPH.html">Code graph</a><h1>KingArthurBeamAbilityBehaviour</h1><details><summary>Callers (4)</summary><ul><li>KingArthurBeamAbilityBehaviour__FadeOutCycle · <a href="KingArthurBeamAbilityBehaviour.c.html">KingArthurBeamAbilityBehaviour__OnAbilityUpdate</a> (0.85)</li><li>KingArthurBeamAbilityBehaviour__FadeOutCycle · <a href="KingArthurBeamAbilityBehaviour.c.html">KingArthurBeamAbilityBehaviour__OnFreeze</a> (0.85)</li><li>KingArthurBeamAbilityBehaviour__FadeOutCycle · <a href="KingArthurBeamAbilityBehaviour.c.html">KingArthurBeamAbilityBehaviour__OnStunned</a> (0.85)</li><li>KingArthurBeamAbilityBehaviour__HitLocalPlayer · <a href="KingArthurBeamAbilityBehaviour.c.html">KingArthurBeamAbilityBehaviour__OnAbilityUpdate</a> (0.85)</li></ul></details><details><summary>Callees (11)</summary><ul><li>KingArthurBeamAbilityBehaviour__FadeOutCycle · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>KingArthurBeamAbilityBehaviour__OnAbilityUpdate · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>KingArthurBeamAbilityBehaviour__OnAbilityUpdate · <a href="KingArthurBeamAbilityBehaviour.c.html">KingArthurBeamAbilityBehaviour__FadeOutCycle</a> (0.85)</li><li>KingArthurBeamAbilityBehaviour__OnAbilityUpdate · <a href="KingArthurBeamAbilityBehaviour.c.html">KingArthurBeamAbilityBehaviour__HitLocalPlayer</a> (0.85)</li><li>KingArthurBeamAbilityBehaviour__OnBehaviourComplete · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>KingArthurBeamAbilityBehaviour__OnFreeze · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>KingArthurBeamAbilityBehaviour__OnFreeze · <a href="KingArthurBeamAbilityBehaviour.c.html">KingArthurBeamAbilityBehaviour__FadeOutCycle</a> (0.85)</li><li>KingArthurBeamAbilityBehaviour__OnNotify · <a href="MobAbilityBehaviour.c.html">MobAbilityBehaviour__OnNotify</a> (0.5)</li><li>KingArthurBeamAbilityBehaviour__OnPrepareAbility · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>KingArthurBeamAbilityBehaviour__OnStunned · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>KingArthurBeamAbilityBehaviour__OnStunned · <a href="KingArthurBeamAbilityBehaviour.c.html">KingArthurBeamAbilityBehaviour__FadeOutCycle</a> (0.85)</li></ul></details><pre><code>
+<span id="rva-0xdcd160">/* KingArthurBeamAbilityBehaviour__OnPrepareAbility | RVA 0xdcd160 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -106,7 +106,7 @@ code_r0x000180dcd4cd:
 }
 
 
-/* KingArthurBeamAbilityBehaviour__OnStunned | RVA 0xdcd4e0 */
+<span id="rva-0xdcd4e0">/* KingArthurBeamAbilityBehaviour__OnStunned | RVA 0xdcd4e0 */</span>
 
 void KingArthurBeamAbilityBehaviour__OnStunned(longlong param_1)
 
@@ -156,7 +156,7 @@ code_r0x000180dcd614:
 }
 
 
-/* KingArthurBeamAbilityBehaviour__OnFreeze | RVA 0xdccf50 */
+<span id="rva-0xdccf50">/* KingArthurBeamAbilityBehaviour__OnFreeze | RVA 0xdccf50 */</span>
 
 void KingArthurBeamAbilityBehaviour__OnFreeze(longlong param_1)
 
@@ -206,7 +206,7 @@ code_r0x000180dcd084:
 }
 
 
-/* KingArthurBeamAbilityBehaviour__OnBehaviourComplete | RVA 0xdccce0 */
+<span id="rva-0xdccce0">/* KingArthurBeamAbilityBehaviour__OnBehaviourComplete | RVA 0xdccce0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -308,7 +308,7 @@ code_r0x000180dccf36:
 }
 
 
-/* KingArthurBeamAbilityBehaviour__OnAbilityUpdate | RVA 0xdcbf80 */
+<span id="rva-0xdcbf80">/* KingArthurBeamAbilityBehaviour__OnAbilityUpdate | RVA 0xdcbf80 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -769,7 +769,7 @@ code_r0x000180dcccc2:
 }
 
 
-/* KingArthurBeamAbilityBehaviour__HitLocalPlayer | RVA 0xdcbc50 */
+<span id="rva-0xdcbc50">/* KingArthurBeamAbilityBehaviour__HitLocalPlayer | RVA 0xdcbc50 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -888,7 +888,7 @@ code_r0x000180dcbf70:
 }
 
 
-/* KingArthurBeamAbilityBehaviour__OnNotify | RVA 0xdcd090 */
+<span id="rva-0xdcd090">/* KingArthurBeamAbilityBehaviour__OnNotify | RVA 0xdcd090 */</span>
 
 void KingArthurBeamAbilityBehaviour__OnNotify
                (longlong param_1,undefined4 *param_2,longlong *param_3,undefined8 param_4)
@@ -931,7 +931,7 @@ void KingArthurBeamAbilityBehaviour__OnNotify
 }
 
 
-/* KingArthurBeamAbilityBehaviour__FadeOutCycle | RVA 0xdcba40 */
+<span id="rva-0xdcba40">/* KingArthurBeamAbilityBehaviour__FadeOutCycle | RVA 0xdcba40 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -992,4 +992,4 @@ longlong KingArthurBeamAbilityBehaviour__FadeOutCycle(longlong param_1,undefined
   return lVar6;
 }
 
-</code></pre></article></html>
+</code></pre></article><script src="../search.js"></script></body></html>

@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>SirensBeamAbilityBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>SirensBeamAbilityBehaviour</h1><details><summary>Callers (4)</summary><ul><li>SirensBeamAbilityBehaviour__CancelAbility · <a href="SirensBeamAbilityBehaviour.c.html">SirensBeamAbilityBehaviour__OnPrepareAbility</a> (0.85)</li><li>SirensBeamAbilityBehaviour__GetSceneReferences · <a href="SirensBeamAbilityBehaviour.c.html">SirensBeamAbilityBehaviour__OnPrepareAbility</a> (0.85)</li><li>SirensBeamAbilityBehaviour__HitLocalPlayer · <a href="SirensBeamAbilityBehaviour.c.html">SirensBeamAbilityBehaviour__OnAbilityUpdate</a> (0.85)</li><li>SirensBeamAbilityBehaviour__HitLocalPlayer · <a href="SirensBeamAbilityBehaviour.c.html">SirensBeamAbilityBehaviour__UpdateClient</a> (0.85)</li></ul></details><details><summary>Callees (9)</summary><ul><li>SirensBeamAbilityBehaviour__FadeOutBeam · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>SirensBeamAbilityBehaviour__GetSceneReferences · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>SirensBeamAbilityBehaviour__OnAbilityUpdate · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>SirensBeamAbilityBehaviour__OnAbilityUpdate · <a href="SirensBeamAbilityBehaviour.c.html">SirensBeamAbilityBehaviour__HitLocalPlayer</a> (0.85)</li><li>SirensBeamAbilityBehaviour__OnNotify · <a href="MobAbilityBehaviour.c.html">MobAbilityBehaviour__OnNotify</a> (0.5)</li><li>SirensBeamAbilityBehaviour__OnPrepareAbility · <a href="SirensBeamAbilityBehaviour.c.html">SirensBeamAbilityBehaviour__CancelAbility</a> (0.85)</li><li>SirensBeamAbilityBehaviour__OnPrepareAbility · <a href="SirensBeamAbilityBehaviour.c.html">SirensBeamAbilityBehaviour__GetSceneReferences</a> (0.85)</li><li>SirensBeamAbilityBehaviour__UpdateClient · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>SirensBeamAbilityBehaviour__UpdateClient · <a href="SirensBeamAbilityBehaviour.c.html">SirensBeamAbilityBehaviour__HitLocalPlayer</a> (0.85)</li></ul></details><pre><code>
-/* SirensBeamAbilityBehaviour__get_hitboxManager | RVA 0x7d3fc0 */
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>SirensBeamAbilityBehaviour · SWORN</title><body data-root="../"><article style="margin:2rem auto;padding:0 1rem"><div class="bar"><input type="search" id="search" aria-label="Search the wiki" placeholder="Search the wiki" autocomplete="off"><div id="results" hidden></div></div><a href="../GRAPH.html">Code graph</a><h1>SirensBeamAbilityBehaviour</h1><details><summary>Callers (4)</summary><ul><li>SirensBeamAbilityBehaviour__CancelAbility · <a href="SirensBeamAbilityBehaviour.c.html">SirensBeamAbilityBehaviour__OnPrepareAbility</a> (0.85)</li><li>SirensBeamAbilityBehaviour__GetSceneReferences · <a href="SirensBeamAbilityBehaviour.c.html">SirensBeamAbilityBehaviour__OnPrepareAbility</a> (0.85)</li><li>SirensBeamAbilityBehaviour__HitLocalPlayer · <a href="SirensBeamAbilityBehaviour.c.html">SirensBeamAbilityBehaviour__OnAbilityUpdate</a> (0.85)</li><li>SirensBeamAbilityBehaviour__HitLocalPlayer · <a href="SirensBeamAbilityBehaviour.c.html">SirensBeamAbilityBehaviour__UpdateClient</a> (0.85)</li></ul></details><details><summary>Callees (9)</summary><ul><li>SirensBeamAbilityBehaviour__FadeOutBeam · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>SirensBeamAbilityBehaviour__GetSceneReferences · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>SirensBeamAbilityBehaviour__OnAbilityUpdate · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>SirensBeamAbilityBehaviour__OnAbilityUpdate · <a href="SirensBeamAbilityBehaviour.c.html">SirensBeamAbilityBehaviour__HitLocalPlayer</a> (0.85)</li><li>SirensBeamAbilityBehaviour__OnNotify · <a href="MobAbilityBehaviour.c.html">MobAbilityBehaviour__OnNotify</a> (0.5)</li><li>SirensBeamAbilityBehaviour__OnPrepareAbility · <a href="SirensBeamAbilityBehaviour.c.html">SirensBeamAbilityBehaviour__CancelAbility</a> (0.85)</li><li>SirensBeamAbilityBehaviour__OnPrepareAbility · <a href="SirensBeamAbilityBehaviour.c.html">SirensBeamAbilityBehaviour__GetSceneReferences</a> (0.85)</li><li>SirensBeamAbilityBehaviour__UpdateClient · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>SirensBeamAbilityBehaviour__UpdateClient · <a href="SirensBeamAbilityBehaviour.c.html">SirensBeamAbilityBehaviour__HitLocalPlayer</a> (0.85)</li></ul></details><pre><code>
+<span id="rva-0x7d3fc0">/* SirensBeamAbilityBehaviour__get_hitboxManager | RVA 0x7d3fc0 */</span>
 
 undefined8 SirensBeamAbilityBehaviour__get_hitboxManager(longlong param_1)
 
@@ -8,7 +8,7 @@ undefined8 SirensBeamAbilityBehaviour__get_hitboxManager(longlong param_1)
 }
 
 
-/* SirensBeamAbilityBehaviour__set_hitboxManager | RVA 0xc3b620 */
+<span id="rva-0xc3b620">/* SirensBeamAbilityBehaviour__set_hitboxManager | RVA 0xc3b620 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -38,7 +38,7 @@ void SirensBeamAbilityBehaviour__set_hitboxManager(longlong param_1,undefined8 p
 }
 
 
-/* SirensBeamAbilityBehaviour__OnPrepareAbility | RVA 0x1024180 */
+<span id="rva-0x1024180">/* SirensBeamAbilityBehaviour__OnPrepareAbility | RVA 0x1024180 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -207,7 +207,7 @@ code_r0x000181024532:
 }
 
 
-/* SirensBeamAbilityBehaviour__OnBehaviourComplete | RVA 0x1023fa0 */
+<span id="rva-0x1023fa0">/* SirensBeamAbilityBehaviour__OnBehaviourComplete | RVA 0x1023fa0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -256,7 +256,7 @@ code_r0x000181024080:
 }
 
 
-/* SirensBeamAbilityBehaviour__OnAbilityUpdate | RVA 0x1023f50 */
+<span id="rva-0x1023f50">/* SirensBeamAbilityBehaviour__OnAbilityUpdate | RVA 0x1023f50 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -571,7 +571,7 @@ code_r0x000181024d93:
 }
 
 
-/* SirensBeamAbilityBehaviour__UpdateClient | RVA 0x10246a0 */
+<span id="rva-0x10246a0">/* SirensBeamAbilityBehaviour__UpdateClient | RVA 0x10246a0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -804,7 +804,7 @@ code_r0x000181024d93:
 }
 
 
-/* SirensBeamAbilityBehaviour__GetSceneReferences | RVA 0x1023a00 */
+<span id="rva-0x1023a00">/* SirensBeamAbilityBehaviour__GetSceneReferences | RVA 0x1023a00 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -906,7 +906,7 @@ code_r0x000181023caf:
 }
 
 
-/* SirensBeamAbilityBehaviour__UpdateServer | RVA 0x1024da0 */
+<span id="rva-0x1024da0">/* SirensBeamAbilityBehaviour__UpdateServer | RVA 0x1024da0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -995,7 +995,7 @@ void SirensBeamAbilityBehaviour__UpdateServer(longlong param_1)
 }
 
 
-/* SirensBeamAbilityBehaviour__HitLocalPlayer | RVA 0x1023cc0 */
+<span id="rva-0x1023cc0">/* SirensBeamAbilityBehaviour__HitLocalPlayer | RVA 0x1023cc0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -1101,7 +1101,7 @@ code_r0x000181023f48:
 }
 
 
-/* SirensBeamAbilityBehaviour__OnNotify | RVA 0x10240a0 */
+<span id="rva-0x10240a0">/* SirensBeamAbilityBehaviour__OnNotify | RVA 0x10240a0 */</span>
 
 void SirensBeamAbilityBehaviour__OnNotify
                (longlong param_1,undefined4 *param_2,longlong *param_3,undefined8 param_4)
@@ -1139,7 +1139,7 @@ void SirensBeamAbilityBehaviour__OnNotify
 }
 
 
-/* SirensBeamAbilityBehaviour__OnHitStun | RVA 0x1024090 */
+<span id="rva-0x1024090">/* SirensBeamAbilityBehaviour__OnHitStun | RVA 0x1024090 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -1200,7 +1200,7 @@ LAB_1810237f3:
 }
 
 
-/* SirensBeamAbilityBehaviour__CancelAbility | RVA 0x1023670 */
+<span id="rva-0x1023670">/* SirensBeamAbilityBehaviour__CancelAbility | RVA 0x1023670 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -1261,7 +1261,7 @@ LAB_1810237f3:
 }
 
 
-/* SirensBeamAbilityBehaviour__FadeOutBeam | RVA 0x1023800 */
+<span id="rva-0x1023800">/* SirensBeamAbilityBehaviour__FadeOutBeam | RVA 0x1023800 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -1322,4 +1322,4 @@ longlong SirensBeamAbilityBehaviour__FadeOutBeam(longlong param_1)
   return lVar6;
 }
 
-</code></pre></article></html>
+</code></pre></article><script src="../search.js"></script></body></html>

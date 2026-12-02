@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>CompanionWhirlwindsBlessing · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>CompanionWhirlwindsBlessing</h1><details><summary>Callers (6)</summary><ul><li>CompanionWhirlwindsBlessing__AddWhirlwinds · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__AddBlessing</a> (0.85)</li><li>CompanionWhirlwindsBlessing__AddWhirlwinds · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__CheckCompanion</a> (0.85)</li><li>CompanionWhirlwindsBlessing__AddWhirlwinds · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__OnAdd</a> (0.85)</li><li>CompanionWhirlwindsBlessing__GetWhirlwindDamage · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__AddWhirlwinds</a> (0.85)</li><li>CompanionWhirlwindsBlessing__GetWhirlwindDamage · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__GetBlessingStatDescriptionInternal</a> (0.85)</li><li>CompanionWhirlwindsBlessing__GetWhirlwindDamage · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__GetDamage</a> (0.85)</li></ul></details><details><summary>Callees (11)</summary><ul><li>CompanionWhirlwindsBlessing__AddBlessing · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__AddWhirlwinds</a> (0.85)</li><li>CompanionWhirlwindsBlessing__AddWhirlwinds · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__GetWhirlwindDamage</a> (0.85)</li><li>CompanionWhirlwindsBlessing__AddWhirlwinds · <a href="ExtraCompanionDamage.c.html">ExtraCompanionDamage__GetDamagePercentIncrease</a> (0.5)</li><li>CompanionWhirlwindsBlessing__CheckCompanion · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__AddWhirlwinds</a> (0.85)</li><li>CompanionWhirlwindsBlessing__GetBlessingStatDescriptionInternal · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__GetWhirlwindDamage</a> (0.85)</li><li>CompanionWhirlwindsBlessing__GetDamage · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__GetWhirlwindDamage</a> (0.85)</li><li>CompanionWhirlwindsBlessing__GetDamage · <a href="ExtraCompanionDamage.c.html">ExtraCompanionDamage__GetDamagePercentIncrease</a> (0.5)</li><li>CompanionWhirlwindsBlessing__GetWhirlwindDamage · <a href="Blessing.c.html">Blessing__get_AsBlessingLevel</a> (0.5)</li><li>CompanionWhirlwindsBlessing__OnAdd · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>CompanionWhirlwindsBlessing__OnAdd · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__AddWhirlwinds</a> (0.85)</li><li>CompanionWhirlwindsBlessing__OnRemove · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
-/* CompanionWhirlwindsBlessing__GetBlessingStatDescriptionInternal | RVA 0xa7d5a0 */
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>CompanionWhirlwindsBlessing · SWORN</title><body data-root="../"><article style="margin:2rem auto;padding:0 1rem"><div class="bar"><input type="search" id="search" aria-label="Search the wiki" placeholder="Search the wiki" autocomplete="off"><div id="results" hidden></div></div><a href="../GRAPH.html">Code graph</a><h1>CompanionWhirlwindsBlessing</h1><details><summary>Callers (6)</summary><ul><li>CompanionWhirlwindsBlessing__AddWhirlwinds · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__AddBlessing</a> (0.85)</li><li>CompanionWhirlwindsBlessing__AddWhirlwinds · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__CheckCompanion</a> (0.85)</li><li>CompanionWhirlwindsBlessing__AddWhirlwinds · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__OnAdd</a> (0.85)</li><li>CompanionWhirlwindsBlessing__GetWhirlwindDamage · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__AddWhirlwinds</a> (0.85)</li><li>CompanionWhirlwindsBlessing__GetWhirlwindDamage · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__GetBlessingStatDescriptionInternal</a> (0.85)</li><li>CompanionWhirlwindsBlessing__GetWhirlwindDamage · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__GetDamage</a> (0.85)</li></ul></details><details><summary>Callees (11)</summary><ul><li>CompanionWhirlwindsBlessing__AddBlessing · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__AddWhirlwinds</a> (0.85)</li><li>CompanionWhirlwindsBlessing__AddWhirlwinds · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__GetWhirlwindDamage</a> (0.85)</li><li>CompanionWhirlwindsBlessing__AddWhirlwinds · <a href="ExtraCompanionDamage.c.html">ExtraCompanionDamage__GetDamagePercentIncrease</a> (0.5)</li><li>CompanionWhirlwindsBlessing__CheckCompanion · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__AddWhirlwinds</a> (0.85)</li><li>CompanionWhirlwindsBlessing__GetBlessingStatDescriptionInternal · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__GetWhirlwindDamage</a> (0.85)</li><li>CompanionWhirlwindsBlessing__GetDamage · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__GetWhirlwindDamage</a> (0.85)</li><li>CompanionWhirlwindsBlessing__GetDamage · <a href="ExtraCompanionDamage.c.html">ExtraCompanionDamage__GetDamagePercentIncrease</a> (0.5)</li><li>CompanionWhirlwindsBlessing__GetWhirlwindDamage · <a href="Blessing.c.html">Blessing__get_AsBlessingLevel</a> (0.5)</li><li>CompanionWhirlwindsBlessing__OnAdd · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>CompanionWhirlwindsBlessing__OnAdd · <a href="CompanionWhirlwindsBlessing.c.html">CompanionWhirlwindsBlessing__AddWhirlwinds</a> (0.85)</li><li>CompanionWhirlwindsBlessing__OnRemove · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+<span id="rva-0xa7d5a0">/* CompanionWhirlwindsBlessing__GetBlessingStatDescriptionInternal | RVA 0xa7d5a0 */</span>
 
 undefined8 *
 CompanionWhirlwindsBlessing__GetBlessingStatDescriptionInternal
@@ -112,7 +112,7 @@ CompanionWhirlwindsBlessing__GetBlessingStatDescriptionInternal
 }
 
 
-/* CompanionWhirlwindsBlessing__GetWhirlwindDamage | RVA 0xa7d840 */
+<span id="rva-0xa7d840">/* CompanionWhirlwindsBlessing__GetWhirlwindDamage | RVA 0xa7d840 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -149,7 +149,7 @@ float CompanionWhirlwindsBlessing__GetWhirlwindDamage
 }
 
 
-/* CompanionWhirlwindsBlessing__GetDamage | RVA 0xa7d700 */
+<span id="rva-0xa7d700">/* CompanionWhirlwindsBlessing__GetDamage | RVA 0xa7d700 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -198,7 +198,7 @@ DAT_180a7d82c:
 }
 
 
-/* CompanionWhirlwindsBlessing__OnAdd | RVA 0xa7d910 */
+<span id="rva-0xa7d910">/* CompanionWhirlwindsBlessing__OnAdd | RVA 0xa7d910 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -285,7 +285,7 @@ void CompanionWhirlwindsBlessing__OnAdd(undefined8 param_1,undefined1 param_2,lo
 }
 
 
-/* CompanionWhirlwindsBlessing__OnRemove | RVA 0xa7d950 */
+<span id="rva-0xa7d950">/* CompanionWhirlwindsBlessing__OnRemove | RVA 0xa7d950 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -371,7 +371,7 @@ void CompanionWhirlwindsBlessing__OnRemove(undefined8 param_1,undefined1 param_2
 }
 
 
-/* CompanionWhirlwindsBlessing__AddBlessing | RVA 0xa7cc30 */
+<span id="rva-0xa7cc30">/* CompanionWhirlwindsBlessing__AddBlessing | RVA 0xa7cc30 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -456,7 +456,7 @@ void CompanionWhirlwindsBlessing__AddBlessing
 }
 
 
-/* CompanionWhirlwindsBlessing__CheckCompanion | RVA 0xa7d3c0 */
+<span id="rva-0xa7d3c0">/* CompanionWhirlwindsBlessing__CheckCompanion | RVA 0xa7d3c0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -523,7 +523,7 @@ void CompanionWhirlwindsBlessing__CheckCompanion
 }
 
 
-/* CompanionWhirlwindsBlessing__RemoveBlessing | RVA 0xa7d990 */
+<span id="rva-0xa7d990">/* CompanionWhirlwindsBlessing__RemoveBlessing | RVA 0xa7d990 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -607,7 +607,7 @@ void CompanionWhirlwindsBlessing__RemoveBlessing
 }
 
 
-/* CompanionWhirlwindsBlessing__AddWhirlwinds | RVA 0xa7ce60 */
+<span id="rva-0xa7ce60">/* CompanionWhirlwindsBlessing__AddWhirlwinds | RVA 0xa7ce60 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -821,4 +821,4 @@ code_r0x000180a7d3ab:
   return;
 }
 
-</code></pre></article></html>
+</code></pre></article><script src="../search.js"></script></body></html>

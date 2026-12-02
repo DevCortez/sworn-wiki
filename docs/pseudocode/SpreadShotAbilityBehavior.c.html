@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>SpreadShotAbilityBehavior · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>SpreadShotAbilityBehavior</h1><details><summary>Callers (7)</summary><ul><li>SpreadShotAbilityBehavior__GetResolvedDuration · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__GetResolvedAngle</a> (0.85)</li><li>SpreadShotAbilityBehavior__GetResolvedDuration · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__InitializeSpreadShotStatus</a> (0.85)</li><li>SpreadShotAbilityBehavior__GetResolvedDuration · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__OnPrepareAbility</a> (0.85)</li><li>SpreadShotAbilityBehavior__GetResolvedRange · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__InitializeSpreadShotStatus</a> (0.85)</li><li>SpreadShotAbilityBehavior__GetResolvedRange · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__OnPrepareAbility</a> (0.85)</li><li>SpreadShotAbilityBehavior__InitializeSpreadShotStatus · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__OnBehaviourComplete</a> (0.85)</li><li>SpreadShotAbilityBehavior__TurnOffTargetingVisuals · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__OnBehaviourComplete</a> (0.85)</li></ul></details><details><summary>Callees (15)</summary><ul><li>SpreadShotAbilityBehavior__GetResolvedAngle · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__GetResolvedDuration</a> (0.85)</li><li>SpreadShotAbilityBehavior__GetResolvedDuration · <a href="SkillTreeFloatMetaUpgrade.c.html">SkillTreeFloatMetaUpgrade__GetLevelValue</a> (0.5)</li><li>SpreadShotAbilityBehavior__InitializeSpreadShotStatus · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__GetResolvedDuration</a> (0.85)</li><li>SpreadShotAbilityBehavior__InitializeSpreadShotStatus · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__GetResolvedRange</a> (0.85)</li><li>SpreadShotAbilityBehavior__OnAbilityUpdate · <a href="PlayerStateMachine.c.html">PlayerStateMachine__SetIgnoreCompleteCallback</a> (0.5)</li><li>SpreadShotAbilityBehavior__OnBehaviourComplete · <a href="PlayerAbilityBehaviour.c.html">PlayerAbilityBehaviour__OnBehaviourComplete</a> (0.5)</li><li>SpreadShotAbilityBehavior__OnBehaviourComplete · <a href="PlayerStateMachine.c.html">PlayerStateMachine__AbilityTutorialActionPerformed</a> (0.5)</li><li>SpreadShotAbilityBehavior__OnBehaviourComplete · <a href="PlayerStateMachine.c.html">PlayerStateMachine__remove_ActionExecuted</a> (0.5)</li><li>SpreadShotAbilityBehavior__OnBehaviourComplete · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__InitializeSpreadShotStatus</a> (0.85)</li><li>SpreadShotAbilityBehavior__OnBehaviourComplete · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__TurnOffTargetingVisuals</a> (0.85)</li><li>SpreadShotAbilityBehavior__OnNotify · <a href="BranchingPlayerAbilityBehavior.c.html">BranchingPlayerAbilityBehavior__OnNotify</a> (0.5)</li><li>SpreadShotAbilityBehavior__OnPrepareAbility · <a href="BranchingPlayerAbilityBehavior.c.html">BranchingPlayerAbilityBehavior__OnPrepareAbility</a> (0.5)</li><li>SpreadShotAbilityBehavior__OnPrepareAbility · <a href="PlayerStateMachine.c.html">PlayerStateMachine__add_ActionExecuted</a> (0.5)</li><li>SpreadShotAbilityBehavior__OnPrepareAbility · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__GetResolvedDuration</a> (0.85)</li><li>SpreadShotAbilityBehavior__OnPrepareAbility · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__GetResolvedRange</a> (0.85)</li></ul></details><pre><code>
-/* SpreadShotAbilityBehavior__OnPrepareAbility | RVA 0x9b6010 */
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>SpreadShotAbilityBehavior · SWORN</title><body data-root="../"><article style="margin:2rem auto;padding:0 1rem"><div class="bar"><input type="search" id="search" aria-label="Search the wiki" placeholder="Search the wiki" autocomplete="off"><div id="results" hidden></div></div><a href="../GRAPH.html">Code graph</a><h1>SpreadShotAbilityBehavior</h1><details><summary>Callers (7)</summary><ul><li>SpreadShotAbilityBehavior__GetResolvedDuration · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__GetResolvedAngle</a> (0.85)</li><li>SpreadShotAbilityBehavior__GetResolvedDuration · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__InitializeSpreadShotStatus</a> (0.85)</li><li>SpreadShotAbilityBehavior__GetResolvedDuration · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__OnPrepareAbility</a> (0.85)</li><li>SpreadShotAbilityBehavior__GetResolvedRange · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__InitializeSpreadShotStatus</a> (0.85)</li><li>SpreadShotAbilityBehavior__GetResolvedRange · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__OnPrepareAbility</a> (0.85)</li><li>SpreadShotAbilityBehavior__InitializeSpreadShotStatus · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__OnBehaviourComplete</a> (0.85)</li><li>SpreadShotAbilityBehavior__TurnOffTargetingVisuals · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__OnBehaviourComplete</a> (0.85)</li></ul></details><details><summary>Callees (15)</summary><ul><li>SpreadShotAbilityBehavior__GetResolvedAngle · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__GetResolvedDuration</a> (0.85)</li><li>SpreadShotAbilityBehavior__GetResolvedDuration · <a href="SkillTreeFloatMetaUpgrade.c.html">SkillTreeFloatMetaUpgrade__GetLevelValue</a> (0.5)</li><li>SpreadShotAbilityBehavior__InitializeSpreadShotStatus · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__GetResolvedDuration</a> (0.85)</li><li>SpreadShotAbilityBehavior__InitializeSpreadShotStatus · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__GetResolvedRange</a> (0.85)</li><li>SpreadShotAbilityBehavior__OnAbilityUpdate · <a href="PlayerStateMachine.c.html">PlayerStateMachine__SetIgnoreCompleteCallback</a> (0.5)</li><li>SpreadShotAbilityBehavior__OnBehaviourComplete · <a href="PlayerAbilityBehaviour.c.html">PlayerAbilityBehaviour__OnBehaviourComplete</a> (0.5)</li><li>SpreadShotAbilityBehavior__OnBehaviourComplete · <a href="PlayerStateMachine.c.html">PlayerStateMachine__AbilityTutorialActionPerformed</a> (0.5)</li><li>SpreadShotAbilityBehavior__OnBehaviourComplete · <a href="PlayerStateMachine.c.html">PlayerStateMachine__remove_ActionExecuted</a> (0.5)</li><li>SpreadShotAbilityBehavior__OnBehaviourComplete · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__InitializeSpreadShotStatus</a> (0.85)</li><li>SpreadShotAbilityBehavior__OnBehaviourComplete · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__TurnOffTargetingVisuals</a> (0.85)</li><li>SpreadShotAbilityBehavior__OnNotify · <a href="BranchingPlayerAbilityBehavior.c.html">BranchingPlayerAbilityBehavior__OnNotify</a> (0.5)</li><li>SpreadShotAbilityBehavior__OnPrepareAbility · <a href="BranchingPlayerAbilityBehavior.c.html">BranchingPlayerAbilityBehavior__OnPrepareAbility</a> (0.5)</li><li>SpreadShotAbilityBehavior__OnPrepareAbility · <a href="PlayerStateMachine.c.html">PlayerStateMachine__add_ActionExecuted</a> (0.5)</li><li>SpreadShotAbilityBehavior__OnPrepareAbility · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__GetResolvedDuration</a> (0.85)</li><li>SpreadShotAbilityBehavior__OnPrepareAbility · <a href="SpreadShotAbilityBehavior.c.html">SpreadShotAbilityBehavior__GetResolvedRange</a> (0.85)</li></ul></details><pre><code>
+<span id="rva-0x9b6010">/* SpreadShotAbilityBehavior__OnPrepareAbility | RVA 0x9b6010 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -122,7 +122,7 @@ code_r0x0001809b636a:
 }
 
 
-/* SpreadShotAbilityBehavior__OnNotify | RVA 0x9b5f10 */
+<span id="rva-0x9b5f10">/* SpreadShotAbilityBehavior__OnNotify | RVA 0x9b5f10 */</span>
 
 void SpreadShotAbilityBehavior__OnNotify
                (longlong param_1,undefined4 *param_2,longlong *param_3,undefined8 param_4)
@@ -173,7 +173,7 @@ code_r0x0001809b5ffe:
 }
 
 
-/* SpreadShotAbilityBehavior__OnAbilityUpdate | RVA 0x9b5ce0 */
+<span id="rva-0x9b5ce0">/* SpreadShotAbilityBehavior__OnAbilityUpdate | RVA 0x9b5ce0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -281,7 +281,7 @@ LAB_180851369:
 }
 
 
-/* SpreadShotAbilityBehavior__OnBehaviourComplete | RVA 0x9b5df0 */
+<span id="rva-0x9b5df0">/* SpreadShotAbilityBehavior__OnBehaviourComplete | RVA 0x9b5df0 */</span>
 
 void SpreadShotAbilityBehavior__OnBehaviourComplete(longlong param_1)
 
@@ -329,7 +329,7 @@ DAT_1809b5efb:
 }
 
 
-/* SpreadShotAbilityBehavior__TurnOffTargetingVisuals | RVA 0x9b6400 */
+<span id="rva-0x9b6400">/* SpreadShotAbilityBehavior__TurnOffTargetingVisuals | RVA 0x9b6400 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -378,7 +378,7 @@ void SpreadShotAbilityBehavior__TurnOffTargetingVisuals(longlong param_1)
 }
 
 
-/* SpreadShotAbilityBehavior__OnActionExecuted | RVA 0x9b5de0 */
+<span id="rva-0x9b5de0">/* SpreadShotAbilityBehavior__OnActionExecuted | RVA 0x9b5de0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -430,7 +430,7 @@ void SpreadShotAbilityBehavior__OnActionExecuted(longlong param_1,int param_2)
 }
 
 
-/* SpreadShotAbilityBehavior__RunPerfectShotVisuals | RVA 0x9b6380 */
+<span id="rva-0x9b6380">/* SpreadShotAbilityBehavior__RunPerfectShotVisuals | RVA 0x9b6380 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -462,7 +462,7 @@ void SpreadShotAbilityBehavior__RunPerfectShotVisuals(longlong param_1)
 }
 
 
-/* SpreadShotAbilityBehavior__InitializeSpreadShotStatus | RVA 0x9b59e0 */
+<span id="rva-0x9b59e0">/* SpreadShotAbilityBehavior__InitializeSpreadShotStatus | RVA 0x9b59e0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -575,7 +575,7 @@ void SpreadShotAbilityBehavior__InitializeSpreadShotStatus(longlong param_1)
 }
 
 
-/* SpreadShotAbilityBehavior__GetResolvedRange | RVA 0x9b5930 */
+<span id="rva-0x9b5930">/* SpreadShotAbilityBehavior__GetResolvedRange | RVA 0x9b5930 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -616,7 +616,7 @@ code_r0x0001809b59bf:
 }
 
 
-/* SpreadShotAbilityBehavior__GetResolvedDuration | RVA 0x9b5840 */
+<span id="rva-0x9b5840">/* SpreadShotAbilityBehavior__GetResolvedDuration | RVA 0x9b5840 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -665,7 +665,7 @@ code_r0x0001809b5915:
 }
 
 
-/* SpreadShotAbilityBehavior__GetResolvedAngle | RVA 0x9b5740 */
+<span id="rva-0x9b5740">/* SpreadShotAbilityBehavior__GetResolvedAngle | RVA 0x9b5740 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -718,4 +718,4 @@ ulonglong SpreadShotAbilityBehavior__GetResolvedAngle(longlong param_1)
   return (ulonglong)(uint)((fVar7 - fVar8) * fVar5 + fVar8);
 }
 
-</code></pre></article></html>
+</code></pre></article><script src="../search.js"></script></body></html>

@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>DamageBoostStatus · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>DamageBoostStatus</h1><details><summary>Callers (5)</summary><ul><li>DamageBoostStatus__Initialize · <a href="DamageBoostOnDodgeBlessing.c.html">DamageBoostOnDodgeBlessing__OnAdd</a> (0.5)</li><li>DamageBoostStatus__StopLoopingVFX · <a href="DamageBoostStatus.c.html">DamageBoostStatus__OnStop</a> (0.85)</li><li>DamageBoostStatus__SyncInitialize · <a href="DamageBoostStatus.c.html">DamageBoostStatus__HandleRpc</a> (0.85)</li><li>DamageBoostStatus__SyncInitialize · <a href="DamageBoostStatus.c.html">DamageBoostStatus__Initialize</a> (0.85)</li><li>DamageBoostStatus__SyncInitialize · <a href="DamageBoostStatus.c.html">DamageBoostStatus__SyncInitialize_INVOKE</a> (0.85)</li></ul></details><details><summary>Callees (8)</summary><ul><li>DamageBoostStatus__HandleRpc · <a href="DamageBoostStatus.c.html">DamageBoostStatus__SyncInitialize</a> (0.85)</li><li>DamageBoostStatus__Initialize · <a href="DamageBoostStatus.c.html">DamageBoostStatus__SyncInitialize</a> (0.85)</li><li>DamageBoostStatus__OnDash · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>DamageBoostStatus__OnOwnerDespawned · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>DamageBoostStatus__OnOwnerSpawned · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>DamageBoostStatus__OnStop · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>DamageBoostStatus__OnStop · <a href="DamageBoostStatus.c.html">DamageBoostStatus__StopLoopingVFX</a> (0.85)</li><li>DamageBoostStatus__SyncInitialize_INVOKE · <a href="DamageBoostStatus.c.html">DamageBoostStatus__SyncInitialize</a> (0.85)</li></ul></details><pre><code>
-/* DamageBoostStatus__get_Icon | RVA 0xd5e0e0 */
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>DamageBoostStatus · SWORN</title><body data-root="../"><article style="margin:2rem auto;padding:0 1rem"><div class="bar"><input type="search" id="search" aria-label="Search the wiki" placeholder="Search the wiki" autocomplete="off"><div id="results" hidden></div></div><a href="../GRAPH.html">Code graph</a><h1>DamageBoostStatus</h1><details><summary>Callers (5)</summary><ul><li>DamageBoostStatus__Initialize · <a href="DamageBoostOnDodgeBlessing.c.html">DamageBoostOnDodgeBlessing__OnAdd</a> (0.5)</li><li>DamageBoostStatus__StopLoopingVFX · <a href="DamageBoostStatus.c.html">DamageBoostStatus__OnStop</a> (0.85)</li><li>DamageBoostStatus__SyncInitialize · <a href="DamageBoostStatus.c.html">DamageBoostStatus__HandleRpc</a> (0.85)</li><li>DamageBoostStatus__SyncInitialize · <a href="DamageBoostStatus.c.html">DamageBoostStatus__Initialize</a> (0.85)</li><li>DamageBoostStatus__SyncInitialize · <a href="DamageBoostStatus.c.html">DamageBoostStatus__SyncInitialize_INVOKE</a> (0.85)</li></ul></details><details><summary>Callees (8)</summary><ul><li>DamageBoostStatus__HandleRpc · <a href="DamageBoostStatus.c.html">DamageBoostStatus__SyncInitialize</a> (0.85)</li><li>DamageBoostStatus__Initialize · <a href="DamageBoostStatus.c.html">DamageBoostStatus__SyncInitialize</a> (0.85)</li><li>DamageBoostStatus__OnDash · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>DamageBoostStatus__OnOwnerDespawned · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>DamageBoostStatus__OnOwnerSpawned · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>DamageBoostStatus__OnStop · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>DamageBoostStatus__OnStop · <a href="DamageBoostStatus.c.html">DamageBoostStatus__StopLoopingVFX</a> (0.85)</li><li>DamageBoostStatus__SyncInitialize_INVOKE · <a href="DamageBoostStatus.c.html">DamageBoostStatus__SyncInitialize</a> (0.85)</li></ul></details><pre><code>
+<span id="rva-0xd5e0e0">/* DamageBoostStatus__get_Icon | RVA 0xd5e0e0 */</span>
 
 undefined8 DamageBoostStatus__get_Icon(longlong param_1)
 
@@ -21,7 +21,7 @@ undefined8 DamageBoostStatus__get_Icon(longlong param_1)
 }
 
 
-/* DamageBoostStatus__get_CurrentCooldown | RVA 0x776940 */
+<span id="rva-0x776940">/* DamageBoostStatus__get_CurrentCooldown | RVA 0x776940 */</span>
 
 undefined4 DamageBoostStatus__get_CurrentCooldown(longlong param_1)
 
@@ -30,7 +30,7 @@ undefined4 DamageBoostStatus__get_CurrentCooldown(longlong param_1)
 }
 
 
-/* DamageBoostStatus__Initialize | RVA 0xd5d710 */
+<span id="rva-0xd5d710">/* DamageBoostStatus__Initialize | RVA 0xd5d710 */</span>
 
 void DamageBoostStatus__Initialize(longlong param_1,float param_2,undefined4 param_3)
 
@@ -57,7 +57,7 @@ void DamageBoostStatus__Initialize(longlong param_1,float param_2,undefined4 par
 }
 
 
-/* DamageBoostStatus__OnUpdate | RVA 0xd5dc50 */
+<span id="rva-0xd5dc50">/* DamageBoostStatus__OnUpdate | RVA 0xd5dc50 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -120,7 +120,7 @@ code_r0x000180d5dd14:
 }
 
 
-/* DamageBoostStatus__OnOwnerSpawned | RVA 0xd5d8b0 */
+<span id="rva-0xd5d8b0">/* DamageBoostStatus__OnOwnerSpawned | RVA 0xd5d8b0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -203,7 +203,7 @@ code_r0x000180d5daba:
 }
 
 
-/* DamageBoostStatus__OnStop | RVA 0xd5dac0 */
+<span id="rva-0xd5dac0">/* DamageBoostStatus__OnStop | RVA 0xd5dac0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -271,7 +271,7 @@ code_r0x000180d5dc3d:
 }
 
 
-/* DamageBoostStatus__OnOwnerDespawned | RVA 0xd5d880 */
+<span id="rva-0xd5d880">/* DamageBoostStatus__OnOwnerDespawned | RVA 0xd5d880 */</span>
 
 void DamageBoostStatus__OnOwnerDespawned(longlong *param_1)
 
@@ -284,7 +284,7 @@ void DamageBoostStatus__OnOwnerDespawned(longlong *param_1)
 }
 
 
-/* DamageBoostStatus__InitializeInternal | RVA 0xd5d6f0 */
+<span id="rva-0xd5d6f0">/* DamageBoostStatus__InitializeInternal | RVA 0xd5d6f0 */</span>
 
 void DamageBoostStatus__InitializeInternal(longlong *param_1,float param_2,undefined4 param_3)
 
@@ -302,7 +302,7 @@ void DamageBoostStatus__InitializeInternal(longlong *param_1,float param_2,undef
 }
 
 
-/* DamageBoostStatus__OnDash | RVA 0xd5d7a0 */
+<span id="rva-0xd5d7a0">/* DamageBoostStatus__OnDash | RVA 0xd5d7a0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -545,7 +545,7 @@ code_r0x000180f541f5:
 }
 
 
-/* DamageBoostStatus__SetupLoopingVFX | RVA 0xd5dd90 */
+<span id="rva-0xd5dd90">/* DamageBoostStatus__SetupLoopingVFX | RVA 0xd5dd90 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -587,7 +587,7 @@ code_r0x000180d5de3a:
 }
 
 
-/* DamageBoostStatus__PlayLoopingVFX | RVA 0xd5dd20 */
+<span id="rva-0xd5dd20">/* DamageBoostStatus__PlayLoopingVFX | RVA 0xd5dd20 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -613,7 +613,7 @@ void DamageBoostStatus__PlayLoopingVFX(longlong param_1)
 }
 
 
-/* DamageBoostStatus__StopLoopingVFX | RVA 0xd5de40 */
+<span id="rva-0xd5de40">/* DamageBoostStatus__StopLoopingVFX | RVA 0xd5de40 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -639,7 +639,7 @@ void DamageBoostStatus__StopLoopingVFX(longlong param_1)
 }
 
 
-/* DamageBoostStatus__CleanupLoopingVFX | RVA 0xd5d480 */
+<span id="rva-0xd5d480">/* DamageBoostStatus__CleanupLoopingVFX | RVA 0xd5d480 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -665,7 +665,7 @@ void DamageBoostStatus__CleanupLoopingVFX(longlong param_1)
 }
 
 
-/* DamageBoostStatus__SyncInitialize | RVA 0xd5dfd0 */
+<span id="rva-0xd5dfd0">/* DamageBoostStatus__SyncInitialize | RVA 0xd5dfd0 */</span>
 
 void DamageBoostStatus__SyncInitialize
                (undefined8 param_1,undefined4 param_2,undefined4 param_3,undefined4 *param_4)
@@ -697,7 +697,7 @@ void DamageBoostStatus__SyncInitialize
 }
 
 
-/* DamageBoostStatus__HandleRpc | RVA 0xd5d4f0 */
+<span id="rva-0xd5d4f0">/* DamageBoostStatus__HandleRpc | RVA 0xd5d4f0 */</span>
 
 undefined8
 DamageBoostStatus__HandleRpc(longlong param_1,char param_2,undefined8 param_3,undefined8 *param_4)
@@ -787,7 +787,7 @@ DamageBoostStatus__HandleRpc(longlong param_1,char param_2,undefined8 param_3,un
 }
 
 
-/* DamageBoostStatus__SyncInitialize_INVOKE | RVA 0xd5deb0 */
+<span id="rva-0xd5deb0">/* DamageBoostStatus__SyncInitialize_INVOKE | RVA 0xd5deb0 */</span>
 
 void DamageBoostStatus__SyncInitialize_INVOKE
                (longlong param_1,undefined8 param_2,undefined4 param_3,longlong param_4)
@@ -848,4 +848,4 @@ void DamageBoostStatus__SyncInitialize_INVOKE
   return;
 }
 
-</code></pre></article></html>
+</code></pre></article><script src="../search.js"></script></body></html>

@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>AreaOfEffectAbilityBehavior · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>AreaOfEffectAbilityBehavior</h1><details><summary>Callers (12)</summary><ul><li>AreaOfEffectAbilityBehavior__DestroyTargeterAfterDelay · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__OnBehaviourComplete</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__GetInitialTarget · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__InitializeIndicator</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__GetRangeLimitedIndicatorPosition · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__InitializeIndicator</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__GetRangeLimitedIndicatorPosition · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__UpdateLockonTargeting</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__InitializeIndicator · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__OnNotify</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__OnAbilityUpdate · <a href="TomeVolleyTargetingAbilityBehavior.c.html">TomeVolleyTargetingAbilityBehavior__OnAbilityUpdate</a> (0.5)</li><li>AreaOfEffectAbilityBehavior__OnBehaviourComplete · <a href="NaturesEmbraceAbilityBehavior.c.html">NaturesEmbraceAbilityBehavior__OnBehaviourComplete</a> (0.5)</li><li>AreaOfEffectAbilityBehavior__OnNotify · <a href="SkyDropTargetingAbilityBehavior.c.html">SkyDropTargetingAbilityBehavior__OnNotify</a> (0.5)</li><li>AreaOfEffectAbilityBehavior__UpdateFreeTargeting · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__OnAbilityUpdate</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__UpdateFreeTargeting · <a href="HailStormAbilityBehavior.c.html">HailStormAbilityBehavior__OnAbilityUpdate</a> (0.5)</li><li>AreaOfEffectAbilityBehavior__UpdateLockonTargeting · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__OnAbilityUpdate</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__UpdateLockonTargeting · <a href="HailStormAbilityBehavior.c.html">HailStormAbilityBehavior__OnAbilityUpdate</a> (0.5)</li></ul></details><details><summary>Callees (9)</summary><ul><li>AreaOfEffectAbilityBehavior__InitializeIndicator · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__GetInitialTarget</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__InitializeIndicator · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__GetRangeLimitedIndicatorPosition</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__OnAbilityUpdate · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__UpdateFreeTargeting</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__OnAbilityUpdate · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__UpdateLockonTargeting</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__OnAbilityUpdate · <a href="BranchingPlayerAbilityBehavior.c.html">BranchingPlayerAbilityBehavior__OnAbilityUpdate</a> (0.5)</li><li>AreaOfEffectAbilityBehavior__OnBehaviourComplete · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__DestroyTargeterAfterDelay</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__OnNotify · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__InitializeIndicator</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__OnNotify · <a href="PlayerAbilityBehaviour.c.html">PlayerAbilityBehaviour__OnNotify</a> (0.5)</li><li>AreaOfEffectAbilityBehavior__UpdateLockonTargeting · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__GetRangeLimitedIndicatorPosition</a> (0.85)</li></ul></details><pre><code>
-/* AreaOfEffectAbilityBehavior__OnNotify | RVA 0x84a850 */
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>AreaOfEffectAbilityBehavior · SWORN</title><body data-root="../"><article style="margin:2rem auto;padding:0 1rem"><div class="bar"><input type="search" id="search" aria-label="Search the wiki" placeholder="Search the wiki" autocomplete="off"><div id="results" hidden></div></div><a href="../GRAPH.html">Code graph</a><h1>AreaOfEffectAbilityBehavior</h1><details><summary>Callers (12)</summary><ul><li>AreaOfEffectAbilityBehavior__DestroyTargeterAfterDelay · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__OnBehaviourComplete</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__GetInitialTarget · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__InitializeIndicator</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__GetRangeLimitedIndicatorPosition · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__InitializeIndicator</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__GetRangeLimitedIndicatorPosition · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__UpdateLockonTargeting</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__InitializeIndicator · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__OnNotify</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__OnAbilityUpdate · <a href="TomeVolleyTargetingAbilityBehavior.c.html">TomeVolleyTargetingAbilityBehavior__OnAbilityUpdate</a> (0.5)</li><li>AreaOfEffectAbilityBehavior__OnBehaviourComplete · <a href="NaturesEmbraceAbilityBehavior.c.html">NaturesEmbraceAbilityBehavior__OnBehaviourComplete</a> (0.5)</li><li>AreaOfEffectAbilityBehavior__OnNotify · <a href="SkyDropTargetingAbilityBehavior.c.html">SkyDropTargetingAbilityBehavior__OnNotify</a> (0.5)</li><li>AreaOfEffectAbilityBehavior__UpdateFreeTargeting · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__OnAbilityUpdate</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__UpdateFreeTargeting · <a href="HailStormAbilityBehavior.c.html">HailStormAbilityBehavior__OnAbilityUpdate</a> (0.5)</li><li>AreaOfEffectAbilityBehavior__UpdateLockonTargeting · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__OnAbilityUpdate</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__UpdateLockonTargeting · <a href="HailStormAbilityBehavior.c.html">HailStormAbilityBehavior__OnAbilityUpdate</a> (0.5)</li></ul></details><details><summary>Callees (9)</summary><ul><li>AreaOfEffectAbilityBehavior__InitializeIndicator · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__GetInitialTarget</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__InitializeIndicator · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__GetRangeLimitedIndicatorPosition</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__OnAbilityUpdate · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__UpdateFreeTargeting</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__OnAbilityUpdate · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__UpdateLockonTargeting</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__OnAbilityUpdate · <a href="BranchingPlayerAbilityBehavior.c.html">BranchingPlayerAbilityBehavior__OnAbilityUpdate</a> (0.5)</li><li>AreaOfEffectAbilityBehavior__OnBehaviourComplete · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__DestroyTargeterAfterDelay</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__OnNotify · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__InitializeIndicator</a> (0.85)</li><li>AreaOfEffectAbilityBehavior__OnNotify · <a href="PlayerAbilityBehaviour.c.html">PlayerAbilityBehaviour__OnNotify</a> (0.5)</li><li>AreaOfEffectAbilityBehavior__UpdateLockonTargeting · <a href="AreaOfEffectAbilityBehavior.c.html">AreaOfEffectAbilityBehavior__GetRangeLimitedIndicatorPosition</a> (0.85)</li></ul></details><pre><code>
+<span id="rva-0x84a850">/* AreaOfEffectAbilityBehavior__OnNotify | RVA 0x84a850 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -199,7 +199,7 @@ code_r0x00018084adb3:
 }
 
 
-/* AreaOfEffectAbilityBehavior__GetInitialTarget | RVA 0x849920 */
+<span id="rva-0x849920">/* AreaOfEffectAbilityBehavior__GetInitialTarget | RVA 0x849920 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -236,7 +236,7 @@ code_r0x0001808499dd:
 }
 
 
-/* AreaOfEffectAbilityBehavior__GetRangeLimitedIndicatorPosition | RVA 0x8499f0 */
+<span id="rva-0x8499f0">/* AreaOfEffectAbilityBehavior__GetRangeLimitedIndicatorPosition | RVA 0x8499f0 */</span>
 
 undefined8 *
 AreaOfEffectAbilityBehavior__GetRangeLimitedIndicatorPosition
@@ -292,7 +292,7 @@ AreaOfEffectAbilityBehavior__GetRangeLimitedIndicatorPosition
 }
 
 
-/* AreaOfEffectAbilityBehavior__OnAbilityUpdate | RVA 0x849fd0 */
+<span id="rva-0x849fd0">/* AreaOfEffectAbilityBehavior__OnAbilityUpdate | RVA 0x849fd0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -441,7 +441,7 @@ LAB_18084a352:
 }
 
 
-/* AreaOfEffectAbilityBehavior__OnBehaviourComplete | RVA 0x84a360 */
+<span id="rva-0x84a360">/* AreaOfEffectAbilityBehavior__OnBehaviourComplete | RVA 0x84a360 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -641,7 +641,7 @@ code_r0x0001808a0ebb:
 }
 
 
-/* AreaOfEffectAbilityBehavior__InitializeIndicator | RVA 0x849b70 */
+<span id="rva-0x849b70">/* AreaOfEffectAbilityBehavior__InitializeIndicator | RVA 0x849b70 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -830,7 +830,7 @@ code_r0x000180849fc5:
 }
 
 
-/* AreaOfEffectAbilityBehavior__UpdateFreeTargeting | RVA 0x84adc0 */
+<span id="rva-0x84adc0">/* AreaOfEffectAbilityBehavior__UpdateFreeTargeting | RVA 0x84adc0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -932,7 +932,7 @@ LAB_18084b01e:
 }
 
 
-/* AreaOfEffectAbilityBehavior__UpdateLockonTargeting | RVA 0x84b030 */
+<span id="rva-0x84b030">/* AreaOfEffectAbilityBehavior__UpdateLockonTargeting | RVA 0x84b030 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -1034,7 +1034,7 @@ LAB_18084b285:
 }
 
 
-/* AreaOfEffectAbilityBehavior__DestroyTargeterAfterDelay | RVA 0x849760 */
+<span id="rva-0x849760">/* AreaOfEffectAbilityBehavior__DestroyTargeterAfterDelay | RVA 0x849760 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -1136,4 +1136,4 @@ code_r0x0001808498e7:
   return param_1;
 }
 
-</code></pre></article></html>
+</code></pre></article><script src="../search.js"></script></body></html>

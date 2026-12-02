@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>BlessingSealCorruptionStatus · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>BlessingSealCorruptionStatus</h1><details><summary>Callers (4)</summary><ul><li>BlessingSealCorruptionStatus__Initialize · <a href="BlessingSealCorruption.c.html">BlessingSealCorruption__SealBlessings</a> (0.5)</li><li>BlessingSealCorruptionStatus__UnsealBlessings · <a href="BlessingSealCorruption.c.html">BlessingSealCorruption__UnsealBlessings</a> (0.5)</li><li>BlessingSealCorruptionStatus__UnsealBlessingsInternal · <a href="BlessingSealCorruptionStatus.c.html">BlessingSealCorruptionStatus__HandleRpc</a> (0.85)</li><li>BlessingSealCorruptionStatus__UnsealBlessingsInternal · <a href="BlessingSealCorruptionStatus.c.html">BlessingSealCorruptionStatus__SyncUnsealBlessings_INVOKE</a> (0.85)</li></ul></details><details><summary>Callees (16)</summary><ul><li>BlessingSealCorruptionStatus__HandleRpc · <a href="BlessingSealCorruptionStatus.c.html">BlessingSealCorruptionStatus__UnsealBlessingsInternal</a> (0.85)</li><li>BlessingSealCorruptionStatus__OnOwnerDespawned · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingSealCorruptionStatus__OnOwnerSpawned · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingSealCorruptionStatus__OnOwnerSpawned · <a href="BlessingManager.c.html">BlessingManager__AddOrOverrideBlessing</a> (0.5)</li><li>BlessingSealCorruptionStatus__OnSetup · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingSealCorruptionStatus__OnStart · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingSealCorruptionStatus__OnStart · <a href="BlessingManager.c.html">BlessingManager__RemoveBlessing</a> (0.5)</li><li>BlessingSealCorruptionStatus__OnStart · <a href="BlessingManager.c.html">BlessingManager__add_BlessingRemoved</a> (0.5)</li><li>BlessingSealCorruptionStatus__OnStart · <a href="BlessingManager.c.html">BlessingManager__remove_BlessingRemoved</a> (0.5)</li><li>BlessingSealCorruptionStatus__OnStop · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingSealCorruptionStatus__SealBlessings · <a href="BlessingManager.c.html">BlessingManager__RemoveBlessing</a> (0.5)</li><li>BlessingSealCorruptionStatus__SealBlessings · <a href="BlessingManager.c.html">BlessingManager__add_BlessingRemoved</a> (0.5)</li><li>BlessingSealCorruptionStatus__SealBlessings · <a href="BlessingManager.c.html">BlessingManager__remove_BlessingRemoved</a> (0.5)</li><li>BlessingSealCorruptionStatus__SyncUnsealBlessings_INVOKE · <a href="BlessingSealCorruptionStatus.c.html">BlessingSealCorruptionStatus__UnsealBlessingsInternal</a> (0.85)</li><li>BlessingSealCorruptionStatus__UnsealBlessings · <a href="BlessingManager.c.html">BlessingManager__AddOrOverrideBlessing</a> (0.5)</li><li>BlessingSealCorruptionStatus__UnsealBlessingsInternal · <a href="BlessingManager.c.html">BlessingManager__AddOrOverrideBlessing</a> (0.5)</li></ul></details><pre><code>
-/* BlessingSealCorruptionStatus__get_SealedAbilitySlot | RVA 0x776720 */
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>BlessingSealCorruptionStatus · SWORN</title><body data-root="../"><article style="margin:2rem auto;padding:0 1rem"><div class="bar"><input type="search" id="search" aria-label="Search the wiki" placeholder="Search the wiki" autocomplete="off"><div id="results" hidden></div></div><a href="../GRAPH.html">Code graph</a><h1>BlessingSealCorruptionStatus</h1><details><summary>Callers (4)</summary><ul><li>BlessingSealCorruptionStatus__Initialize · <a href="BlessingSealCorruption.c.html">BlessingSealCorruption__SealBlessings</a> (0.5)</li><li>BlessingSealCorruptionStatus__UnsealBlessings · <a href="BlessingSealCorruption.c.html">BlessingSealCorruption__UnsealBlessings</a> (0.5)</li><li>BlessingSealCorruptionStatus__UnsealBlessingsInternal · <a href="BlessingSealCorruptionStatus.c.html">BlessingSealCorruptionStatus__HandleRpc</a> (0.85)</li><li>BlessingSealCorruptionStatus__UnsealBlessingsInternal · <a href="BlessingSealCorruptionStatus.c.html">BlessingSealCorruptionStatus__SyncUnsealBlessings_INVOKE</a> (0.85)</li></ul></details><details><summary>Callees (16)</summary><ul><li>BlessingSealCorruptionStatus__HandleRpc · <a href="BlessingSealCorruptionStatus.c.html">BlessingSealCorruptionStatus__UnsealBlessingsInternal</a> (0.85)</li><li>BlessingSealCorruptionStatus__OnOwnerDespawned · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingSealCorruptionStatus__OnOwnerSpawned · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingSealCorruptionStatus__OnOwnerSpawned · <a href="BlessingManager.c.html">BlessingManager__AddOrOverrideBlessing</a> (0.5)</li><li>BlessingSealCorruptionStatus__OnSetup · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingSealCorruptionStatus__OnStart · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingSealCorruptionStatus__OnStart · <a href="BlessingManager.c.html">BlessingManager__RemoveBlessing</a> (0.5)</li><li>BlessingSealCorruptionStatus__OnStart · <a href="BlessingManager.c.html">BlessingManager__add_BlessingRemoved</a> (0.5)</li><li>BlessingSealCorruptionStatus__OnStart · <a href="BlessingManager.c.html">BlessingManager__remove_BlessingRemoved</a> (0.5)</li><li>BlessingSealCorruptionStatus__OnStop · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingSealCorruptionStatus__SealBlessings · <a href="BlessingManager.c.html">BlessingManager__RemoveBlessing</a> (0.5)</li><li>BlessingSealCorruptionStatus__SealBlessings · <a href="BlessingManager.c.html">BlessingManager__add_BlessingRemoved</a> (0.5)</li><li>BlessingSealCorruptionStatus__SealBlessings · <a href="BlessingManager.c.html">BlessingManager__remove_BlessingRemoved</a> (0.5)</li><li>BlessingSealCorruptionStatus__SyncUnsealBlessings_INVOKE · <a href="BlessingSealCorruptionStatus.c.html">BlessingSealCorruptionStatus__UnsealBlessingsInternal</a> (0.85)</li><li>BlessingSealCorruptionStatus__UnsealBlessings · <a href="BlessingManager.c.html">BlessingManager__AddOrOverrideBlessing</a> (0.5)</li><li>BlessingSealCorruptionStatus__UnsealBlessingsInternal · <a href="BlessingManager.c.html">BlessingManager__AddOrOverrideBlessing</a> (0.5)</li></ul></details><pre><code>
+<span id="rva-0x776720">/* BlessingSealCorruptionStatus__get_SealedAbilitySlot | RVA 0x776720 */</span>
 
 undefined4 BlessingSealCorruptionStatus__get_SealedAbilitySlot(longlong param_1)
 
@@ -8,7 +8,7 @@ undefined4 BlessingSealCorruptionStatus__get_SealedAbilitySlot(longlong param_1)
 }
 
 
-/* BlessingSealCorruptionStatus__Initialize | RVA 0xd50a80 */
+<span id="rva-0xd50a80">/* BlessingSealCorruptionStatus__Initialize | RVA 0xd50a80 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -54,7 +54,7 @@ void BlessingSealCorruptionStatus__Initialize(longlong param_1,undefined4 param_
 }
 
 
-/* BlessingSealCorruptionStatus__UnsealBlessings | RVA 0xd52020 */
+<span id="rva-0xd52020">/* BlessingSealCorruptionStatus__UnsealBlessings | RVA 0xd52020 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -209,7 +209,7 @@ void BlessingSealCorruptionStatus__UnsealBlessings(longlong *param_1)
 }
 
 
-/* BlessingSealCorruptionStatus__OnStart | RVA 0xd51000 */
+<span id="rva-0xd51000">/* BlessingSealCorruptionStatus__OnStart | RVA 0xd51000 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -364,7 +364,7 @@ DAT_180d5179a:
 }
 
 
-/* BlessingSealCorruptionStatus__OnSetup | RVA 0xd50eb0 */
+<span id="rva-0xd50eb0">/* BlessingSealCorruptionStatus__OnSetup | RVA 0xd50eb0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -414,7 +414,7 @@ void BlessingSealCorruptionStatus__OnSetup(longlong *param_1)
 }
 
 
-/* BlessingSealCorruptionStatus__OnStop | RVA 0xd51050 */
+<span id="rva-0xd51050">/* BlessingSealCorruptionStatus__OnStop | RVA 0xd51050 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -454,7 +454,7 @@ void BlessingSealCorruptionStatus__OnStop(longlong param_1)
 }
 
 
-/* BlessingSealCorruptionStatus__OnOwnerSpawned | RVA 0xd50e40 */
+<span id="rva-0xd50e40">/* BlessingSealCorruptionStatus__OnOwnerSpawned | RVA 0xd50e40 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -618,7 +618,7 @@ void BlessingSealCorruptionStatus__OnOwnerSpawned(longlong *param_1)
 }
 
 
-/* BlessingSealCorruptionStatus__OnOwnerDespawned | RVA 0xd50da0 */
+<span id="rva-0xd50da0">/* BlessingSealCorruptionStatus__OnOwnerDespawned | RVA 0xd50da0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -671,7 +671,7 @@ void BlessingSealCorruptionStatus__OnOwnerDespawned(longlong *param_1)
 }
 
 
-/* BlessingSealCorruptionStatus__InitializeInternal | RVA 0xd50a10 */
+<span id="rva-0xd50a10">/* BlessingSealCorruptionStatus__InitializeInternal | RVA 0xd50a10 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -698,7 +698,7 @@ void BlessingSealCorruptionStatus__InitializeInternal(longlong param_1,undefined
 }
 
 
-/* BlessingSealCorruptionStatus__SealBlessings | RVA 0xd513a0 */
+<span id="rva-0xd513a0">/* BlessingSealCorruptionStatus__SealBlessings | RVA 0xd513a0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -842,7 +842,7 @@ DAT_180d5179a:
 }
 
 
-/* BlessingSealCorruptionStatus__OnBlessingRemoved | RVA 0xd50b90 */
+<span id="rva-0xd50b90">/* BlessingSealCorruptionStatus__OnBlessingRemoved | RVA 0xd50b90 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -951,7 +951,7 @@ void BlessingSealCorruptionStatus__OnBlessingRemoved
 }
 
 
-/* BlessingSealCorruptionStatus__UnsealBlessingsInternal | RVA 0xd51c80 */
+<span id="rva-0xd51c80">/* BlessingSealCorruptionStatus__UnsealBlessingsInternal | RVA 0xd51c80 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -1090,7 +1090,7 @@ void BlessingSealCorruptionStatus__UnsealBlessingsInternal(longlong *param_1)
 }
 
 
-/* BlessingSealCorruptionStatus__PlaySealingEmote | RVA 0xd51120 */
+<span id="rva-0xd51120">/* BlessingSealCorruptionStatus__PlaySealingEmote | RVA 0xd51120 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -1148,7 +1148,7 @@ void BlessingSealCorruptionStatus__PlaySealingEmote(longlong *param_1)
 }
 
 
-/* BlessingSealCorruptionStatus__PlayUnsealingEmote | RVA 0xd51260 */
+<span id="rva-0xd51260">/* BlessingSealCorruptionStatus__PlayUnsealingEmote | RVA 0xd51260 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -1206,7 +1206,7 @@ void BlessingSealCorruptionStatus__PlayUnsealingEmote(longlong *param_1)
 }
 
 
-/* BlessingSealCorruptionStatus__SyncInitialize | RVA 0xd51980 */
+<span id="rva-0xd51980">/* BlessingSealCorruptionStatus__SyncInitialize | RVA 0xd51980 */</span>
 
 void BlessingSealCorruptionStatus__SyncInitialize
                (undefined8 param_1,undefined4 param_2,undefined4 *param_3)
@@ -1238,7 +1238,7 @@ void BlessingSealCorruptionStatus__SyncInitialize
 }
 
 
-/* BlessingSealCorruptionStatus__SyncUnsealBlessings | RVA 0xd51bc0 */
+<span id="rva-0xd51bc0">/* BlessingSealCorruptionStatus__SyncUnsealBlessings | RVA 0xd51bc0 */</span>
 
 void BlessingSealCorruptionStatus__SyncUnsealBlessings(undefined8 param_1,undefined4 *param_2)
 
@@ -1269,7 +1269,7 @@ void BlessingSealCorruptionStatus__SyncUnsealBlessings(undefined8 param_1,undefi
 }
 
 
-/* BlessingSealCorruptionStatus__HandleRpc | RVA 0xd50640 */
+<span id="rva-0xd50640">/* BlessingSealCorruptionStatus__HandleRpc | RVA 0xd50640 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -1419,7 +1419,7 @@ BlessingSealCorruptionStatus__HandleRpc
 }
 
 
-/* BlessingSealCorruptionStatus__SyncInitialize_INVOKE | RVA 0xd517b0 */
+<span id="rva-0xd517b0">/* BlessingSealCorruptionStatus__SyncInitialize_INVOKE | RVA 0xd517b0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -1497,7 +1497,7 @@ void BlessingSealCorruptionStatus__SyncInitialize_INVOKE
 }
 
 
-/* BlessingSealCorruptionStatus__SyncUnsealBlessings_INVOKE | RVA 0xd51a30 */
+<span id="rva-0xd51a30">/* BlessingSealCorruptionStatus__SyncUnsealBlessings_INVOKE | RVA 0xd51a30 */</span>
 
 void BlessingSealCorruptionStatus__SyncUnsealBlessings_INVOKE(longlong *param_1,longlong param_2)
 
@@ -1559,4 +1559,4 @@ void BlessingSealCorruptionStatus__SyncUnsealBlessings_INVOKE(longlong *param_1,
   return;
 }
 
-</code></pre></article></html>
+</code></pre></article><script src="../search.js"></script></body></html>

@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>TomeHeavyDamageRampingStatusBehavior · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>TomeHeavyDamageRampingStatusBehavior</h1><details><summary>Callers (11)</summary><ul><li>TomeHeavyDamageRampingStatusBehavior__Initialize · <a href="TomeHeavyDamageRampingBlessing.c.html">TomeHeavyDamageRampingBlessing__OnAdd</a> (0.5)</li><li>TomeHeavyDamageRampingStatusBehavior__SyncInitialize · <a href="TomeHeavyDamageRampingStatusBehavior.c.html">TomeHeavyDamageRampingStatusBehavior__HandleRpc</a> (0.85)</li><li>TomeHeavyDamageRampingStatusBehavior__SyncInitialize · <a href="TomeHeavyDamageRampingStatusBehavior.c.html">TomeHeavyDamageRampingStatusBehavior__SyncInitialize_INVOKE</a> (0.85)</li><li>TomeHeavyDamageRampingStatusBehavior__get_Charges · <a href="AbilityUtils.c.html">AbilityUtils__AbilityHit</a> (0.5)</li><li>TomeHeavyDamageRampingStatusBehavior__get_Charges · <a href="BlessingGenerator.c.html">BlessingGenerator__GenerateSwordInTheStoneBlessings</a> (0.5)</li><li>TomeHeavyDamageRampingStatusBehavior__get_Charges · <a href="HeavyAttackReplacementWeaponUpgrade.c.html">HeavyAttackReplacementWeaponUpgrade__OnWeaponMetaUpgradeDeactivated</a> (0.5)</li><li>TomeHeavyDamageRampingStatusBehavior__get_Charges · <a href="MeleeAbilityBehaviour.c.html">MeleeAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>TomeHeavyDamageRampingStatusBehavior__get_Charges · <a href="StaffNovaAbilityBehaviour.c.html">StaffNovaAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>TomeHeavyDamageRampingStatusBehavior__get_Charges · <a href="WeaponBlessing.c.html">WeaponBlessing__IsValid</a> (0.5)</li><li>TomeHeavyDamageRampingStatusBehavior__get_Charges · <a href="WeaponBlessingSkillTreeNode.c.html">WeaponBlessingSkillTreeNode__OnInitialize</a> (0.5)</li><li>TomeHeavyDamageRampingStatusBehavior__get_Charges · <a href="WeaponCreativeUIModule.c.html">WeaponCreativeUIModule__UpdateWeaponIcons</a> (0.5)</li></ul></details><details><summary>Callees (4)</summary><ul><li>TomeHeavyDamageRampingStatusBehavior__HandleRpc · <a href="TomeHeavyDamageRampingStatusBehavior.c.html">TomeHeavyDamageRampingStatusBehavior__SyncInitialize</a> (0.85)</li><li>TomeHeavyDamageRampingStatusBehavior__OnStart · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>TomeHeavyDamageRampingStatusBehavior__OnStop · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>TomeHeavyDamageRampingStatusBehavior__SyncInitialize_INVOKE · <a href="TomeHeavyDamageRampingStatusBehavior.c.html">TomeHeavyDamageRampingStatusBehavior__SyncInitialize</a> (0.85)</li></ul></details><pre><code>
-/* TomeHeavyDamageRampingStatusBehavior__OnResolveOutgoingDamage | RVA 0xdea5c0 */
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>TomeHeavyDamageRampingStatusBehavior · SWORN</title><body data-root="../"><article style="margin:2rem auto;padding:0 1rem"><div class="bar"><input type="search" id="search" aria-label="Search the wiki" placeholder="Search the wiki" autocomplete="off"><div id="results" hidden></div></div><a href="../GRAPH.html">Code graph</a><h1>TomeHeavyDamageRampingStatusBehavior</h1><details><summary>Callers (11)</summary><ul><li>TomeHeavyDamageRampingStatusBehavior__Initialize · <a href="TomeHeavyDamageRampingBlessing.c.html">TomeHeavyDamageRampingBlessing__OnAdd</a> (0.5)</li><li>TomeHeavyDamageRampingStatusBehavior__SyncInitialize · <a href="TomeHeavyDamageRampingStatusBehavior.c.html">TomeHeavyDamageRampingStatusBehavior__HandleRpc</a> (0.85)</li><li>TomeHeavyDamageRampingStatusBehavior__SyncInitialize · <a href="TomeHeavyDamageRampingStatusBehavior.c.html">TomeHeavyDamageRampingStatusBehavior__SyncInitialize_INVOKE</a> (0.85)</li><li>TomeHeavyDamageRampingStatusBehavior__get_Charges · <a href="AbilityUtils.c.html">AbilityUtils__AbilityHit</a> (0.5)</li><li>TomeHeavyDamageRampingStatusBehavior__get_Charges · <a href="BlessingGenerator.c.html">BlessingGenerator__GenerateSwordInTheStoneBlessings</a> (0.5)</li><li>TomeHeavyDamageRampingStatusBehavior__get_Charges · <a href="HeavyAttackReplacementWeaponUpgrade.c.html">HeavyAttackReplacementWeaponUpgrade__OnWeaponMetaUpgradeDeactivated</a> (0.5)</li><li>TomeHeavyDamageRampingStatusBehavior__get_Charges · <a href="MeleeAbilityBehaviour.c.html">MeleeAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>TomeHeavyDamageRampingStatusBehavior__get_Charges · <a href="StaffNovaAbilityBehaviour.c.html">StaffNovaAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>TomeHeavyDamageRampingStatusBehavior__get_Charges · <a href="WeaponBlessing.c.html">WeaponBlessing__IsValid</a> (0.5)</li><li>TomeHeavyDamageRampingStatusBehavior__get_Charges · <a href="WeaponBlessingSkillTreeNode.c.html">WeaponBlessingSkillTreeNode__OnInitialize</a> (0.5)</li><li>TomeHeavyDamageRampingStatusBehavior__get_Charges · <a href="WeaponCreativeUIModule.c.html">WeaponCreativeUIModule__UpdateWeaponIcons</a> (0.5)</li></ul></details><details><summary>Callees (4)</summary><ul><li>TomeHeavyDamageRampingStatusBehavior__HandleRpc · <a href="TomeHeavyDamageRampingStatusBehavior.c.html">TomeHeavyDamageRampingStatusBehavior__SyncInitialize</a> (0.85)</li><li>TomeHeavyDamageRampingStatusBehavior__OnStart · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>TomeHeavyDamageRampingStatusBehavior__OnStop · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>TomeHeavyDamageRampingStatusBehavior__SyncInitialize_INVOKE · <a href="TomeHeavyDamageRampingStatusBehavior.c.html">TomeHeavyDamageRampingStatusBehavior__SyncInitialize</a> (0.85)</li></ul></details><pre><code>
+<span id="rva-0xdea5c0">/* TomeHeavyDamageRampingStatusBehavior__OnResolveOutgoingDamage | RVA 0xdea5c0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -16,7 +16,7 @@ void TomeHeavyDamageRampingStatusBehavior__OnResolveOutgoingDamage
 }
 
 
-/* TomeHeavyDamageRampingStatusBehavior__get_Icon | RVA 0xdeabc0 */
+<span id="rva-0xdeabc0">/* TomeHeavyDamageRampingStatusBehavior__get_Icon | RVA 0xdeabc0 */</span>
 
 undefined8 TomeHeavyDamageRampingStatusBehavior__get_Icon(longlong param_1)
 
@@ -38,7 +38,7 @@ undefined8 TomeHeavyDamageRampingStatusBehavior__get_Icon(longlong param_1)
 }
 
 
-/* TomeHeavyDamageRampingStatusBehavior__get_Charges | RVA 0xb4def0 */
+<span id="rva-0xb4def0">/* TomeHeavyDamageRampingStatusBehavior__get_Charges | RVA 0xb4def0 */</span>
 
 undefined4 TomeHeavyDamageRampingStatusBehavior__get_Charges(longlong param_1)
 
@@ -47,7 +47,7 @@ undefined4 TomeHeavyDamageRampingStatusBehavior__get_Charges(longlong param_1)
 }
 
 
-/* TomeHeavyDamageRampingStatusBehavior__Initialize | RVA 0xdea4b0 */
+<span id="rva-0xdea4b0">/* TomeHeavyDamageRampingStatusBehavior__Initialize | RVA 0xdea4b0 */</span>
 
 void TomeHeavyDamageRampingStatusBehavior__Initialize(longlong *param_1,undefined4 param_2)
 
@@ -83,7 +83,7 @@ void TomeHeavyDamageRampingStatusBehavior__Initialize(longlong *param_1,undefine
 }
 
 
-/* TomeHeavyDamageRampingStatusBehavior__OnStart | RVA 0xdea5a0 */
+<span id="rva-0xdea5a0">/* TomeHeavyDamageRampingStatusBehavior__OnStart | RVA 0xdea5a0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -175,7 +175,7 @@ longlong * TomeHeavyDamageRampingStatusBehavior__OnStart(longlong *param_1)
 }
 
 
-/* TomeHeavyDamageRampingStatusBehavior__OnStop | RVA 0xdea5f0 */
+<span id="rva-0xdea5f0">/* TomeHeavyDamageRampingStatusBehavior__OnStop | RVA 0xdea5f0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -267,7 +267,7 @@ longlong * TomeHeavyDamageRampingStatusBehavior__OnStop(longlong *param_1)
 }
 
 
-/* TomeHeavyDamageRampingStatusBehavior__SetUpStatus | RVA 0xdea7d0 */
+<span id="rva-0xdea7d0">/* TomeHeavyDamageRampingStatusBehavior__SetUpStatus | RVA 0xdea7d0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -358,7 +358,7 @@ longlong * TomeHeavyDamageRampingStatusBehavior__SetUpStatus(longlong *param_1)
 }
 
 
-/* TomeHeavyDamageRampingStatusBehavior__OnLevelComplete | RVA 0xdea590 */
+<span id="rva-0xdea590">/* TomeHeavyDamageRampingStatusBehavior__OnLevelComplete | RVA 0xdea590 */</span>
 
 void TomeHeavyDamageRampingStatusBehavior__OnLevelComplete(longlong param_1)
 
@@ -368,7 +368,7 @@ void TomeHeavyDamageRampingStatusBehavior__OnLevelComplete(longlong param_1)
 }
 
 
-/* TomeHeavyDamageRampingStatusBehavior__InitializeInternal | RVA 0xd7bcc0 */
+<span id="rva-0xd7bcc0">/* TomeHeavyDamageRampingStatusBehavior__InitializeInternal | RVA 0xd7bcc0 */</span>
 
 void TomeHeavyDamageRampingStatusBehavior__InitializeInternal(longlong *param_1,undefined4 param_2)
 
@@ -382,7 +382,7 @@ void TomeHeavyDamageRampingStatusBehavior__InitializeInternal(longlong *param_1,
 }
 
 
-/* TomeHeavyDamageRampingStatusBehavior__SyncInitialize | RVA 0xdeaac0 */
+<span id="rva-0xdeaac0">/* TomeHeavyDamageRampingStatusBehavior__SyncInitialize | RVA 0xdeaac0 */</span>
 
 void TomeHeavyDamageRampingStatusBehavior__SyncInitialize
                (undefined8 param_1,undefined4 param_2,undefined4 *param_3)
@@ -414,7 +414,7 @@ void TomeHeavyDamageRampingStatusBehavior__SyncInitialize
 }
 
 
-/* TomeHeavyDamageRampingStatusBehavior__HandleRpc | RVA 0xdea2f0 */
+<span id="rva-0xdea2f0">/* TomeHeavyDamageRampingStatusBehavior__HandleRpc | RVA 0xdea2f0 */</span>
 
 undefined8
 TomeHeavyDamageRampingStatusBehavior__HandleRpc
@@ -501,7 +501,7 @@ TomeHeavyDamageRampingStatusBehavior__HandleRpc
 }
 
 
-/* TomeHeavyDamageRampingStatusBehavior__SyncInitialize_INVOKE | RVA 0xdea9b0 */
+<span id="rva-0xdea9b0">/* TomeHeavyDamageRampingStatusBehavior__SyncInitialize_INVOKE | RVA 0xdea9b0 */</span>
 
 void TomeHeavyDamageRampingStatusBehavior__SyncInitialize_INVOKE
                (longlong param_1,undefined8 param_2,longlong param_3)
@@ -556,4 +556,4 @@ void TomeHeavyDamageRampingStatusBehavior__SyncInitialize_INVOKE
   return;
 }
 
-</code></pre></article></html>
+</code></pre></article><script src="../search.js"></script></body></html>

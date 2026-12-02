@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>WeaponInfoList · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>WeaponInfoList</h1><details><summary>Callers (24)</summary><ul><li>WeaponInfoList__GetInfo · <a href="AbilityUtils.c.html">AbilityUtils__AbilityHit</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="BlessingGenerator.c.html">BlessingGenerator__GenerateSwordInTheStoneBlessings</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="HeavyAttackReplacementWeaponUpgrade.c.html">HeavyAttackReplacementWeaponUpgrade__OnWeaponMetaUpgradeDeactivated</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="MeleeAbilityBehaviour.c.html">MeleeAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="PlayerWeapon.c.html">PlayerWeapon__ApplyBlessingsInternal</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="PlayerWeapon.c.html">PlayerWeapon__ApplyLoadout</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="PlayerWeapon.c.html">PlayerWeapon__ApplyLoadoutInternal</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="PlayerWeapon.c.html">PlayerWeapon__ApplyStatusInternal</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="PlayerWeapon.c.html">PlayerWeapon__Start</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="StaffNovaAbilityBehaviour.c.html">StaffNovaAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponCreativeUIModule.c.html">WeaponCreativeUIModule__OnOpened</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponCreativeUIModule.c.html">WeaponCreativeUIModule__UpdateBlessingIcons</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponCreativeUIModule.c.html">WeaponCreativeUIModule__UpdateWeaponIcons</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__CancelPurchase</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__Equip</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__OnInteract</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__OnWeaponChanged</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__ShowToolTip</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__UpdateTooltip</a> (0.5)</li><li>WeaponInfoList__GetWeaponsForCharacter · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__OnCharacterChanged</a> (0.5)</li><li>WeaponInfoList__GetWeaponsForCharacter · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__OnPlayerLoadoutUpdated</a> (0.5)</li><li>WeaponInfoList__get_Sword · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__OnDisable</a> (0.5)</li><li>WeaponInfoList__get_Sword · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__OnEnable</a> (0.5)</li><li>WeaponInfoList__get_Weapons · <a href="WeaponCreativeUIModule.c.html">WeaponCreativeUIModule__UpdateWeaponIcons</a> (0.5)</li></ul></details><pre><code>
-/* WeaponInfoList__get_SettingsAddress | RVA 0xcfb030 */
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>WeaponInfoList · SWORN</title><body data-root="../"><article style="margin:2rem auto;padding:0 1rem"><div class="bar"><input type="search" id="search" aria-label="Search the wiki" placeholder="Search the wiki" autocomplete="off"><div id="results" hidden></div></div><a href="../GRAPH.html">Code graph</a><h1>WeaponInfoList</h1><details><summary>Callers (24)</summary><ul><li>WeaponInfoList__GetInfo · <a href="AbilityUtils.c.html">AbilityUtils__AbilityHit</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="BlessingGenerator.c.html">BlessingGenerator__GenerateSwordInTheStoneBlessings</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="HeavyAttackReplacementWeaponUpgrade.c.html">HeavyAttackReplacementWeaponUpgrade__OnWeaponMetaUpgradeDeactivated</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="MeleeAbilityBehaviour.c.html">MeleeAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="PlayerWeapon.c.html">PlayerWeapon__ApplyBlessingsInternal</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="PlayerWeapon.c.html">PlayerWeapon__ApplyLoadout</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="PlayerWeapon.c.html">PlayerWeapon__ApplyLoadoutInternal</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="PlayerWeapon.c.html">PlayerWeapon__ApplyStatusInternal</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="PlayerWeapon.c.html">PlayerWeapon__Start</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="StaffNovaAbilityBehaviour.c.html">StaffNovaAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponCreativeUIModule.c.html">WeaponCreativeUIModule__OnOpened</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponCreativeUIModule.c.html">WeaponCreativeUIModule__UpdateBlessingIcons</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponCreativeUIModule.c.html">WeaponCreativeUIModule__UpdateWeaponIcons</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__CancelPurchase</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__Equip</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__OnInteract</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__OnWeaponChanged</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__ShowToolTip</a> (0.5)</li><li>WeaponInfoList__GetInfo · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__UpdateTooltip</a> (0.5)</li><li>WeaponInfoList__GetWeaponsForCharacter · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__OnCharacterChanged</a> (0.5)</li><li>WeaponInfoList__GetWeaponsForCharacter · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__OnPlayerLoadoutUpdated</a> (0.5)</li><li>WeaponInfoList__get_Sword · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__OnDisable</a> (0.5)</li><li>WeaponInfoList__get_Sword · <a href="WeaponSelectPedestal.c.html">WeaponSelectPedestal__OnEnable</a> (0.5)</li><li>WeaponInfoList__get_Weapons · <a href="WeaponCreativeUIModule.c.html">WeaponCreativeUIModule__UpdateWeaponIcons</a> (0.5)</li></ul></details><pre><code>
+<span id="rva-0xcfb030">/* WeaponInfoList__get_SettingsAddress | RVA 0xcfb030 */</span>
 
 undefined8 WeaponInfoList__get_SettingsAddress(void)
 
@@ -12,7 +12,7 @@ undefined8 WeaponInfoList__get_SettingsAddress(void)
 }
 
 
-/* WeaponInfoList__LoadSettings | RVA 0xcfaaa0 */
+<span id="rva-0xcfaaa0">/* WeaponInfoList__LoadSettings | RVA 0xcfaaa0 */</span>
 
 void WeaponInfoList__LoadSettings(void)
 
@@ -131,7 +131,7 @@ code_r0x00018205ca7a:
 }
 
 
-/* WeaponInfoList__LoadAsync | RVA 0xcfaa00 */
+<span id="rva-0xcfaa00">/* WeaponInfoList__LoadAsync | RVA 0xcfaa00 */</span>
 
 undefined8 * WeaponInfoList__LoadAsync(undefined8 *param_1)
 
@@ -168,7 +168,7 @@ undefined8 * WeaponInfoList__LoadAsync(undefined8 *param_1)
 }
 
 
-/* WeaponInfoList__get_Weapons | RVA 0xcfb1f0 */
+<span id="rva-0xcfb1f0">/* WeaponInfoList__get_Weapons | RVA 0xcfb1f0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -186,7 +186,7 @@ undefined8 WeaponInfoList__get_Weapons(void)
 }
 
 
-/* WeaponInfoList__get_Sword | RVA 0xcfb100 */
+<span id="rva-0xcfb100">/* WeaponInfoList__get_Sword | RVA 0xcfb100 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -210,7 +210,7 @@ undefined8 WeaponInfoList__get_Sword(void)
 }
 
 
-/* WeaponInfoList__get_Bow | RVA 0xcfac20 */
+<span id="rva-0xcfac20">/* WeaponInfoList__get_Bow | RVA 0xcfac20 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -234,7 +234,7 @@ undefined8 WeaponInfoList__get_Bow(void)
 }
 
 
-/* WeaponInfoList__get_Hammer | RVA 0xcfae50 */
+<span id="rva-0xcfae50">/* WeaponInfoList__get_Hammer | RVA 0xcfae50 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -258,7 +258,7 @@ undefined8 WeaponInfoList__get_Hammer(void)
 }
 
 
-/* WeaponInfoList__get_Wand | RVA 0xcfb1a0 */
+<span id="rva-0xcfb1a0">/* WeaponInfoList__get_Wand | RVA 0xcfb1a0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -282,7 +282,7 @@ undefined8 WeaponInfoList__get_Wand(void)
 }
 
 
-/* WeaponInfoList__get_Staff | RVA 0xcfb0b0 */
+<span id="rva-0xcfb0b0">/* WeaponInfoList__get_Staff | RVA 0xcfb0b0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -306,7 +306,7 @@ undefined8 WeaponInfoList__get_Staff(void)
 }
 
 
-/* WeaponInfoList__get_Claws | RVA 0xcfad10 */
+<span id="rva-0xcfad10">/* WeaponInfoList__get_Claws | RVA 0xcfad10 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -330,7 +330,7 @@ undefined8 WeaponInfoList__get_Claws(void)
 }
 
 
-/* WeaponInfoList__get_Scythe | RVA 0xcfafe0 */
+<span id="rva-0xcfafe0">/* WeaponInfoList__get_Scythe | RVA 0xcfafe0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -354,7 +354,7 @@ undefined8 WeaponInfoList__get_Scythe(void)
 }
 
 
-/* WeaponInfoList__get_Greathammer | RVA 0xcfadb0 */
+<span id="rva-0xcfadb0">/* WeaponInfoList__get_Greathammer | RVA 0xcfadb0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -378,7 +378,7 @@ undefined8 WeaponInfoList__get_Greathammer(void)
 }
 
 
-/* WeaponInfoList__get_Spear | RVA 0xcfb060 */
+<span id="rva-0xcfb060">/* WeaponInfoList__get_Spear | RVA 0xcfb060 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -402,7 +402,7 @@ undefined8 WeaponInfoList__get_Spear(void)
 }
 
 
-/* WeaponInfoList__get_Lance | RVA 0xcfaef0 */
+<span id="rva-0xcfaef0">/* WeaponInfoList__get_Lance | RVA 0xcfaef0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -426,7 +426,7 @@ undefined8 WeaponInfoList__get_Lance(void)
 }
 
 
-/* WeaponInfoList__get_HandCannon | RVA 0xcfaea0 */
+<span id="rva-0xcfaea0">/* WeaponInfoList__get_HandCannon | RVA 0xcfaea0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -450,7 +450,7 @@ undefined8 WeaponInfoList__get_HandCannon(void)
 }
 
 
-/* WeaponInfoList__get_Chakrams | RVA 0xcfac70 */
+<span id="rva-0xcfac70">/* WeaponInfoList__get_Chakrams | RVA 0xcfac70 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -474,7 +474,7 @@ undefined8 WeaponInfoList__get_Chakrams(void)
 }
 
 
-/* WeaponInfoList__get_BombBow | RVA 0xcfabd0 */
+<span id="rva-0xcfabd0">/* WeaponInfoList__get_BombBow | RVA 0xcfabd0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -498,7 +498,7 @@ undefined8 WeaponInfoList__get_BombBow(void)
 }
 
 
-/* WeaponInfoList__get_Mace | RVA 0xcfaf40 */
+<span id="rva-0xcfaf40">/* WeaponInfoList__get_Mace | RVA 0xcfaf40 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -522,7 +522,7 @@ undefined8 WeaponInfoList__get_Mace(void)
 }
 
 
-/* WeaponInfoList__get_Halberd | RVA 0xcfae00 */
+<span id="rva-0xcfae00">/* WeaponInfoList__get_Halberd | RVA 0xcfae00 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -546,7 +546,7 @@ undefined8 WeaponInfoList__get_Halberd(void)
 }
 
 
-/* WeaponInfoList__get_Chimes | RVA 0xcfacc0 */
+<span id="rva-0xcfacc0">/* WeaponInfoList__get_Chimes | RVA 0xcfacc0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -570,7 +570,7 @@ undefined8 WeaponInfoList__get_Chimes(void)
 }
 
 
-/* WeaponInfoList__get_Tome | RVA 0xcfb150 */
+<span id="rva-0xcfb150">/* WeaponInfoList__get_Tome | RVA 0xcfb150 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -594,7 +594,7 @@ undefined8 WeaponInfoList__get_Tome(void)
 }
 
 
-/* WeaponInfoList__get_Whip | RVA 0xcfb240 */
+<span id="rva-0xcfb240">/* WeaponInfoList__get_Whip | RVA 0xcfb240 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -618,7 +618,7 @@ undefined8 WeaponInfoList__get_Whip(void)
 }
 
 
-/* WeaponInfoList__get_ArcaneBlade | RVA 0xcfab30 */
+<span id="rva-0xcfab30">/* WeaponInfoList__get_ArcaneBlade | RVA 0xcfab30 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -642,7 +642,7 @@ undefined8 WeaponInfoList__get_ArcaneBlade(void)
 }
 
 
-/* WeaponInfoList__get_MagicSpear | RVA 0xcfaf90 */
+<span id="rva-0xcfaf90">/* WeaponInfoList__get_MagicSpear | RVA 0xcfaf90 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -666,7 +666,7 @@ undefined8 WeaponInfoList__get_MagicSpear(void)
 }
 
 
-/* WeaponInfoList__get_BoStaff | RVA 0xcfab80 */
+<span id="rva-0xcfab80">/* WeaponInfoList__get_BoStaff | RVA 0xcfab80 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -690,7 +690,7 @@ undefined8 WeaponInfoList__get_BoStaff(void)
 }
 
 
-/* WeaponInfoList__get_Gauntlets | RVA 0xcfad60 */
+<span id="rva-0xcfad60">/* WeaponInfoList__get_Gauntlets | RVA 0xcfad60 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -714,7 +714,7 @@ undefined8 WeaponInfoList__get_Gauntlets(void)
 }
 
 
-/* WeaponInfoList__GetInfo | RVA 0xcfa570 */
+<span id="rva-0xcfa570">/* WeaponInfoList__GetInfo | RVA 0xcfa570 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -846,7 +846,7 @@ undefined8 WeaponInfoList__GetInfo(int param_1)
 }
 
 
-/* WeaponInfoList__GetWeaponsForCharacter | RVA 0xcfa920 */
+<span id="rva-0xcfa920">/* WeaponInfoList__GetWeaponsForCharacter | RVA 0xcfa920 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -889,4 +889,4 @@ undefined8 WeaponInfoList__GetWeaponsForCharacter(int param_1)
   return uVar2;
 }
 
-</code></pre></article></html>
+</code></pre></article><script src="../search.js"></script></body></html>

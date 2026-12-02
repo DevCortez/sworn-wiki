@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>ArthurDragonBeamFanAbilityBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>ArthurDragonBeamFanAbilityBehaviour</h1><details><summary>Callers (4)</summary><ul><li>ArthurDragonBeamFanAbilityBehaviour__FadeOutBeam · <a href="ArthurDragonBeamFanAbilityBehaviour.c.html">ArthurDragonBeamFanAbilityBehaviour__OnAbilityUpdate</a> (0.85)</li><li>ArthurDragonBeamFanAbilityBehaviour__FadeOutBeam · <a href="ArthurDragonBeamFanAbilityBehaviour.c.html">ArthurDragonBeamFanAbilityBehaviour__OnFreeze</a> (0.85)</li><li>ArthurDragonBeamFanAbilityBehaviour__FadeOutBeam · <a href="ArthurDragonBeamFanAbilityBehaviour.c.html">ArthurDragonBeamFanAbilityBehaviour__OnStunned</a> (0.85)</li><li>ArthurDragonBeamFanAbilityBehaviour__HitLocalPlayer · <a href="ArthurDragonBeamFanAbilityBehaviour.c.html">ArthurDragonBeamFanAbilityBehaviour__OnAbilityUpdate</a> (0.85)</li></ul></details><details><summary>Callees (12)</summary><ul><li>ArthurDragonBeamFanAbilityBehaviour__FadeOutBeam · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>ArthurDragonBeamFanAbilityBehaviour__OnAbilityUpdate · <a href="ArthurDragonBeamFanAbilityBehaviour.c.html">ArthurDragonBeamFanAbilityBehaviour__FadeOutBeam</a> (0.85)</li><li>ArthurDragonBeamFanAbilityBehaviour__OnAbilityUpdate · <a href="ArthurDragonBeamFanAbilityBehaviour.c.html">ArthurDragonBeamFanAbilityBehaviour__HitLocalPlayer</a> (0.85)</li><li>ArthurDragonBeamFanAbilityBehaviour__OnAbilityUpdate · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>ArthurDragonBeamFanAbilityBehaviour__OnAbilityUpdate · <a href="SetMobLookDirectionAbilityBehaviour.c.html">SetMobLookDirectionAbilityBehaviour__OnAbilityUpdate</a> (0.5)</li><li>ArthurDragonBeamFanAbilityBehaviour__OnBehaviourComplete · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>ArthurDragonBeamFanAbilityBehaviour__OnFreeze · <a href="ArthurDragonBeamFanAbilityBehaviour.c.html">ArthurDragonBeamFanAbilityBehaviour__FadeOutBeam</a> (0.85)</li><li>ArthurDragonBeamFanAbilityBehaviour__OnFreeze · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>ArthurDragonBeamFanAbilityBehaviour__OnNotify · <a href="SetMobLookDirectionAbilityBehaviour.c.html">SetMobLookDirectionAbilityBehaviour__OnNotify</a> (0.5)</li><li>ArthurDragonBeamFanAbilityBehaviour__OnPrepareAbility · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>ArthurDragonBeamFanAbilityBehaviour__OnStunned · <a href="ArthurDragonBeamFanAbilityBehaviour.c.html">ArthurDragonBeamFanAbilityBehaviour__FadeOutBeam</a> (0.85)</li><li>ArthurDragonBeamFanAbilityBehaviour__OnStunned · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
-/* ArthurDragonBeamFanAbilityBehaviour__OnPrepareAbility | RVA 0xc9dfe0 */
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>ArthurDragonBeamFanAbilityBehaviour · SWORN</title><body data-root="../"><article style="margin:2rem auto;padding:0 1rem"><div class="bar"><input type="search" id="search" aria-label="Search the wiki" placeholder="Search the wiki" autocomplete="off"><div id="results" hidden></div></div><a href="../GRAPH.html">Code graph</a><h1>ArthurDragonBeamFanAbilityBehaviour</h1><details><summary>Callers (4)</summary><ul><li>ArthurDragonBeamFanAbilityBehaviour__FadeOutBeam · <a href="ArthurDragonBeamFanAbilityBehaviour.c.html">ArthurDragonBeamFanAbilityBehaviour__OnAbilityUpdate</a> (0.85)</li><li>ArthurDragonBeamFanAbilityBehaviour__FadeOutBeam · <a href="ArthurDragonBeamFanAbilityBehaviour.c.html">ArthurDragonBeamFanAbilityBehaviour__OnFreeze</a> (0.85)</li><li>ArthurDragonBeamFanAbilityBehaviour__FadeOutBeam · <a href="ArthurDragonBeamFanAbilityBehaviour.c.html">ArthurDragonBeamFanAbilityBehaviour__OnStunned</a> (0.85)</li><li>ArthurDragonBeamFanAbilityBehaviour__HitLocalPlayer · <a href="ArthurDragonBeamFanAbilityBehaviour.c.html">ArthurDragonBeamFanAbilityBehaviour__OnAbilityUpdate</a> (0.85)</li></ul></details><details><summary>Callees (12)</summary><ul><li>ArthurDragonBeamFanAbilityBehaviour__FadeOutBeam · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>ArthurDragonBeamFanAbilityBehaviour__OnAbilityUpdate · <a href="ArthurDragonBeamFanAbilityBehaviour.c.html">ArthurDragonBeamFanAbilityBehaviour__FadeOutBeam</a> (0.85)</li><li>ArthurDragonBeamFanAbilityBehaviour__OnAbilityUpdate · <a href="ArthurDragonBeamFanAbilityBehaviour.c.html">ArthurDragonBeamFanAbilityBehaviour__HitLocalPlayer</a> (0.85)</li><li>ArthurDragonBeamFanAbilityBehaviour__OnAbilityUpdate · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>ArthurDragonBeamFanAbilityBehaviour__OnAbilityUpdate · <a href="SetMobLookDirectionAbilityBehaviour.c.html">SetMobLookDirectionAbilityBehaviour__OnAbilityUpdate</a> (0.5)</li><li>ArthurDragonBeamFanAbilityBehaviour__OnBehaviourComplete · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>ArthurDragonBeamFanAbilityBehaviour__OnFreeze · <a href="ArthurDragonBeamFanAbilityBehaviour.c.html">ArthurDragonBeamFanAbilityBehaviour__FadeOutBeam</a> (0.85)</li><li>ArthurDragonBeamFanAbilityBehaviour__OnFreeze · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>ArthurDragonBeamFanAbilityBehaviour__OnNotify · <a href="SetMobLookDirectionAbilityBehaviour.c.html">SetMobLookDirectionAbilityBehaviour__OnNotify</a> (0.5)</li><li>ArthurDragonBeamFanAbilityBehaviour__OnPrepareAbility · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>ArthurDragonBeamFanAbilityBehaviour__OnStunned · <a href="ArthurDragonBeamFanAbilityBehaviour.c.html">ArthurDragonBeamFanAbilityBehaviour__FadeOutBeam</a> (0.85)</li><li>ArthurDragonBeamFanAbilityBehaviour__OnStunned · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+<span id="rva-0xc9dfe0">/* ArthurDragonBeamFanAbilityBehaviour__OnPrepareAbility | RVA 0xc9dfe0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -101,7 +101,7 @@ code_r0x000180c9e2f7:
 }
 
 
-/* ArthurDragonBeamFanAbilityBehaviour__OnStunned | RVA 0xc9e300 */
+<span id="rva-0xc9e300">/* ArthurDragonBeamFanAbilityBehaviour__OnStunned | RVA 0xc9e300 */</span>
 
 void ArthurDragonBeamFanAbilityBehaviour__OnStunned(longlong param_1)
 
@@ -151,7 +151,7 @@ code_r0x000180c9e434:
 }
 
 
-/* ArthurDragonBeamFanAbilityBehaviour__OnFreeze | RVA 0xc9ddd0 */
+<span id="rva-0xc9ddd0">/* ArthurDragonBeamFanAbilityBehaviour__OnFreeze | RVA 0xc9ddd0 */</span>
 
 void ArthurDragonBeamFanAbilityBehaviour__OnFreeze(longlong param_1)
 
@@ -201,7 +201,7 @@ code_r0x000180c9df04:
 }
 
 
-/* ArthurDragonBeamFanAbilityBehaviour__OnBehaviourComplete | RVA 0xc9dc50 */
+<span id="rva-0xc9dc50">/* ArthurDragonBeamFanAbilityBehaviour__OnBehaviourComplete | RVA 0xc9dc50 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -270,7 +270,7 @@ code_r0x000180c9ddb0:
 }
 
 
-/* ArthurDragonBeamFanAbilityBehaviour__OnAbilityUpdate | RVA 0xc9d040 */
+<span id="rva-0xc9d040">/* ArthurDragonBeamFanAbilityBehaviour__OnAbilityUpdate | RVA 0xc9d040 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -693,7 +693,7 @@ code_r0x000180c9dc3c:
 }
 
 
-/* ArthurDragonBeamFanAbilityBehaviour__HitLocalPlayer | RVA 0xc9cd10 */
+<span id="rva-0xc9cd10">/* ArthurDragonBeamFanAbilityBehaviour__HitLocalPlayer | RVA 0xc9cd10 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -812,7 +812,7 @@ code_r0x000180c9d030:
 }
 
 
-/* ArthurDragonBeamFanAbilityBehaviour__OnNotify | RVA 0xc9df10 */
+<span id="rva-0xc9df10">/* ArthurDragonBeamFanAbilityBehaviour__OnNotify | RVA 0xc9df10 */</span>
 
 void ArthurDragonBeamFanAbilityBehaviour__OnNotify
                (longlong param_1,undefined4 *param_2,longlong *param_3,undefined8 param_4)
@@ -855,7 +855,7 @@ void ArthurDragonBeamFanAbilityBehaviour__OnNotify
 }
 
 
-/* ArthurDragonBeamFanAbilityBehaviour__FadeOutBeam | RVA 0xc9cb00 */
+<span id="rva-0xc9cb00">/* ArthurDragonBeamFanAbilityBehaviour__FadeOutBeam | RVA 0xc9cb00 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -917,7 +917,7 @@ longlong ArthurDragonBeamFanAbilityBehaviour__FadeOutBeam(longlong param_1,undef
 }
 
 
-/* ArthurDragonBeamFanAbilityBehaviour__RotatePointAAroundPointB | RVA 0xc9e440 */
+<span id="rva-0xc9e440">/* ArthurDragonBeamFanAbilityBehaviour__RotatePointAAroundPointB | RVA 0xc9e440 */</span>
 
 undefined8 *
 ArthurDragonBeamFanAbilityBehaviour__RotatePointAAroundPointB
@@ -952,4 +952,4 @@ ArthurDragonBeamFanAbilityBehaviour__RotatePointAAroundPointB
   return param_1;
 }
 
-</code></pre></article></html>
+</code></pre></article><script src="../search.js"></script></body></html>

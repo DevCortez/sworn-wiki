@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>BlessingBannerInteractable · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>BlessingBannerInteractable</h1><details><summary>Callers (3)</summary><ul><li>BlessingBannerInteractable__GetParagonChoiceItem · <a href="BlessingBannerInteractable.c.html">BlessingBannerInteractable__Reroll</a> (0.85)</li><li>BlessingBannerInteractable__GetParagonChoiceItem · <a href="BlessingBannerInteractable.c.html">BlessingBannerInteractable__SetChoiceItemData</a> (0.85)</li><li>BlessingBannerInteractable__Reroll · <a href="BlessingBannerInteractable.c.html">BlessingBannerInteractable__OnRerollClicked</a> (0.85)</li></ul></details><details><summary>Callees (13)</summary><ul><li>BlessingBannerInteractable__Awake · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingBannerInteractable__ChoiceItemRunComplete · <a href="BlessingBannerWorldChoiceItem.c.html">BlessingBannerWorldChoiceItem__remove_OnRunComplete</a> (0.5)</li><li>BlessingBannerInteractable__EnableRerollButton · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingBannerInteractable__GetParagonChoiceItem · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingBannerInteractable__GetParagonChoiceItem · <a href="BlessingGenerator.c.html">BlessingGenerator__SelectParagonType</a> (0.5)</li><li>BlessingBannerInteractable__OnFaeSelectionComplete · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingBannerInteractable__OnReroll · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingBannerInteractable__OnRerollClicked · <a href="BlessingBannerInteractable.c.html">BlessingBannerInteractable__Reroll</a> (0.85)</li><li>BlessingBannerInteractable__OnStartInteractAbility · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingBannerInteractable__PlaceChoiceItems · <a href="BlessingBannerWorldChoiceItem.c.html">BlessingBannerWorldChoiceItem__RunSpawn</a> (0.5)</li><li>BlessingBannerInteractable__Reroll · <a href="BlessingBannerInteractable.c.html">BlessingBannerInteractable__GetParagonChoiceItem</a> (0.85)</li><li>BlessingBannerInteractable__SetChoiceItemData · <a href="BlessingBannerInteractable.c.html">BlessingBannerInteractable__GetParagonChoiceItem</a> (0.85)</li><li>BlessingBannerInteractable__UnbanInteractors · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
-/* BlessingBannerInteractable__get_OnRewardComplete | RVA 0xbe09e0 */
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>BlessingBannerInteractable · SWORN</title><body data-root="../"><article style="margin:2rem auto;padding:0 1rem"><div class="bar"><input type="search" id="search" aria-label="Search the wiki" placeholder="Search the wiki" autocomplete="off"><div id="results" hidden></div></div><a href="../GRAPH.html">Code graph</a><h1>BlessingBannerInteractable</h1><details><summary>Callers (3)</summary><ul><li>BlessingBannerInteractable__GetParagonChoiceItem · <a href="BlessingBannerInteractable.c.html">BlessingBannerInteractable__Reroll</a> (0.85)</li><li>BlessingBannerInteractable__GetParagonChoiceItem · <a href="BlessingBannerInteractable.c.html">BlessingBannerInteractable__SetChoiceItemData</a> (0.85)</li><li>BlessingBannerInteractable__Reroll · <a href="BlessingBannerInteractable.c.html">BlessingBannerInteractable__OnRerollClicked</a> (0.85)</li></ul></details><details><summary>Callees (13)</summary><ul><li>BlessingBannerInteractable__Awake · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingBannerInteractable__ChoiceItemRunComplete · <a href="BlessingBannerWorldChoiceItem.c.html">BlessingBannerWorldChoiceItem__remove_OnRunComplete</a> (0.5)</li><li>BlessingBannerInteractable__EnableRerollButton · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingBannerInteractable__GetParagonChoiceItem · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingBannerInteractable__GetParagonChoiceItem · <a href="BlessingGenerator.c.html">BlessingGenerator__SelectParagonType</a> (0.5)</li><li>BlessingBannerInteractable__OnFaeSelectionComplete · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingBannerInteractable__OnReroll · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingBannerInteractable__OnRerollClicked · <a href="BlessingBannerInteractable.c.html">BlessingBannerInteractable__Reroll</a> (0.85)</li><li>BlessingBannerInteractable__OnStartInteractAbility · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingBannerInteractable__PlaceChoiceItems · <a href="BlessingBannerWorldChoiceItem.c.html">BlessingBannerWorldChoiceItem__RunSpawn</a> (0.5)</li><li>BlessingBannerInteractable__Reroll · <a href="BlessingBannerInteractable.c.html">BlessingBannerInteractable__GetParagonChoiceItem</a> (0.85)</li><li>BlessingBannerInteractable__SetChoiceItemData · <a href="BlessingBannerInteractable.c.html">BlessingBannerInteractable__GetParagonChoiceItem</a> (0.85)</li><li>BlessingBannerInteractable__UnbanInteractors · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+<span id="rva-0xbe09e0">/* BlessingBannerInteractable__get_OnRewardComplete | RVA 0xbe09e0 */</span>
 
 undefined8 BlessingBannerInteractable__get_OnRewardComplete(longlong param_1)
 
@@ -8,7 +8,7 @@ undefined8 BlessingBannerInteractable__get_OnRewardComplete(longlong param_1)
 }
 
 
-/* BlessingBannerInteractable__set_OnRewardComplete | RVA 0xc08110 */
+<span id="rva-0xc08110">/* BlessingBannerInteractable__set_OnRewardComplete | RVA 0xc08110 */</span>
 
 void BlessingBannerInteractable__set_OnRewardComplete(void)
 
@@ -28,7 +28,7 @@ void BlessingBannerInteractable__set_OnRewardComplete(void)
 }
 
 
-/* BlessingBannerInteractable__Awake | RVA 0xc048e0 */
+<span id="rva-0xc048e0">/* BlessingBannerInteractable__Awake | RVA 0xc048e0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -206,7 +206,7 @@ void BlessingBannerInteractable__Awake(longlong param_1)
 }
 
 
-/* BlessingBannerInteractable__OnEnable | RVA 0xc06090 */
+<span id="rva-0xc06090">/* BlessingBannerInteractable__OnEnable | RVA 0xc06090 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -282,7 +282,7 @@ void BlessingBannerInteractable__OnEnable(longlong param_1)
 }
 
 
-/* BlessingBannerInteractable__OnDisable | RVA 0xc05ed0 */
+<span id="rva-0xc05ed0">/* BlessingBannerInteractable__OnDisable | RVA 0xc05ed0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -343,7 +343,7 @@ void BlessingBannerInteractable__OnDisable(longlong param_1)
 }
 
 
-/* BlessingBannerInteractable__OnInteract | RVA 0xc06530 */
+<span id="rva-0xc06530">/* BlessingBannerInteractable__OnInteract | RVA 0xc06530 */</span>
 
 void BlessingBannerInteractable__OnInteract(undefined8 param_1,undefined8 param_2)
 
@@ -395,7 +395,7 @@ void BlessingBannerInteractable__OnInteract(undefined8 param_1,undefined8 param_
 }
 
 
-/* BlessingBannerInteractable__Reroll | RVA 0xc070a0 */
+<span id="rva-0xc070a0">/* BlessingBannerInteractable__Reroll | RVA 0xc070a0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -520,7 +520,7 @@ code_r0x000180c073fa:
 }
 
 
-/* BlessingBannerInteractable__UpdateCurrentFaeSelection | RVA 0xc07f90 */
+<span id="rva-0xc07f90">/* BlessingBannerInteractable__UpdateCurrentFaeSelection | RVA 0xc07f90 */</span>
 
 void BlessingBannerInteractable__UpdateCurrentFaeSelection(longlong param_1,int param_2)
 
@@ -556,7 +556,7 @@ void BlessingBannerInteractable__UpdateCurrentFaeSelection(longlong param_1,int 
 }
 
 
-/* BlessingBannerInteractable__EnableRerollButton | RVA 0xc05220 */
+<span id="rva-0xc05220">/* BlessingBannerInteractable__EnableRerollButton | RVA 0xc05220 */</span>
 
 void BlessingBannerInteractable__EnableRerollButton(undefined8 param_1)
 
@@ -594,7 +594,7 @@ void BlessingBannerInteractable__EnableRerollButton(undefined8 param_1)
 }
 
 
-/* BlessingBannerInteractable__DisableRerollButton | RVA 0xc050b0 */
+<span id="rva-0xc050b0">/* BlessingBannerInteractable__DisableRerollButton | RVA 0xc050b0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -640,7 +640,7 @@ void BlessingBannerInteractable__DisableRerollButton(longlong param_1)
 }
 
 
-/* BlessingBannerInteractable__OnFaeSelectionComplete | RVA 0xc062e0 */
+<span id="rva-0xc062e0">/* BlessingBannerInteractable__OnFaeSelectionComplete | RVA 0xc062e0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -751,7 +751,7 @@ DAT_180c06510:
 }
 
 
-/* BlessingBannerInteractable__OnBlessingSelectionCompleted | RVA 0xc05ec0 */
+<span id="rva-0xc05ec0">/* BlessingBannerInteractable__OnBlessingSelectionCompleted | RVA 0xc05ec0 */</span>
 
 void BlessingBannerInteractable__OnBlessingSelectionCompleted(longlong param_1)
 
@@ -761,7 +761,7 @@ void BlessingBannerInteractable__OnBlessingSelectionCompleted(longlong param_1)
 }
 
 
-/* BlessingBannerInteractable__OnRerollClicked | RVA 0xc06610 */
+<span id="rva-0xc06610">/* BlessingBannerInteractable__OnRerollClicked | RVA 0xc06610 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -940,7 +940,7 @@ LAB_180d0956a:
 }
 
 
-/* BlessingBannerInteractable__OnRerollsChanged | RVA 0xc06770 */
+<span id="rva-0xc06770">/* BlessingBannerInteractable__OnRerollsChanged | RVA 0xc06770 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -983,7 +983,7 @@ void BlessingBannerInteractable__OnRerollsChanged(longlong param_1,int param_2)
 }
 
 
-/* BlessingBannerInteractable__OnReroll | RVA 0xc06690 */
+<span id="rva-0xc06690">/* BlessingBannerInteractable__OnReroll | RVA 0xc06690 */</span>
 
 void BlessingBannerInteractable__OnReroll(longlong param_1)
 
@@ -1031,7 +1031,7 @@ void BlessingBannerInteractable__OnReroll(longlong param_1)
 }
 
 
-/* BlessingBannerInteractable__EnableRerollButtonInternal | RVA 0xc05180 */
+<span id="rva-0xc05180">/* BlessingBannerInteractable__EnableRerollButtonInternal | RVA 0xc05180 */</span>
 
 ulonglong BlessingBannerInteractable__EnableRerollButtonInternal
                     (undefined8 param_1,undefined1 param_2)
@@ -1065,7 +1065,7 @@ ulonglong BlessingBannerInteractable__EnableRerollButtonInternal
 }
 
 
-/* BlessingBannerInteractable__PlayButtonAnimation | RVA 0xc06f80 */
+<span id="rva-0xc06f80">/* BlessingBannerInteractable__PlayButtonAnimation | RVA 0xc06f80 */</span>
 
 ulonglong BlessingBannerInteractable__PlayButtonAnimation(undefined8 param_1)
 
@@ -1095,7 +1095,7 @@ ulonglong BlessingBannerInteractable__PlayButtonAnimation(undefined8 param_1)
 }
 
 
-/* BlessingBannerInteractable__RunSpawnSequence | RVA 0xc074c0 */
+<span id="rva-0xc074c0">/* BlessingBannerInteractable__RunSpawnSequence | RVA 0xc074c0 */</span>
 
 ulonglong BlessingBannerInteractable__RunSpawnSequence(undefined8 param_1,undefined8 param_2)
 
@@ -1129,7 +1129,7 @@ ulonglong BlessingBannerInteractable__RunSpawnSequence(undefined8 param_1,undefi
 }
 
 
-/* BlessingBannerInteractable__OnStartInteractAbility | RVA 0xc06940 */
+<span id="rva-0xc06940">/* BlessingBannerInteractable__OnStartInteractAbility | RVA 0xc06940 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -1223,7 +1223,7 @@ code_r0x000180c06b91:
 }
 
 
-/* BlessingBannerInteractable__OnSetTargeted | RVA 0xc06840 */
+<span id="rva-0xc06840">/* BlessingBannerInteractable__OnSetTargeted | RVA 0xc06840 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -1270,7 +1270,7 @@ void BlessingBannerInteractable__OnSetTargeted(longlong *param_1,longlong param_
 }
 
 
-/* BlessingBannerInteractable__OnBannedInteractor | RVA 0xc05e70 */
+<span id="rva-0xc05e70">/* BlessingBannerInteractable__OnBannedInteractor | RVA 0xc05e70 */</span>
 
 void BlessingBannerInteractable__OnBannedInteractor(longlong param_1,longlong param_2)
 
@@ -1293,7 +1293,7 @@ void BlessingBannerInteractable__OnBannedInteractor(longlong param_1,longlong pa
 }
 
 
-/* BlessingBannerInteractable__PlaceChoiceItems | RVA 0xc06bb0 */
+<span id="rva-0xc06bb0">/* BlessingBannerInteractable__PlaceChoiceItems | RVA 0xc06bb0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -1423,7 +1423,7 @@ void BlessingBannerInteractable__PlaceChoiceItems(longlong param_1)
 }
 
 
-/* BlessingBannerInteractable__DisableChoiceItems | RVA 0xc05050 */
+<span id="rva-0xc05050">/* BlessingBannerInteractable__DisableChoiceItems | RVA 0xc05050 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -1458,7 +1458,7 @@ void BlessingBannerInteractable__DisableChoiceItems(longlong param_1)
 }
 
 
-/* BlessingBannerInteractable__GetSpawnTimelineDuration | RVA 0xc05a80 */
+<span id="rva-0xc05a80">/* BlessingBannerInteractable__GetSpawnTimelineDuration | RVA 0xc05a80 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -1500,7 +1500,7 @@ float BlessingBannerInteractable__GetSpawnTimelineDuration(longlong param_1)
 }
 
 
-/* BlessingBannerInteractable__SetCamera | RVA 0xc07700 */
+<span id="rva-0xc07700">/* BlessingBannerInteractable__SetCamera | RVA 0xc07700 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -1585,7 +1585,7 @@ code_r0x000180a9d6d5:
 }
 
 
-/* BlessingBannerInteractable__ReleaseCamera | RVA 0xc07010 */
+<span id="rva-0xc07010">/* BlessingBannerInteractable__ReleaseCamera | RVA 0xc07010 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -1676,7 +1676,7 @@ code_r0x000180a9d6d5:
 }
 
 
-/* BlessingBannerInteractable__SelectionComplete | RVA 0xc07630 */
+<span id="rva-0xc07630">/* BlessingBannerInteractable__SelectionComplete | RVA 0xc07630 */</span>
 
 void BlessingBannerInteractable__SelectionComplete(longlong *param_1,undefined2 param_2)
 
@@ -1708,7 +1708,7 @@ void BlessingBannerInteractable__SelectionComplete(longlong *param_1,undefined2 
 }
 
 
-/* BlessingBannerInteractable__SelectionCompleteInternal | RVA 0xc07570 */
+<span id="rva-0xc07570">/* BlessingBannerInteractable__SelectionCompleteInternal | RVA 0xc07570 */</span>
 
 void BlessingBannerInteractable__SelectionCompleteInternal(undefined8 param_1,undefined2 param_2)
 
@@ -1755,7 +1755,7 @@ void BlessingBannerInteractable__SelectionCompleteInternal(undefined8 param_1,un
 }
 
 
-/* BlessingBannerInteractable__UnbanInteractors | RVA 0xc07d90 */
+<span id="rva-0xc07d90">/* BlessingBannerInteractable__UnbanInteractors | RVA 0xc07d90 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -1836,7 +1836,7 @@ code_r0x000180c07f73:
 }
 
 
-/* BlessingBannerInteractable__SetChoiceItemData | RVA 0xc07760 */
+<span id="rva-0xc07760">/* BlessingBannerInteractable__SetChoiceItemData | RVA 0xc07760 */</span>
 
 void BlessingBannerInteractable__SetChoiceItemData
                (longlong param_1,undefined8 param_2,undefined8 param_3,undefined8 param_4)
@@ -1922,7 +1922,7 @@ code_r0x000180c07944:
 }
 
 
-/* BlessingBannerInteractable__ChoiceItemRunComplete | RVA 0xc04e70 */
+<span id="rva-0xc04e70">/* BlessingBannerInteractable__ChoiceItemRunComplete | RVA 0xc04e70 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -1983,7 +1983,7 @@ void BlessingBannerInteractable__ChoiceItemRunComplete(longlong param_1)
 }
 
 
-/* BlessingBannerInteractable__GetParagonChoiceItem | RVA 0xc052e0 */
+<span id="rva-0xc052e0">/* BlessingBannerInteractable__GetParagonChoiceItem | RVA 0xc052e0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -2254,7 +2254,7 @@ code_r0x000180c05a73:
 }
 
 
-/* BlessingBannerInteractable__RunParagonReward | RVA 0xc07400 */
+<span id="rva-0xc07400">/* BlessingBannerInteractable__RunParagonReward | RVA 0xc07400 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -2281,7 +2281,7 @@ void BlessingBannerInteractable__RunParagonReward(longlong param_1,undefined8 pa
 }
 
 
-/* BlessingBannerInteractable__SyncInteractorId | RVA 0xc07ab0 */
+<span id="rva-0xc07ab0">/* BlessingBannerInteractable__SyncInteractorId | RVA 0xc07ab0 */</span>
 
 void BlessingBannerInteractable__SyncInteractorId
                (undefined8 param_1,undefined2 param_2,undefined4 *param_3)
@@ -2313,7 +2313,7 @@ void BlessingBannerInteractable__SyncInteractorId
 }
 
 
-/* BlessingBannerInteractable__SyncSelectionComplete | RVA 0xc07ce0 */
+<span id="rva-0xc07ce0">/* BlessingBannerInteractable__SyncSelectionComplete | RVA 0xc07ce0 */</span>
 
 void BlessingBannerInteractable__SyncSelectionComplete
                (undefined8 param_1,undefined2 param_2,undefined4 *param_3)
@@ -2345,7 +2345,7 @@ void BlessingBannerInteractable__SyncSelectionComplete
 }
 
 
-/* BlessingBannerInteractable__IReward_get_gameObject | RVA 0x76f560 */
+<span id="rva-0x76f560">/* BlessingBannerInteractable__IReward_get_gameObject | RVA 0x76f560 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -2362,7 +2362,7 @@ void BlessingBannerInteractable__IReward_get_gameObject(undefined8 param_1)
 }
 
 
-/* BlessingBannerInteractable__HandleRpc | RVA 0xc05b30 */
+<span id="rva-0xc05b30">/* BlessingBannerInteractable__HandleRpc | RVA 0xc05b30 */</span>
 
 undefined8
 BlessingBannerInteractable__HandleRpc
@@ -2480,7 +2480,7 @@ BlessingBannerInteractable__HandleRpc
 }
 
 
-/* BlessingBannerInteractable__SyncInteractorId_INVOKE | RVA 0xc07950 */
+<span id="rva-0xc07950">/* BlessingBannerInteractable__SyncInteractorId_INVOKE | RVA 0xc07950 */</span>
 
 void BlessingBannerInteractable__SyncInteractorId_INVOKE
                (longlong param_1,undefined2 param_2,longlong param_3)
@@ -2535,7 +2535,7 @@ void BlessingBannerInteractable__SyncInteractorId_INVOKE
 }
 
 
-/* BlessingBannerInteractable__SyncSelectionComplete_INVOKE | RVA 0xc07b60 */
+<span id="rva-0xc07b60">/* BlessingBannerInteractable__SyncSelectionComplete_INVOKE | RVA 0xc07b60 */</span>
 
 void BlessingBannerInteractable__SyncSelectionComplete_INVOKE
                (longlong *param_1,undefined2 param_2,longlong param_3)
@@ -2589,4 +2589,4 @@ void BlessingBannerInteractable__SyncSelectionComplete_INVOKE
   return;
 }
 
-</code></pre></article></html>
+</code></pre></article><script src="../search.js"></script></body></html>

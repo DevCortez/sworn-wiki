@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>ShadowUltimateShadeSummonAbilityBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>ShadowUltimateShadeSummonAbilityBehaviour</h1><details><summary>Callers (2)</summary><ul><li>ShadowUltimateShadeSummonAbilityBehaviour__RunShade · <a href="ShadowUltimateShadeSummonAbilityBehaviour.c.html">ShadowUltimateShadeSummonAbilityBehaviour__RunShades</a> (0.85)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__RunShades · <a href="ShadowUltimateShadeSummonAbilityBehaviour.c.html">ShadowUltimateShadeSummonAbilityBehaviour__OnAbilityUpdate</a> (0.85)</li></ul></details><details><summary>Callees (12)</summary><ul><li>ShadowUltimateShadeSummonAbilityBehaviour__OnAbilityUpdate · <a href="PlayerAbilityBehaviour.c.html">PlayerAbilityBehaviour__OnAbilityUpdate</a> (0.5)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__OnAbilityUpdate · <a href="ShadowUltimateShadeSummonAbilityBehaviour.c.html">ShadowUltimateShadeSummonAbilityBehaviour__RunShades</a> (0.85)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__OnBehaviourComplete · <a href="MeleeAbilityBehaviour.c.html">MeleeAbilityBehaviour__OnBehaviourComplete</a> (0.5)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__OnBehaviourComplete · <a href="SlowAreaPlayerStatusBehavior.c.html">SlowAreaPlayerStatusBehavior__AddMovementMods</a> (0.5)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__OnNotify · <a href="MeleeAbilityBehaviour.c.html">MeleeAbilityBehaviour__OnNotify</a> (0.5)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__OnPrepareData · <a href="MeleeAbilityBehaviour.c.html">MeleeAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__OnPrepareData · <a href="ShadowUltimateShadeSummonBlessing.c.html">ShadowUltimateShadeSummonBlessing__GetNumberOfShadeSpawns</a> (0.5)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__OnPrepareData · <a href="ShadowUltimateShadeSummonBlessing.c.html">ShadowUltimateShadeSummonBlessing__GetSpawnMobOffset</a> (0.5)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__OnPrepareData · <a href="ShadowUltimateShadeSummonBlessing.c.html">ShadowUltimateShadeSummonBlessing__GetSpawnRange</a> (0.5)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__OnPrepareData · <a href="SlowAreaPlayerStatusBehavior.c.html">SlowAreaPlayerStatusBehavior__RemoveMovementMods</a> (0.5)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__RunShade · <a href="ShadowUltimateShadeSummonBlessing.c.html">ShadowUltimateShadeSummonBlessing__GetModifiedShadeDamage</a> (0.5)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__RunShades · <a href="ShadowUltimateShadeSummonAbilityBehaviour.c.html">ShadowUltimateShadeSummonAbilityBehaviour__RunShade</a> (0.85)</li></ul></details><pre><code>
-/* ShadowUltimateShadeSummonAbilityBehaviour__OnPrepareData | RVA 0x88e550 */
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>ShadowUltimateShadeSummonAbilityBehaviour · SWORN</title><body data-root="../"><article style="margin:2rem auto;padding:0 1rem"><div class="bar"><input type="search" id="search" aria-label="Search the wiki" placeholder="Search the wiki" autocomplete="off"><div id="results" hidden></div></div><a href="../GRAPH.html">Code graph</a><h1>ShadowUltimateShadeSummonAbilityBehaviour</h1><details><summary>Callers (2)</summary><ul><li>ShadowUltimateShadeSummonAbilityBehaviour__RunShade · <a href="ShadowUltimateShadeSummonAbilityBehaviour.c.html">ShadowUltimateShadeSummonAbilityBehaviour__RunShades</a> (0.85)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__RunShades · <a href="ShadowUltimateShadeSummonAbilityBehaviour.c.html">ShadowUltimateShadeSummonAbilityBehaviour__OnAbilityUpdate</a> (0.85)</li></ul></details><details><summary>Callees (12)</summary><ul><li>ShadowUltimateShadeSummonAbilityBehaviour__OnAbilityUpdate · <a href="PlayerAbilityBehaviour.c.html">PlayerAbilityBehaviour__OnAbilityUpdate</a> (0.5)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__OnAbilityUpdate · <a href="ShadowUltimateShadeSummonAbilityBehaviour.c.html">ShadowUltimateShadeSummonAbilityBehaviour__RunShades</a> (0.85)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__OnBehaviourComplete · <a href="MeleeAbilityBehaviour.c.html">MeleeAbilityBehaviour__OnBehaviourComplete</a> (0.5)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__OnBehaviourComplete · <a href="SlowAreaPlayerStatusBehavior.c.html">SlowAreaPlayerStatusBehavior__AddMovementMods</a> (0.5)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__OnNotify · <a href="MeleeAbilityBehaviour.c.html">MeleeAbilityBehaviour__OnNotify</a> (0.5)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__OnPrepareData · <a href="MeleeAbilityBehaviour.c.html">MeleeAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__OnPrepareData · <a href="ShadowUltimateShadeSummonBlessing.c.html">ShadowUltimateShadeSummonBlessing__GetNumberOfShadeSpawns</a> (0.5)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__OnPrepareData · <a href="ShadowUltimateShadeSummonBlessing.c.html">ShadowUltimateShadeSummonBlessing__GetSpawnMobOffset</a> (0.5)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__OnPrepareData · <a href="ShadowUltimateShadeSummonBlessing.c.html">ShadowUltimateShadeSummonBlessing__GetSpawnRange</a> (0.5)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__OnPrepareData · <a href="SlowAreaPlayerStatusBehavior.c.html">SlowAreaPlayerStatusBehavior__RemoveMovementMods</a> (0.5)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__RunShade · <a href="ShadowUltimateShadeSummonBlessing.c.html">ShadowUltimateShadeSummonBlessing__GetModifiedShadeDamage</a> (0.5)</li><li>ShadowUltimateShadeSummonAbilityBehaviour__RunShades · <a href="ShadowUltimateShadeSummonAbilityBehaviour.c.html">ShadowUltimateShadeSummonAbilityBehaviour__RunShade</a> (0.85)</li></ul></details><pre><code>
+<span id="rva-0x88e550">/* ShadowUltimateShadeSummonAbilityBehaviour__OnPrepareData | RVA 0x88e550 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -110,7 +110,7 @@ code_r0x00018088e800:
 }
 
 
-/* ShadowUltimateShadeSummonAbilityBehaviour__OnAbilityUpdate | RVA 0x88e260 */
+<span id="rva-0x88e260">/* ShadowUltimateShadeSummonAbilityBehaviour__OnAbilityUpdate | RVA 0x88e260 */</span>
 
 void ShadowUltimateShadeSummonAbilityBehaviour__OnAbilityUpdate(longlong param_1)
 
@@ -137,7 +137,7 @@ void ShadowUltimateShadeSummonAbilityBehaviour__OnAbilityUpdate(longlong param_1
 }
 
 
-/* ShadowUltimateShadeSummonAbilityBehaviour__OnNotify | RVA 0x88e480 */
+<span id="rva-0x88e480">/* ShadowUltimateShadeSummonAbilityBehaviour__OnNotify | RVA 0x88e480 */</span>
 
 void ShadowUltimateShadeSummonAbilityBehaviour__OnNotify
                (longlong param_1,undefined8 *param_2,longlong *param_3,undefined8 param_4)
@@ -166,7 +166,7 @@ void ShadowUltimateShadeSummonAbilityBehaviour__OnNotify
 }
 
 
-/* ShadowUltimateShadeSummonAbilityBehaviour__OnBehaviourComplete | RVA 0x88e2e0 */
+<span id="rva-0x88e2e0">/* ShadowUltimateShadeSummonAbilityBehaviour__OnBehaviourComplete | RVA 0x88e2e0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -248,7 +248,7 @@ code_r0x00018088e46d:
 }
 
 
-/* ShadowUltimateShadeSummonAbilityBehaviour__RunShades | RVA 0x88ede0 */
+<span id="rva-0x88ede0">/* ShadowUltimateShadeSummonAbilityBehaviour__RunShades | RVA 0x88ede0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -330,7 +330,7 @@ code_r0x00018088ef65:
 }
 
 
-/* ShadowUltimateShadeSummonAbilityBehaviour__RunShade | RVA 0x88e820 */
+<span id="rva-0x88e820">/* ShadowUltimateShadeSummonAbilityBehaviour__RunShade | RVA 0x88e820 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -550,7 +550,7 @@ code_r0x00018088edce:
 }
 
 
-/* ShadowUltimateShadeSummonAbilityBehaviour__GetShadeAssetReference | RVA 0x88e1c0 */
+<span id="rva-0x88e1c0">/* ShadowUltimateShadeSummonAbilityBehaviour__GetShadeAssetReference | RVA 0x88e1c0 */</span>
 
 undefined8
 ShadowUltimateShadeSummonAbilityBehaviour__GetShadeAssetReference(longlong param_1,char param_2)
@@ -622,4 +622,4 @@ ShadowUltimateShadeSummonAbilityBehaviour__GetShadeAssetReference(longlong param
   return uVar3;
 }
 
-</code></pre></article></html>
+</code></pre></article><script src="../search.js"></script></body></html>

@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>VenomUltimateBileBarrageAbilityBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>VenomUltimateBileBarrageAbilityBehaviour</h1><details><summary>Callers (4)</summary><ul><li>VenomUltimateBileBarrageAbilityBehaviour__GetRangeLimitedIndicatorPosition · <a href="VenomUltimateBileBarrageAbilityBehaviour.c.html">VenomUltimateBileBarrageAbilityBehaviour__InitializeIndicator</a> (0.85)</li><li>VenomUltimateBileBarrageAbilityBehaviour__GetRangeLimitedIndicatorPosition · <a href="VenomUltimateBileBarrageAbilityBehaviour.c.html">VenomUltimateBileBarrageAbilityBehaviour__OnAbilityUpdate</a> (0.85)</li><li>VenomUltimateBileBarrageAbilityBehaviour__GetRangeLimitedIndicatorPosition · <a href="VenomUltimateBileBarrageAbilityBehaviour.c.html">VenomUltimateBileBarrageAbilityBehaviour__UpdateLockonTargeting</a> (0.85)</li><li>VenomUltimateBileBarrageAbilityBehaviour__InitializeIndicator · <a href="VenomUltimateBileBarrageAbilityBehaviour.c.html">VenomUltimateBileBarrageAbilityBehaviour__OnNotify</a> (0.85)</li></ul></details><details><summary>Callees (11)</summary><ul><li>VenomUltimateBileBarrageAbilityBehaviour__InitializeIndicator · <a href="VenomUltimateBileBarrageAbilityBehaviour.c.html">VenomUltimateBileBarrageAbilityBehaviour__GetRangeLimitedIndicatorPosition</a> (0.85)</li><li>VenomUltimateBileBarrageAbilityBehaviour__OnAbilityUpdate · <a href="PlayerAbilityBehaviour.c.html">PlayerAbilityBehaviour__OnAbilityUpdate</a> (0.5)</li><li>VenomUltimateBileBarrageAbilityBehaviour__OnAbilityUpdate · <a href="VenomUltimateBileBarrageAbilityBehaviour.c.html">VenomUltimateBileBarrageAbilityBehaviour__GetRangeLimitedIndicatorPosition</a> (0.85)</li><li>VenomUltimateBileBarrageAbilityBehaviour__OnBehaviourComplete · <a href="PlayerAbilityBehaviour.c.html">PlayerAbilityBehaviour__OnBehaviourComplete</a> (0.5)</li><li>VenomUltimateBileBarrageAbilityBehaviour__OnBehaviourComplete · <a href="SlowAreaPlayerStatusBehavior.c.html">SlowAreaPlayerStatusBehavior__AddMovementMods</a> (0.5)</li><li>VenomUltimateBileBarrageAbilityBehaviour__OnNotify · <a href="PlayerAbilityBehaviour.c.html">PlayerAbilityBehaviour__OnNotify</a> (0.5)</li><li>VenomUltimateBileBarrageAbilityBehaviour__OnNotify · <a href="VenomUltimateBileBarrageAbilityBehaviour.c.html">VenomUltimateBileBarrageAbilityBehaviour__InitializeIndicator</a> (0.85)</li><li>VenomUltimateBileBarrageAbilityBehaviour__OnNotify · <a href="VenomUltimateBileBarrageBlessing.c.html">VenomUltimateBileBarrageBlessing__GetBileProjectileCount</a> (0.5)</li><li>VenomUltimateBileBarrageAbilityBehaviour__OnNotify · <a href="VenomUltimateBileBarrageBlessing.c.html">VenomUltimateBileBarrageBlessing__GetDamagePerVenomStack</a> (0.5)</li><li>VenomUltimateBileBarrageAbilityBehaviour__OnPrepareData · <a href="SlowAreaPlayerStatusBehavior.c.html">SlowAreaPlayerStatusBehavior__RemoveMovementMods</a> (0.5)</li><li>VenomUltimateBileBarrageAbilityBehaviour__UpdateLockonTargeting · <a href="VenomUltimateBileBarrageAbilityBehaviour.c.html">VenomUltimateBileBarrageAbilityBehaviour__GetRangeLimitedIndicatorPosition</a> (0.85)</li></ul></details><pre><code>
-/* VenomUltimateBileBarrageAbilityBehaviour__OnPrepareData | RVA 0x8ac550 */
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>VenomUltimateBileBarrageAbilityBehaviour · SWORN</title><body data-root="../"><article style="margin:2rem auto;padding:0 1rem"><div class="bar"><input type="search" id="search" aria-label="Search the wiki" placeholder="Search the wiki" autocomplete="off"><div id="results" hidden></div></div><a href="../GRAPH.html">Code graph</a><h1>VenomUltimateBileBarrageAbilityBehaviour</h1><details><summary>Callers (4)</summary><ul><li>VenomUltimateBileBarrageAbilityBehaviour__GetRangeLimitedIndicatorPosition · <a href="VenomUltimateBileBarrageAbilityBehaviour.c.html">VenomUltimateBileBarrageAbilityBehaviour__InitializeIndicator</a> (0.85)</li><li>VenomUltimateBileBarrageAbilityBehaviour__GetRangeLimitedIndicatorPosition · <a href="VenomUltimateBileBarrageAbilityBehaviour.c.html">VenomUltimateBileBarrageAbilityBehaviour__OnAbilityUpdate</a> (0.85)</li><li>VenomUltimateBileBarrageAbilityBehaviour__GetRangeLimitedIndicatorPosition · <a href="VenomUltimateBileBarrageAbilityBehaviour.c.html">VenomUltimateBileBarrageAbilityBehaviour__UpdateLockonTargeting</a> (0.85)</li><li>VenomUltimateBileBarrageAbilityBehaviour__InitializeIndicator · <a href="VenomUltimateBileBarrageAbilityBehaviour.c.html">VenomUltimateBileBarrageAbilityBehaviour__OnNotify</a> (0.85)</li></ul></details><details><summary>Callees (11)</summary><ul><li>VenomUltimateBileBarrageAbilityBehaviour__InitializeIndicator · <a href="VenomUltimateBileBarrageAbilityBehaviour.c.html">VenomUltimateBileBarrageAbilityBehaviour__GetRangeLimitedIndicatorPosition</a> (0.85)</li><li>VenomUltimateBileBarrageAbilityBehaviour__OnAbilityUpdate · <a href="PlayerAbilityBehaviour.c.html">PlayerAbilityBehaviour__OnAbilityUpdate</a> (0.5)</li><li>VenomUltimateBileBarrageAbilityBehaviour__OnAbilityUpdate · <a href="VenomUltimateBileBarrageAbilityBehaviour.c.html">VenomUltimateBileBarrageAbilityBehaviour__GetRangeLimitedIndicatorPosition</a> (0.85)</li><li>VenomUltimateBileBarrageAbilityBehaviour__OnBehaviourComplete · <a href="PlayerAbilityBehaviour.c.html">PlayerAbilityBehaviour__OnBehaviourComplete</a> (0.5)</li><li>VenomUltimateBileBarrageAbilityBehaviour__OnBehaviourComplete · <a href="SlowAreaPlayerStatusBehavior.c.html">SlowAreaPlayerStatusBehavior__AddMovementMods</a> (0.5)</li><li>VenomUltimateBileBarrageAbilityBehaviour__OnNotify · <a href="PlayerAbilityBehaviour.c.html">PlayerAbilityBehaviour__OnNotify</a> (0.5)</li><li>VenomUltimateBileBarrageAbilityBehaviour__OnNotify · <a href="VenomUltimateBileBarrageAbilityBehaviour.c.html">VenomUltimateBileBarrageAbilityBehaviour__InitializeIndicator</a> (0.85)</li><li>VenomUltimateBileBarrageAbilityBehaviour__OnNotify · <a href="VenomUltimateBileBarrageBlessing.c.html">VenomUltimateBileBarrageBlessing__GetBileProjectileCount</a> (0.5)</li><li>VenomUltimateBileBarrageAbilityBehaviour__OnNotify · <a href="VenomUltimateBileBarrageBlessing.c.html">VenomUltimateBileBarrageBlessing__GetDamagePerVenomStack</a> (0.5)</li><li>VenomUltimateBileBarrageAbilityBehaviour__OnPrepareData · <a href="SlowAreaPlayerStatusBehavior.c.html">SlowAreaPlayerStatusBehavior__RemoveMovementMods</a> (0.5)</li><li>VenomUltimateBileBarrageAbilityBehaviour__UpdateLockonTargeting · <a href="VenomUltimateBileBarrageAbilityBehaviour.c.html">VenomUltimateBileBarrageAbilityBehaviour__GetRangeLimitedIndicatorPosition</a> (0.85)</li></ul></details><pre><code>
+<span id="rva-0x8ac550">/* VenomUltimateBileBarrageAbilityBehaviour__OnPrepareData | RVA 0x8ac550 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -110,7 +110,7 @@ code_r0x0001808ac812:
 }
 
 
-/* VenomUltimateBileBarrageAbilityBehaviour__OnAbilityStart | RVA 0x8ab770 */
+<span id="rva-0x8ab770">/* VenomUltimateBileBarrageAbilityBehaviour__OnAbilityStart | RVA 0x8ab770 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -220,7 +220,7 @@ code_r0x0001808abaa1:
 }
 
 
-/* VenomUltimateBileBarrageAbilityBehaviour__OnAbilityUpdate | RVA 0x8abab0 */
+<span id="rva-0x8abab0">/* VenomUltimateBileBarrageAbilityBehaviour__OnAbilityUpdate | RVA 0x8abab0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -457,7 +457,7 @@ code_r0x0001808ac0b1:
 }
 
 
-/* VenomUltimateBileBarrageAbilityBehaviour__OnNotify | RVA 0x8ac340 */
+<span id="rva-0x8ac340">/* VenomUltimateBileBarrageAbilityBehaviour__OnNotify | RVA 0x8ac340 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -524,7 +524,7 @@ code_r0x0001808ac53e:
 }
 
 
-/* VenomUltimateBileBarrageAbilityBehaviour__OnBehaviourComplete | RVA 0x8ac0c0 */
+<span id="rva-0x8ac0c0">/* VenomUltimateBileBarrageAbilityBehaviour__OnBehaviourComplete | RVA 0x8ac0c0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -638,7 +638,7 @@ code_r0x0001808ac32b:
 }
 
 
-/* VenomUltimateBileBarrageAbilityBehaviour__GetRangeLimitedIndicatorPosition | RVA 0x8ab1c0 */
+<span id="rva-0x8ab1c0">/* VenomUltimateBileBarrageAbilityBehaviour__GetRangeLimitedIndicatorPosition | RVA 0x8ab1c0 */</span>
 
 undefined8 *
 VenomUltimateBileBarrageAbilityBehaviour__GetRangeLimitedIndicatorPosition
@@ -694,7 +694,7 @@ VenomUltimateBileBarrageAbilityBehaviour__GetRangeLimitedIndicatorPosition
 }
 
 
-/* VenomUltimateBileBarrageAbilityBehaviour__InitializeIndicator | RVA 0x8ab340 */
+<span id="rva-0x8ab340">/* VenomUltimateBileBarrageAbilityBehaviour__InitializeIndicator | RVA 0x8ab340 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -831,7 +831,7 @@ DAT_1808ab760:
 }
 
 
-/* VenomUltimateBileBarrageAbilityBehaviour__UpdateFreeTargeting | RVA 0x8acaa0 */
+<span id="rva-0x8acaa0">/* VenomUltimateBileBarrageAbilityBehaviour__UpdateFreeTargeting | RVA 0x8acaa0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -904,7 +904,7 @@ void VenomUltimateBileBarrageAbilityBehaviour__UpdateFreeTargeting(longlong para
 }
 
 
-/* VenomUltimateBileBarrageAbilityBehaviour__UpdateLockonTargeting | RVA 0x8acc30 */
+<span id="rva-0x8acc30">/* VenomUltimateBileBarrageAbilityBehaviour__UpdateLockonTargeting | RVA 0x8acc30 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -975,4 +975,4 @@ void VenomUltimateBileBarrageAbilityBehaviour__UpdateLockonTargeting(longlong pa
   return;
 }
 
-</code></pre></article></html>
+</code></pre></article><script src="../search.js"></script></body></html>

@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>BlessingSacrificeShrine · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>BlessingSacrificeShrine</h1><details><summary>Callers (10)</summary><ul><li>BlessingSacrificeShrine__GetLocalPlayerUsed · <a href="BlessingSacrificeShrineUI.c.html">BlessingSacrificeShrineUI__HideInternal</a> (0.5)</li><li>BlessingSacrificeShrine__RemoveTooltip · <a href="BlessingSacrificeShrineUI.c.html">BlessingSacrificeShrineUI__ShowInternal</a> (0.5)</li><li>BlessingSacrificeShrine__SetLocalGeneratedBlessings · <a href="BlessingSacrificeShrineUI.c.html">BlessingSacrificeShrineUI__OnRerollClick</a> (0.5)</li><li>BlessingSacrificeShrine__SetLocalGeneratedBlessings · <a href="BlessingSacrificeShrineUI.c.html">BlessingSacrificeShrineUI__OnSubmit</a> (0.5)</li><li>BlessingSacrificeShrine__SetLocalGeneratedBlessings · <a href="BlessingSacrificeShrineUI.c.html">BlessingSacrificeShrineUI__Reroll</a> (0.5)</li><li>BlessingSacrificeShrine__SetLocalGeneratedBlessings · <a href="BlessingSacrificeShrineUI.c.html">BlessingSacrificeShrineUI__ShowInternal</a> (0.5)</li><li>BlessingSacrificeShrine__ShowTooltip · <a href="BlessingSacrificeShrineUI.c.html">BlessingSacrificeShrineUI__HideInternal</a> (0.5)</li><li>BlessingSacrificeShrine__SpawnVfxInternal · <a href="BlessingSacrificeShrine.c.html">BlessingSacrificeShrine__HandleRpc</a> (0.85)</li><li>BlessingSacrificeShrine__SpawnVfxInternal · <a href="BlessingSacrificeShrine.c.html">BlessingSacrificeShrine__SpawnVfx</a> (0.85)</li><li>BlessingSacrificeShrine__SpawnVfxInternal · <a href="BlessingSacrificeShrine.c.html">BlessingSacrificeShrine__SpawnVfxServer_INVOKE</a> (0.85)</li></ul></details><details><summary>Callees (7)</summary><ul><li>BlessingSacrificeShrine__HandleRpc · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingSacrificeShrine__HandleRpc · <a href="BlessingSacrificeShrine.c.html">BlessingSacrificeShrine__SpawnVfxInternal</a> (0.85)</li><li>BlessingSacrificeShrine__OnInteract · <a href="BlessingSacrificeShrineUI.c.html">BlessingSacrificeShrineUI__Show</a> (0.5)</li><li>BlessingSacrificeShrine__SpawnVfx · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingSacrificeShrine__SpawnVfx · <a href="BlessingSacrificeShrine.c.html">BlessingSacrificeShrine__SpawnVfxInternal</a> (0.85)</li><li>BlessingSacrificeShrine__SpawnVfxServer_INVOKE · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingSacrificeShrine__SpawnVfxServer_INVOKE · <a href="BlessingSacrificeShrine.c.html">BlessingSacrificeShrine__SpawnVfxInternal</a> (0.85)</li></ul></details><pre><code>
-/* BlessingSacrificeShrine__get_GoldPerRarity | RVA 0x7f02b0 */
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>BlessingSacrificeShrine · SWORN</title><body data-root="../"><article style="margin:2rem auto;padding:0 1rem"><div class="bar"><input type="search" id="search" aria-label="Search the wiki" placeholder="Search the wiki" autocomplete="off"><div id="results" hidden></div></div><a href="../GRAPH.html">Code graph</a><h1>BlessingSacrificeShrine</h1><details><summary>Callers (10)</summary><ul><li>BlessingSacrificeShrine__GetLocalPlayerUsed · <a href="BlessingSacrificeShrineUI.c.html">BlessingSacrificeShrineUI__HideInternal</a> (0.5)</li><li>BlessingSacrificeShrine__RemoveTooltip · <a href="BlessingSacrificeShrineUI.c.html">BlessingSacrificeShrineUI__ShowInternal</a> (0.5)</li><li>BlessingSacrificeShrine__SetLocalGeneratedBlessings · <a href="BlessingSacrificeShrineUI.c.html">BlessingSacrificeShrineUI__OnRerollClick</a> (0.5)</li><li>BlessingSacrificeShrine__SetLocalGeneratedBlessings · <a href="BlessingSacrificeShrineUI.c.html">BlessingSacrificeShrineUI__OnSubmit</a> (0.5)</li><li>BlessingSacrificeShrine__SetLocalGeneratedBlessings · <a href="BlessingSacrificeShrineUI.c.html">BlessingSacrificeShrineUI__Reroll</a> (0.5)</li><li>BlessingSacrificeShrine__SetLocalGeneratedBlessings · <a href="BlessingSacrificeShrineUI.c.html">BlessingSacrificeShrineUI__ShowInternal</a> (0.5)</li><li>BlessingSacrificeShrine__ShowTooltip · <a href="BlessingSacrificeShrineUI.c.html">BlessingSacrificeShrineUI__HideInternal</a> (0.5)</li><li>BlessingSacrificeShrine__SpawnVfxInternal · <a href="BlessingSacrificeShrine.c.html">BlessingSacrificeShrine__HandleRpc</a> (0.85)</li><li>BlessingSacrificeShrine__SpawnVfxInternal · <a href="BlessingSacrificeShrine.c.html">BlessingSacrificeShrine__SpawnVfx</a> (0.85)</li><li>BlessingSacrificeShrine__SpawnVfxInternal · <a href="BlessingSacrificeShrine.c.html">BlessingSacrificeShrine__SpawnVfxServer_INVOKE</a> (0.85)</li></ul></details><details><summary>Callees (7)</summary><ul><li>BlessingSacrificeShrine__HandleRpc · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingSacrificeShrine__HandleRpc · <a href="BlessingSacrificeShrine.c.html">BlessingSacrificeShrine__SpawnVfxInternal</a> (0.85)</li><li>BlessingSacrificeShrine__OnInteract · <a href="BlessingSacrificeShrineUI.c.html">BlessingSacrificeShrineUI__Show</a> (0.5)</li><li>BlessingSacrificeShrine__SpawnVfx · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingSacrificeShrine__SpawnVfx · <a href="BlessingSacrificeShrine.c.html">BlessingSacrificeShrine__SpawnVfxInternal</a> (0.85)</li><li>BlessingSacrificeShrine__SpawnVfxServer_INVOKE · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>BlessingSacrificeShrine__SpawnVfxServer_INVOKE · <a href="BlessingSacrificeShrine.c.html">BlessingSacrificeShrine__SpawnVfxInternal</a> (0.85)</li></ul></details><pre><code>
+<span id="rva-0x7f02b0">/* BlessingSacrificeShrine__get_GoldPerRarity | RVA 0x7f02b0 */</span>
 
 undefined4 BlessingSacrificeShrine__get_GoldPerRarity(longlong param_1)
 
@@ -8,7 +8,7 @@ undefined4 BlessingSacrificeShrine__get_GoldPerRarity(longlong param_1)
 }
 
 
-/* BlessingSacrificeShrine__get_BaseHealth | RVA 0x8705a0 */
+<span id="rva-0x8705a0">/* BlessingSacrificeShrine__get_BaseHealth | RVA 0x8705a0 */</span>
 
 undefined4 BlessingSacrificeShrine__get_BaseHealth(longlong param_1)
 
@@ -17,7 +17,7 @@ undefined4 BlessingSacrificeShrine__get_BaseHealth(longlong param_1)
 }
 
 
-/* BlessingSacrificeShrine__get_HealthPerRarity | RVA 0x7f02c0 */
+<span id="rva-0x7f02c0">/* BlessingSacrificeShrine__get_HealthPerRarity | RVA 0x7f02c0 */</span>
 
 undefined4 BlessingSacrificeShrine__get_HealthPerRarity(longlong param_1)
 
@@ -26,7 +26,7 @@ undefined4 BlessingSacrificeShrine__get_HealthPerRarity(longlong param_1)
 }
 
 
-/* BlessingSacrificeShrine__Awake | RVA 0xbd17f0 */
+<span id="rva-0xbd17f0">/* BlessingSacrificeShrine__Awake | RVA 0xbd17f0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -147,7 +147,7 @@ void BlessingSacrificeShrine__Awake(longlong param_1)
 }
 
 
-/* BlessingSacrificeShrine__ShowTooltip | RVA 0xbd1de0 */
+<span id="rva-0xbd1de0">/* BlessingSacrificeShrine__ShowTooltip | RVA 0xbd1de0 */</span>
 
 void BlessingSacrificeShrine__ShowTooltip(longlong param_1)
 
@@ -161,7 +161,7 @@ void BlessingSacrificeShrine__ShowTooltip(longlong param_1)
 }
 
 
-/* BlessingSacrificeShrine__RemoveTooltip | RVA 0xbd1d10 */
+<span id="rva-0xbd1d10">/* BlessingSacrificeShrine__RemoveTooltip | RVA 0xbd1d10 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -201,7 +201,7 @@ void BlessingSacrificeShrine__RemoveTooltip(longlong param_1)
 }
 
 
-/* BlessingSacrificeShrine__SpawnVfx | RVA 0xbd1fe0 */
+<span id="rva-0xbd1fe0">/* BlessingSacrificeShrine__SpawnVfx | RVA 0xbd1fe0 */</span>
 
 void BlessingSacrificeShrine__SpawnVfx(undefined8 param_1,undefined4 param_2,undefined1 param_3)
 
@@ -242,7 +242,7 @@ void BlessingSacrificeShrine__SpawnVfx(undefined8 param_1,undefined4 param_2,und
 }
 
 
-/* BlessingSacrificeShrine__SetLocalGeneratedBlessings | RVA 0xbd1d20 */
+<span id="rva-0xbd1d20">/* BlessingSacrificeShrine__SetLocalGeneratedBlessings | RVA 0xbd1d20 */</span>
 
 void BlessingSacrificeShrine__SetLocalGeneratedBlessings(longlong param_1,undefined8 param_2)
 
@@ -258,7 +258,7 @@ void BlessingSacrificeShrine__SetLocalGeneratedBlessings(longlong param_1,undefi
 }
 
 
-/* BlessingSacrificeShrine__SetLocalPlayerUsed | RVA 0xbd1d60 */
+<span id="rva-0xbd1d60">/* BlessingSacrificeShrine__SetLocalPlayerUsed | RVA 0xbd1d60 */</span>
 
 ulonglong BlessingSacrificeShrine__SetLocalPlayerUsed(longlong param_1)
 
@@ -395,7 +395,7 @@ code_r0x000181ad5cad:
 }
 
 
-/* BlessingSacrificeShrine__GetLocalPlayerUsed | RVA 0xbd19b0 */
+<span id="rva-0xbd19b0">/* BlessingSacrificeShrine__GetLocalPlayerUsed | RVA 0xbd19b0 */</span>
 
 undefined8 BlessingSacrificeShrine__GetLocalPlayerUsed(longlong param_1)
 
@@ -494,7 +494,7 @@ code_r0x000181ad93ae:
 }
 
 
-/* BlessingSacrificeShrine__OnInteract | RVA 0xbd1b10 */
+<span id="rva-0xbd1b10">/* BlessingSacrificeShrine__OnInteract | RVA 0xbd1b10 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -546,7 +546,7 @@ code_r0x000180bd1c05:
 }
 
 
-/* BlessingSacrificeShrine__OnSetTargeted | RVA 0xbd1c10 */
+<span id="rva-0xbd1c10">/* BlessingSacrificeShrine__OnSetTargeted | RVA 0xbd1c10 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -620,7 +620,7 @@ code_r0x000180bd1d07:
 }
 
 
-/* BlessingSacrificeShrine__SpawnVfxInternal | RVA 0xbd1e20 */
+<span id="rva-0xbd1e20">/* BlessingSacrificeShrine__SpawnVfxInternal | RVA 0xbd1e20 */</span>
 
 ulonglong BlessingSacrificeShrine__SpawnVfxInternal
                     (undefined8 param_1,undefined4 param_2,undefined1 param_3)
@@ -655,7 +655,7 @@ ulonglong BlessingSacrificeShrine__SpawnVfxInternal
 }
 
 
-/* BlessingSacrificeShrine__SpawnVfxServer | RVA 0xbd1f00 */
+<span id="rva-0xbd1f00">/* BlessingSacrificeShrine__SpawnVfxServer | RVA 0xbd1f00 */</span>
 
 void BlessingSacrificeShrine__SpawnVfxServer
                (undefined8 param_1,undefined4 param_2,undefined1 param_3,undefined4 *param_4)
@@ -689,7 +689,7 @@ void BlessingSacrificeShrine__SpawnVfxServer
 }
 
 
-/* BlessingSacrificeShrine__HandleRpc | RVA 0xbd1a30 */
+<span id="rva-0xbd1a30">/* BlessingSacrificeShrine__HandleRpc | RVA 0xbd1a30 */</span>
 
 undefined4
 BlessingSacrificeShrine__HandleRpc
@@ -733,7 +733,7 @@ BlessingSacrificeShrine__HandleRpc
 }
 
 
-/* BlessingSacrificeShrine__SpawnVfxServer_INVOKE | RVA 0xbd1ed0 */
+<span id="rva-0xbd1ed0">/* BlessingSacrificeShrine__SpawnVfxServer_INVOKE | RVA 0xbd1ed0 */</span>
 
 void BlessingSacrificeShrine__SpawnVfxServer_INVOKE(void)
 
@@ -746,4 +746,4 @@ void BlessingSacrificeShrine__SpawnVfxServer_INVOKE(void)
   return;
 }
 
-</code></pre></article></html>
+</code></pre></article><script src="../search.js"></script></body></html>

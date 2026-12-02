@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>DodgePlayerAbilityBehaviour · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>DodgePlayerAbilityBehaviour</h1><details><summary>Callers (2)</summary><ul><li>DodgePlayerAbilityBehaviour__FindBestDodgeLocation · <a href="DodgePlayerAbilityBehaviour.c.html">DodgePlayerAbilityBehaviour__OnNotify</a> (0.85)</li><li>DodgePlayerAbilityBehaviour__RunWaterEffect · <a href="DodgePlayerAbilityBehaviour.c.html">DodgePlayerAbilityBehaviour__OnAbilityUpdate</a> (0.85)</li></ul></details><details><summary>Callees (13)</summary><ul><li>DodgePlayerAbilityBehaviour__GetMetaUpgrades · <a href="CharacterAttributeMetaUpgrade.c.html">CharacterAttributeMetaUpgrade__GetValue</a> (0.5)</li><li>DodgePlayerAbilityBehaviour__InvokeDodgeDirectionEvent · <a href="PlayerStateMachine.c.html">PlayerStateMachine__InvokeDashDirectionEvent</a> (0.5)</li><li>DodgePlayerAbilityBehaviour__OnAbilityStart · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>DodgePlayerAbilityBehaviour__OnAbilityUpdate · <a href="DodgePlayerAbilityBehaviour.c.html">DodgePlayerAbilityBehaviour__RunWaterEffect</a> (0.85)</li><li>DodgePlayerAbilityBehaviour__OnAbilityUpdate · <a href="PlayerAbilityBehaviour.c.html">PlayerAbilityBehaviour__OnAbilityUpdate</a> (0.5)</li><li>DodgePlayerAbilityBehaviour__OnBehaviourComplete · <a href="PlayerAbilityBehaviour.c.html">PlayerAbilityBehaviour__OnBehaviourComplete</a> (0.5)</li><li>DodgePlayerAbilityBehaviour__OnNotify · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>DodgePlayerAbilityBehaviour__OnNotify · <a href="DodgePlayerAbilityBehaviour.c.html">DodgePlayerAbilityBehaviour__FindBestDodgeLocation</a> (0.85)</li><li>DodgePlayerAbilityBehaviour__OnNotify · <a href="PlayerAbilityBehaviour.c.html">PlayerAbilityBehaviour__OnNotify</a> (0.5)</li><li>DodgePlayerAbilityBehaviour__OnNotify · <a href="PlayerStateMachine.c.html">PlayerStateMachine__InvokeDashDirectionEvent</a> (0.5)</li><li>DodgePlayerAbilityBehaviour__OnPrepareAbility · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>DodgePlayerAbilityBehaviour__OnPrepareAbility · <a href="CharacterAttributeMetaUpgrade.c.html">CharacterAttributeMetaUpgrade__GetValue</a> (0.5)</li><li>DodgePlayerAbilityBehaviour__RunWaterEffect · <a href="AbilityUtils.c.html">AbilityUtils__GetWaterOffset</a> (0.5)</li></ul></details><pre><code>
-/* DodgePlayerAbilityBehaviour__OnPrepareAbility | RVA 0x883540 */
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>DodgePlayerAbilityBehaviour · SWORN</title><body data-root="../"><article style="margin:2rem auto;padding:0 1rem"><div class="bar"><input type="search" id="search" aria-label="Search the wiki" placeholder="Search the wiki" autocomplete="off"><div id="results" hidden></div></div><a href="../GRAPH.html">Code graph</a><h1>DodgePlayerAbilityBehaviour</h1><details><summary>Callers (2)</summary><ul><li>DodgePlayerAbilityBehaviour__FindBestDodgeLocation · <a href="DodgePlayerAbilityBehaviour.c.html">DodgePlayerAbilityBehaviour__OnNotify</a> (0.85)</li><li>DodgePlayerAbilityBehaviour__RunWaterEffect · <a href="DodgePlayerAbilityBehaviour.c.html">DodgePlayerAbilityBehaviour__OnAbilityUpdate</a> (0.85)</li></ul></details><details><summary>Callees (13)</summary><ul><li>DodgePlayerAbilityBehaviour__GetMetaUpgrades · <a href="CharacterAttributeMetaUpgrade.c.html">CharacterAttributeMetaUpgrade__GetValue</a> (0.5)</li><li>DodgePlayerAbilityBehaviour__InvokeDodgeDirectionEvent · <a href="PlayerStateMachine.c.html">PlayerStateMachine__InvokeDashDirectionEvent</a> (0.5)</li><li>DodgePlayerAbilityBehaviour__OnAbilityStart · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>DodgePlayerAbilityBehaviour__OnAbilityUpdate · <a href="DodgePlayerAbilityBehaviour.c.html">DodgePlayerAbilityBehaviour__RunWaterEffect</a> (0.85)</li><li>DodgePlayerAbilityBehaviour__OnAbilityUpdate · <a href="PlayerAbilityBehaviour.c.html">PlayerAbilityBehaviour__OnAbilityUpdate</a> (0.5)</li><li>DodgePlayerAbilityBehaviour__OnBehaviourComplete · <a href="PlayerAbilityBehaviour.c.html">PlayerAbilityBehaviour__OnBehaviourComplete</a> (0.5)</li><li>DodgePlayerAbilityBehaviour__OnNotify · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>DodgePlayerAbilityBehaviour__OnNotify · <a href="DodgePlayerAbilityBehaviour.c.html">DodgePlayerAbilityBehaviour__FindBestDodgeLocation</a> (0.85)</li><li>DodgePlayerAbilityBehaviour__OnNotify · <a href="PlayerAbilityBehaviour.c.html">PlayerAbilityBehaviour__OnNotify</a> (0.5)</li><li>DodgePlayerAbilityBehaviour__OnNotify · <a href="PlayerStateMachine.c.html">PlayerStateMachine__InvokeDashDirectionEvent</a> (0.5)</li><li>DodgePlayerAbilityBehaviour__OnPrepareAbility · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>DodgePlayerAbilityBehaviour__OnPrepareAbility · <a href="CharacterAttributeMetaUpgrade.c.html">CharacterAttributeMetaUpgrade__GetValue</a> (0.5)</li><li>DodgePlayerAbilityBehaviour__RunWaterEffect · <a href="AbilityUtils.c.html">AbilityUtils__GetWaterOffset</a> (0.5)</li></ul></details><pre><code>
+<span id="rva-0x883540">/* DodgePlayerAbilityBehaviour__OnPrepareAbility | RVA 0x883540 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -109,7 +109,7 @@ code_r0x00018088385a:
 }
 
 
-/* DodgePlayerAbilityBehaviour__OnAbilityStart | RVA 0x882ca0 */
+<span id="rva-0x882ca0">/* DodgePlayerAbilityBehaviour__OnAbilityStart | RVA 0x882ca0 */</span>
 
 void DodgePlayerAbilityBehaviour__OnAbilityStart(longlong param_1)
 
@@ -139,7 +139,7 @@ code_r0x000180882cfb:
 }
 
 
-/* DodgePlayerAbilityBehaviour__OnAbilityUpdate | RVA 0x882d10 */
+<span id="rva-0x882d10">/* DodgePlayerAbilityBehaviour__OnAbilityUpdate | RVA 0x882d10 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -255,7 +255,7 @@ code_r0x000180883009:
 }
 
 
-/* DodgePlayerAbilityBehaviour__RunWaterEffect | RVA 0x8838c0 */
+<span id="rva-0x8838c0">/* DodgePlayerAbilityBehaviour__RunWaterEffect | RVA 0x8838c0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -393,7 +393,7 @@ void DodgePlayerAbilityBehaviour__RunWaterEffect(longlong param_1)
 }
 
 
-/* DodgePlayerAbilityBehaviour__OnBehaviourComplete | RVA 0x883010 */
+<span id="rva-0x883010">/* DodgePlayerAbilityBehaviour__OnBehaviourComplete | RVA 0x883010 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -435,7 +435,7 @@ code_r0x0001808830b5:
 }
 
 
-/* DodgePlayerAbilityBehaviour__OnNotify | RVA 0x8830c0 */
+<span id="rva-0x8830c0">/* DodgePlayerAbilityBehaviour__OnNotify | RVA 0x8830c0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -600,7 +600,7 @@ DAT_180883531:
 }
 
 
-/* DodgePlayerAbilityBehaviour__GetMetaUpgrades | RVA 0x8829a0 */
+<span id="rva-0x8829a0">/* DodgePlayerAbilityBehaviour__GetMetaUpgrades | RVA 0x8829a0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -640,7 +640,7 @@ code_r0x000180882a7c:
 }
 
 
-/* DodgePlayerAbilityBehaviour__InvokeDodgeLandEvent | RVA 0x882c00 */
+<span id="rva-0x882c00">/* DodgePlayerAbilityBehaviour__InvokeDodgeLandEvent | RVA 0x882c00 */</span>
 
 ulonglong DodgePlayerAbilityBehaviour__InvokeDodgeLandEvent(undefined8 param_1,undefined4 param_2)
 
@@ -673,7 +673,7 @@ ulonglong DodgePlayerAbilityBehaviour__InvokeDodgeLandEvent(undefined8 param_1,u
 }
 
 
-/* DodgePlayerAbilityBehaviour__InvokeDodgeFinishedEvent | RVA 0x882b60 */
+<span id="rva-0x882b60">/* DodgePlayerAbilityBehaviour__InvokeDodgeFinishedEvent | RVA 0x882b60 */</span>
 
 ulonglong DodgePlayerAbilityBehaviour__InvokeDodgeFinishedEvent
                     (undefined8 param_1,undefined4 param_2)
@@ -707,7 +707,7 @@ ulonglong DodgePlayerAbilityBehaviour__InvokeDodgeFinishedEvent
 }
 
 
-/* DodgePlayerAbilityBehaviour__InvokeDodgeDirectionEvent | RVA 0x882a90 */
+<span id="rva-0x882a90">/* DodgePlayerAbilityBehaviour__InvokeDodgeDirectionEvent | RVA 0x882a90 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -751,7 +751,7 @@ void DodgePlayerAbilityBehaviour__InvokeDodgeDirectionEvent(longlong param_1,und
 }
 
 
-/* DodgePlayerAbilityBehaviour__ChangeLayer | RVA 0x881af0 */
+<span id="rva-0x881af0">/* DodgePlayerAbilityBehaviour__ChangeLayer | RVA 0x881af0 */</span>
 
 ulonglong DodgePlayerAbilityBehaviour__ChangeLayer(undefined8 param_1,undefined4 param_2)
 
@@ -784,7 +784,7 @@ ulonglong DodgePlayerAbilityBehaviour__ChangeLayer(undefined8 param_1,undefined4
 }
 
 
-/* DodgePlayerAbilityBehaviour__ReevaluateDistance | RVA 0x883860 */
+<span id="rva-0x883860">/* DodgePlayerAbilityBehaviour__ReevaluateDistance | RVA 0x883860 */</span>
 
 void DodgePlayerAbilityBehaviour__ReevaluateDistance(longlong param_1)
 
@@ -811,7 +811,7 @@ void DodgePlayerAbilityBehaviour__ReevaluateDistance(longlong param_1)
 }
 
 
-/* DodgePlayerAbilityBehaviour__FindBestDodgeLocation | RVA 0x881b90 */
+<span id="rva-0x881b90">/* DodgePlayerAbilityBehaviour__FindBestDodgeLocation | RVA 0x881b90 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -1260,4 +1260,4 @@ code_r0x000180882988:
   return puVar8;
 }
 
-</code></pre></article></html>
+</code></pre></article><script src="../search.js"></script></body></html>

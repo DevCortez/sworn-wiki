@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>ShadowUltimateShadeSummonBlessing · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>ShadowUltimateShadeSummonBlessing</h1><details><summary>Callers (6)</summary><ul><li>ShadowUltimateShadeSummonBlessing__GetBaseShadeDamage · <a href="ShadowUltimateShadeSummonBlessing.c.html">ShadowUltimateShadeSummonBlessing__GetBlessingStatDescriptionInternal</a> (0.85)</li><li>ShadowUltimateShadeSummonBlessing__GetBaseShadeDamage · <a href="ShadowUltimateShadeSummonBlessing.c.html">ShadowUltimateShadeSummonBlessing__GetModifiedShadeDamage</a> (0.85)</li><li>ShadowUltimateShadeSummonBlessing__GetModifiedShadeDamage · <a href="ShadowUltimateShadeSummonAbilityBehaviour.c.html">ShadowUltimateShadeSummonAbilityBehaviour__RunShade</a> (0.5)</li><li>ShadowUltimateShadeSummonBlessing__GetNumberOfShadeSpawns · <a href="ShadowUltimateShadeSummonAbilityBehaviour.c.html">ShadowUltimateShadeSummonAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>ShadowUltimateShadeSummonBlessing__GetSpawnMobOffset · <a href="ShadowUltimateShadeSummonAbilityBehaviour.c.html">ShadowUltimateShadeSummonAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>ShadowUltimateShadeSummonBlessing__GetSpawnRange · <a href="ShadowUltimateShadeSummonAbilityBehaviour.c.html">ShadowUltimateShadeSummonAbilityBehaviour__OnPrepareData</a> (0.5)</li></ul></details><details><summary>Callees (5)</summary><ul><li>ShadowUltimateShadeSummonBlessing__GetBaseShadeDamage · <a href="Blessing.c.html">Blessing__get_AsBlessingLevel</a> (0.5)</li><li>ShadowUltimateShadeSummonBlessing__GetBlessingStatDescriptionInternal · <a href="ShadowUltimateShadeSummonBlessing.c.html">ShadowUltimateShadeSummonBlessing__GetBaseShadeDamage</a> (0.85)</li><li>ShadowUltimateShadeSummonBlessing__GetModifiedShadeDamage · <a href="ShadowUltimateShadeSummonBlessing.c.html">ShadowUltimateShadeSummonBlessing__GetBaseShadeDamage</a> (0.85)</li><li>ShadowUltimateShadeSummonBlessing__OnAdd · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>ShadowUltimateShadeSummonBlessing__OnRemove · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
-/* ShadowUltimateShadeSummonBlessing__GetBlessingStatDescriptionInternal | RVA 0xa543f0 */
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>ShadowUltimateShadeSummonBlessing · SWORN</title><body data-root="../"><article style="margin:2rem auto;padding:0 1rem"><div class="bar"><input type="search" id="search" aria-label="Search the wiki" placeholder="Search the wiki" autocomplete="off"><div id="results" hidden></div></div><a href="../GRAPH.html">Code graph</a><h1>ShadowUltimateShadeSummonBlessing</h1><details><summary>Callers (6)</summary><ul><li>ShadowUltimateShadeSummonBlessing__GetBaseShadeDamage · <a href="ShadowUltimateShadeSummonBlessing.c.html">ShadowUltimateShadeSummonBlessing__GetBlessingStatDescriptionInternal</a> (0.85)</li><li>ShadowUltimateShadeSummonBlessing__GetBaseShadeDamage · <a href="ShadowUltimateShadeSummonBlessing.c.html">ShadowUltimateShadeSummonBlessing__GetModifiedShadeDamage</a> (0.85)</li><li>ShadowUltimateShadeSummonBlessing__GetModifiedShadeDamage · <a href="ShadowUltimateShadeSummonAbilityBehaviour.c.html">ShadowUltimateShadeSummonAbilityBehaviour__RunShade</a> (0.5)</li><li>ShadowUltimateShadeSummonBlessing__GetNumberOfShadeSpawns · <a href="ShadowUltimateShadeSummonAbilityBehaviour.c.html">ShadowUltimateShadeSummonAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>ShadowUltimateShadeSummonBlessing__GetSpawnMobOffset · <a href="ShadowUltimateShadeSummonAbilityBehaviour.c.html">ShadowUltimateShadeSummonAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>ShadowUltimateShadeSummonBlessing__GetSpawnRange · <a href="ShadowUltimateShadeSummonAbilityBehaviour.c.html">ShadowUltimateShadeSummonAbilityBehaviour__OnPrepareData</a> (0.5)</li></ul></details><details><summary>Callees (5)</summary><ul><li>ShadowUltimateShadeSummonBlessing__GetBaseShadeDamage · <a href="Blessing.c.html">Blessing__get_AsBlessingLevel</a> (0.5)</li><li>ShadowUltimateShadeSummonBlessing__GetBlessingStatDescriptionInternal · <a href="ShadowUltimateShadeSummonBlessing.c.html">ShadowUltimateShadeSummonBlessing__GetBaseShadeDamage</a> (0.85)</li><li>ShadowUltimateShadeSummonBlessing__GetModifiedShadeDamage · <a href="ShadowUltimateShadeSummonBlessing.c.html">ShadowUltimateShadeSummonBlessing__GetBaseShadeDamage</a> (0.85)</li><li>ShadowUltimateShadeSummonBlessing__OnAdd · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>ShadowUltimateShadeSummonBlessing__OnRemove · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li></ul></details><pre><code>
+<span id="rva-0xa543f0">/* ShadowUltimateShadeSummonBlessing__GetBlessingStatDescriptionInternal | RVA 0xa543f0 */</span>
 
 undefined8 *
 ShadowUltimateShadeSummonBlessing__GetBlessingStatDescriptionInternal
@@ -130,7 +130,7 @@ ShadowUltimateShadeSummonBlessing__GetBlessingStatDescriptionInternal
 }
 
 
-/* ShadowUltimateShadeSummonBlessing__OnAdd | RVA 0xa54840 */
+<span id="rva-0xa54840">/* ShadowUltimateShadeSummonBlessing__OnAdd | RVA 0xa54840 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -183,7 +183,7 @@ void ShadowUltimateShadeSummonBlessing__OnAdd(longlong *param_1,undefined1 param
 }
 
 
-/* ShadowUltimateShadeSummonBlessing__OnRemove | RVA 0xa54950 */
+<span id="rva-0xa54950">/* ShadowUltimateShadeSummonBlessing__OnRemove | RVA 0xa54950 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -231,7 +231,7 @@ void ShadowUltimateShadeSummonBlessing__OnRemove
 }
 
 
-/* ShadowUltimateShadeSummonBlessing__GetBaseShadeDamage | RVA 0xa54320 */
+<span id="rva-0xa54320">/* ShadowUltimateShadeSummonBlessing__GetBaseShadeDamage | RVA 0xa54320 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -268,7 +268,7 @@ float ShadowUltimateShadeSummonBlessing__GetBaseShadeDamage
 }
 
 
-/* ShadowUltimateShadeSummonBlessing__GetModifiedShadeDamage | RVA 0xa545d0 */
+<span id="rva-0xa545d0">/* ShadowUltimateShadeSummonBlessing__GetModifiedShadeDamage | RVA 0xa545d0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -321,7 +321,7 @@ code_r0x000180a5471c:
 }
 
 
-/* ShadowUltimateShadeSummonBlessing__GetNumberOfShadeSpawns | RVA 0xa54730 */
+<span id="rva-0xa54730">/* ShadowUltimateShadeSummonBlessing__GetNumberOfShadeSpawns | RVA 0xa54730 */</span>
 
 ulonglong ShadowUltimateShadeSummonBlessing__GetNumberOfShadeSpawns(longlong param_1)
 
@@ -347,7 +347,7 @@ ulonglong ShadowUltimateShadeSummonBlessing__GetNumberOfShadeSpawns(longlong par
 }
 
 
-/* ShadowUltimateShadeSummonBlessing__GetSpawnRange | RVA 0xa547e0 */
+<span id="rva-0xa547e0">/* ShadowUltimateShadeSummonBlessing__GetSpawnRange | RVA 0xa547e0 */</span>
 
 ulonglong ShadowUltimateShadeSummonBlessing__GetSpawnRange(longlong param_1)
 
@@ -373,7 +373,7 @@ ulonglong ShadowUltimateShadeSummonBlessing__GetSpawnRange(longlong param_1)
 }
 
 
-/* ShadowUltimateShadeSummonBlessing__GetSpawnMobOffset | RVA 0xa54780 */
+<span id="rva-0xa54780">/* ShadowUltimateShadeSummonBlessing__GetSpawnMobOffset | RVA 0xa54780 */</span>
 
 ulonglong ShadowUltimateShadeSummonBlessing__GetSpawnMobOffset(longlong param_1)
 
@@ -398,4 +398,4 @@ ulonglong ShadowUltimateShadeSummonBlessing__GetSpawnMobOffset(longlong param_1)
   return uVar3;
 }
 
-</code></pre></article></html>
+</code></pre></article><script src="../search.js"></script></body></html>

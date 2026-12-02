@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>SlowAreaPlayerStatusBehavior · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>SlowAreaPlayerStatusBehavior</h1><details><summary>Callers (13)</summary><ul><li>SlowAreaPlayerStatusBehavior__AddMovementMods · <a href="DeathUltimateSoulMissilesAbilityBehaviour.c.html">DeathUltimateSoulMissilesAbilityBehaviour__OnBehaviourComplete</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__AddMovementMods · <a href="DragonDivePlayerAbilityBehaviour.c.html">DragonDivePlayerAbilityBehaviour__OnBehaviourComplete</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__AddMovementMods · <a href="FrostUltimateAbilityBehaviour.c.html">FrostUltimateAbilityBehaviour__OnBehaviourComplete</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__AddMovementMods · <a href="ShadowUltimateShadeSummonAbilityBehaviour.c.html">ShadowUltimateShadeSummonAbilityBehaviour__OnBehaviourComplete</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__AddMovementMods · <a href="VenomUltimateBileBarrageAbilityBehaviour.c.html">VenomUltimateBileBarrageAbilityBehaviour__OnBehaviourComplete</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__RemoveMovementMods · <a href="DeathUltimateSoulMissilesAbilityBehaviour.c.html">DeathUltimateSoulMissilesAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__RemoveMovementMods · <a href="DragonDivePlayerAbilityBehaviour.c.html">DragonDivePlayerAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__RemoveMovementMods · <a href="FrostUltimateAbilityBehaviour.c.html">FrostUltimateAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__RemoveMovementMods · <a href="ShadowUltimateShadeSummonAbilityBehaviour.c.html">ShadowUltimateShadeSummonAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__RemoveMovementMods · <a href="VenomUltimateBileBarrageAbilityBehaviour.c.html">VenomUltimateBileBarrageAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__SetupVFX · <a href="SlowAreaPlayerStatusBehavior.c.html">SlowAreaPlayerStatusBehavior__OnStart</a> (0.85)</li><li>SlowAreaPlayerStatusBehavior__get_PercentSlow · <a href="GauntletLightAttackWindupAbilityBehavior.c.html">GauntletLightAttackWindupAbilityBehavior__OnPrepareAbility</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__get_PercentSlow · <a href="HalberdHeavyLungeChargeAbilityBehavior.c.html">HalberdHeavyLungeChargeAbilityBehavior__OnPrepareAbility</a> (0.5)</li></ul></details><details><summary>Callees (6)</summary><ul><li>SlowAreaPlayerStatusBehavior__CleanupVFX · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__OnSetup · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__OnStart · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__OnStart · <a href="SlowAreaPlayerStatusBehavior.c.html">SlowAreaPlayerStatusBehavior__SetupVFX</a> (0.85)</li><li>SlowAreaPlayerStatusBehavior__OnStop · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__OnStop · <a href="FootprintPlayerStatusBehavior.c.html">FootprintPlayerStatusBehavior__AddDuration</a> (0.5)</li></ul></details><pre><code>
-/* SlowAreaPlayerStatusBehavior__get_Icon | RVA 0xddb510 */
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>SlowAreaPlayerStatusBehavior · SWORN</title><body data-root="../"><article style="margin:2rem auto;padding:0 1rem"><div class="bar"><input type="search" id="search" aria-label="Search the wiki" placeholder="Search the wiki" autocomplete="off"><div id="results" hidden></div></div><a href="../GRAPH.html">Code graph</a><h1>SlowAreaPlayerStatusBehavior</h1><details><summary>Callers (13)</summary><ul><li>SlowAreaPlayerStatusBehavior__AddMovementMods · <a href="DeathUltimateSoulMissilesAbilityBehaviour.c.html">DeathUltimateSoulMissilesAbilityBehaviour__OnBehaviourComplete</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__AddMovementMods · <a href="DragonDivePlayerAbilityBehaviour.c.html">DragonDivePlayerAbilityBehaviour__OnBehaviourComplete</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__AddMovementMods · <a href="FrostUltimateAbilityBehaviour.c.html">FrostUltimateAbilityBehaviour__OnBehaviourComplete</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__AddMovementMods · <a href="ShadowUltimateShadeSummonAbilityBehaviour.c.html">ShadowUltimateShadeSummonAbilityBehaviour__OnBehaviourComplete</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__AddMovementMods · <a href="VenomUltimateBileBarrageAbilityBehaviour.c.html">VenomUltimateBileBarrageAbilityBehaviour__OnBehaviourComplete</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__RemoveMovementMods · <a href="DeathUltimateSoulMissilesAbilityBehaviour.c.html">DeathUltimateSoulMissilesAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__RemoveMovementMods · <a href="DragonDivePlayerAbilityBehaviour.c.html">DragonDivePlayerAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__RemoveMovementMods · <a href="FrostUltimateAbilityBehaviour.c.html">FrostUltimateAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__RemoveMovementMods · <a href="ShadowUltimateShadeSummonAbilityBehaviour.c.html">ShadowUltimateShadeSummonAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__RemoveMovementMods · <a href="VenomUltimateBileBarrageAbilityBehaviour.c.html">VenomUltimateBileBarrageAbilityBehaviour__OnPrepareData</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__SetupVFX · <a href="SlowAreaPlayerStatusBehavior.c.html">SlowAreaPlayerStatusBehavior__OnStart</a> (0.85)</li><li>SlowAreaPlayerStatusBehavior__get_PercentSlow · <a href="GauntletLightAttackWindupAbilityBehavior.c.html">GauntletLightAttackWindupAbilityBehavior__OnPrepareAbility</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__get_PercentSlow · <a href="HalberdHeavyLungeChargeAbilityBehavior.c.html">HalberdHeavyLungeChargeAbilityBehavior__OnPrepareAbility</a> (0.5)</li></ul></details><details><summary>Callees (6)</summary><ul><li>SlowAreaPlayerStatusBehavior__CleanupVFX · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__OnSetup · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__OnStart · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__OnStart · <a href="SlowAreaPlayerStatusBehavior.c.html">SlowAreaPlayerStatusBehavior__SetupVFX</a> (0.85)</li><li>SlowAreaPlayerStatusBehavior__OnStop · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>SlowAreaPlayerStatusBehavior__OnStop · <a href="FootprintPlayerStatusBehavior.c.html">FootprintPlayerStatusBehavior__AddDuration</a> (0.5)</li></ul></details><pre><code>
+<span id="rva-0xddb510">/* SlowAreaPlayerStatusBehavior__get_Icon | RVA 0xddb510 */</span>
 
 undefined8 SlowAreaPlayerStatusBehavior__get_Icon(longlong param_1)
 
@@ -21,7 +21,7 @@ undefined8 SlowAreaPlayerStatusBehavior__get_Icon(longlong param_1)
 }
 
 
-/* SlowAreaPlayerStatusBehavior__get_PercentSlow | RVA 0xddb550 */
+<span id="rva-0xddb550">/* SlowAreaPlayerStatusBehavior__get_PercentSlow | RVA 0xddb550 */</span>
 
 ulonglong SlowAreaPlayerStatusBehavior__get_PercentSlow(longlong param_1)
 
@@ -43,7 +43,7 @@ ulonglong SlowAreaPlayerStatusBehavior__get_PercentSlow(longlong param_1)
 }
 
 
-/* SlowAreaPlayerStatusBehavior__AddSlowSource | RVA 0xdda5a0 */
+<span id="rva-0xdda5a0">/* SlowAreaPlayerStatusBehavior__AddSlowSource | RVA 0xdda5a0 */</span>
 
 void SlowAreaPlayerStatusBehavior__AddSlowSource(longlong param_1)
 
@@ -54,7 +54,7 @@ void SlowAreaPlayerStatusBehavior__AddSlowSource(longlong param_1)
 }
 
 
-/* SlowAreaPlayerStatusBehavior__RemoveSlowSource | RVA 0xddb0b0 */
+<span id="rva-0xddb0b0">/* SlowAreaPlayerStatusBehavior__RemoveSlowSource | RVA 0xddb0b0 */</span>
 
 void SlowAreaPlayerStatusBehavior__RemoveSlowSource(longlong *param_1)
 
@@ -93,7 +93,7 @@ void SlowAreaPlayerStatusBehavior__RemoveSlowSource(longlong *param_1)
 }
 
 
-/* SlowAreaPlayerStatusBehavior__RemoveMovementMods | RVA 0xddaf50 */
+<span id="rva-0xddaf50">/* SlowAreaPlayerStatusBehavior__RemoveMovementMods | RVA 0xddaf50 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -166,7 +166,7 @@ void SlowAreaPlayerStatusBehavior__RemoveMovementMods(longlong param_1)
 }
 
 
-/* SlowAreaPlayerStatusBehavior__AddMovementMods | RVA 0xdda430 */
+<span id="rva-0xdda430">/* SlowAreaPlayerStatusBehavior__AddMovementMods | RVA 0xdda430 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -231,7 +231,7 @@ void SlowAreaPlayerStatusBehavior__AddMovementMods(longlong param_1)
 }
 
 
-/* SlowAreaPlayerStatusBehavior__OnStart | RVA 0xdda7b0 */
+<span id="rva-0xdda7b0">/* SlowAreaPlayerStatusBehavior__OnStart | RVA 0xdda7b0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -423,7 +423,7 @@ void SlowAreaPlayerStatusBehavior__OnStart(longlong *param_1)
 }
 
 
-/* SlowAreaPlayerStatusBehavior__OnSetup | RVA 0xdda710 */
+<span id="rva-0xdda710">/* SlowAreaPlayerStatusBehavior__OnSetup | RVA 0xdda710 */</span>
 
 /* WARNING: Possible PIC construction at 0x000180dda77b: Changing call to branch */
 /* WARNING: Removing unreachable block (ram,0x000180dda780) */
@@ -472,7 +472,7 @@ ulonglong SlowAreaPlayerStatusBehavior__OnSetup(longlong *param_1)
 }
 
 
-/* SlowAreaPlayerStatusBehavior__OnStop | RVA 0xddaca0 */
+<span id="rva-0xddaca0">/* SlowAreaPlayerStatusBehavior__OnStop | RVA 0xddaca0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -588,7 +588,7 @@ code_r0x000180ddae89:
 }
 
 
-/* SlowAreaPlayerStatusBehavior__SetupVFX | RVA 0xddb0c0 */
+<span id="rva-0xddb0c0">/* SlowAreaPlayerStatusBehavior__SetupVFX | RVA 0xddb0c0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -722,7 +722,7 @@ DAT_180ddb406:
 }
 
 
-/* SlowAreaPlayerStatusBehavior__StopVFX | RVA 0xddb410 */
+<span id="rva-0xddb410">/* SlowAreaPlayerStatusBehavior__StopVFX | RVA 0xddb410 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -767,7 +767,7 @@ code_r0x000180ddb4bc:
 }
 
 
-/* SlowAreaPlayerStatusBehavior__CleanupVFX | RVA 0xdda5c0 */
+<span id="rva-0xdda5c0">/* SlowAreaPlayerStatusBehavior__CleanupVFX | RVA 0xdda5c0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -830,4 +830,4 @@ code_r0x000180dda701:
   return;
 }
 
-</code></pre></article></html>
+</code></pre></article><script src="../search.js"></script></body></html>

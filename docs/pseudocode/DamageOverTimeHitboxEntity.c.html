@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>DamageOverTimeHitboxEntity · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>DamageOverTimeHitboxEntity</h1><details><summary>Callers (15)</summary><ul><li>DamageOverTimeHitboxEntity__Initialize · <a href="ArcaneBladesBladeStormHeavyAttackAbilityBehaviour.c.html">ArcaneBladesBladeStormHeavyAttackAbilityBehaviour__OnBehaviourComplete</a> (0.5)</li><li>DamageOverTimeHitboxEntity__Initialize · <a href="ArcaneBladesBladeStormHeavyAttackAbilityBehaviour.c.html">ArcaneBladesBladeStormHeavyAttackAbilityBehaviour__SpawnEntity</a> (0.5)</li><li>DamageOverTimeHitboxEntity__Initialize · <a href="DamageOverTimeMobAbilityBehaviour.c.html">DamageOverTimeMobAbilityBehaviour__OnSpawnEntity</a> (0.5)</li><li>DamageOverTimeHitboxEntity__Initialize · <a href="SporeShroomSporeAbilityBehaviour.c.html">SporeShroomSporeAbilityBehaviour__SpawnEntity</a> (0.5)</li><li>DamageOverTimeHitboxEntity__Initialize · <a href="SwordHeavyAttackAbilityBehaviour.c.html">SwordHeavyAttackAbilityBehaviour__OnNotify</a> (0.5)</li><li>DamageOverTimeHitboxEntity__InitializeInternal · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__HandleRpc</a> (0.85)</li><li>DamageOverTimeHitboxEntity__InitializeInternal · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__Initialize</a> (0.85)</li><li>DamageOverTimeHitboxEntity__InitializeInternal · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__SyncInitialize_INVOKE</a> (0.85)</li><li>DamageOverTimeHitboxEntity__SetOverrides · <a href="ArcaneBladesBladeStormHeavyAttackAbilityBehaviour.c.html">ArcaneBladesBladeStormHeavyAttackAbilityBehaviour__OnBehaviourComplete</a> (0.5)</li><li>DamageOverTimeHitboxEntity__SetOverrides · <a href="ArcaneBladesBladeStormHeavyAttackAbilityBehaviour.c.html">ArcaneBladesBladeStormHeavyAttackAbilityBehaviour__SpawnEntity</a> (0.5)</li><li>DamageOverTimeHitboxEntity__SetOverridesInternal · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__HandleRpc</a> (0.85)</li><li>DamageOverTimeHitboxEntity__SetOverridesInternal · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__SyncSetOverrides_INVOKE</a> (0.85)</li><li>DamageOverTimeHitboxEntity__SyncSetOverrides · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__HandleRpc</a> (0.85)</li><li>DamageOverTimeHitboxEntity__SyncSetOverrides · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__SetOverrides</a> (0.85)</li><li>DamageOverTimeHitboxEntity__SyncSetOverrides · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__SyncSetOverrides_INVOKE</a> (0.85)</li></ul></details><details><summary>Callees (9)</summary><ul><li>DamageOverTimeHitboxEntity__ApplyDamage · <a href="AbilityUtils.c.html">AbilityUtils__AbilityHit</a> (0.5)</li><li>DamageOverTimeHitboxEntity__HandleRpc · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__InitializeInternal</a> (0.85)</li><li>DamageOverTimeHitboxEntity__HandleRpc · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__SetOverridesInternal</a> (0.85)</li><li>DamageOverTimeHitboxEntity__HandleRpc · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__SyncSetOverrides</a> (0.85)</li><li>DamageOverTimeHitboxEntity__Initialize · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__InitializeInternal</a> (0.85)</li><li>DamageOverTimeHitboxEntity__SetOverrides · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__SyncSetOverrides</a> (0.85)</li><li>DamageOverTimeHitboxEntity__SyncInitialize_INVOKE · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__InitializeInternal</a> (0.85)</li><li>DamageOverTimeHitboxEntity__SyncSetOverrides_INVOKE · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__SetOverridesInternal</a> (0.85)</li><li>DamageOverTimeHitboxEntity__SyncSetOverrides_INVOKE · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__SyncSetOverrides</a> (0.85)</li></ul></details><pre><code>
-/* DamageOverTimeHitboxEntity__Initialize | RVA 0xca6930 */
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>DamageOverTimeHitboxEntity · SWORN</title><body data-root="../"><article style="margin:2rem auto;padding:0 1rem"><div class="bar"><input type="search" id="search" aria-label="Search the wiki" placeholder="Search the wiki" autocomplete="off"><div id="results" hidden></div></div><a href="../GRAPH.html">Code graph</a><h1>DamageOverTimeHitboxEntity</h1><details><summary>Callers (15)</summary><ul><li>DamageOverTimeHitboxEntity__Initialize · <a href="ArcaneBladesBladeStormHeavyAttackAbilityBehaviour.c.html">ArcaneBladesBladeStormHeavyAttackAbilityBehaviour__OnBehaviourComplete</a> (0.5)</li><li>DamageOverTimeHitboxEntity__Initialize · <a href="ArcaneBladesBladeStormHeavyAttackAbilityBehaviour.c.html">ArcaneBladesBladeStormHeavyAttackAbilityBehaviour__SpawnEntity</a> (0.5)</li><li>DamageOverTimeHitboxEntity__Initialize · <a href="DamageOverTimeMobAbilityBehaviour.c.html">DamageOverTimeMobAbilityBehaviour__OnSpawnEntity</a> (0.5)</li><li>DamageOverTimeHitboxEntity__Initialize · <a href="SporeShroomSporeAbilityBehaviour.c.html">SporeShroomSporeAbilityBehaviour__SpawnEntity</a> (0.5)</li><li>DamageOverTimeHitboxEntity__Initialize · <a href="SwordHeavyAttackAbilityBehaviour.c.html">SwordHeavyAttackAbilityBehaviour__OnNotify</a> (0.5)</li><li>DamageOverTimeHitboxEntity__InitializeInternal · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__HandleRpc</a> (0.85)</li><li>DamageOverTimeHitboxEntity__InitializeInternal · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__Initialize</a> (0.85)</li><li>DamageOverTimeHitboxEntity__InitializeInternal · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__SyncInitialize_INVOKE</a> (0.85)</li><li>DamageOverTimeHitboxEntity__SetOverrides · <a href="ArcaneBladesBladeStormHeavyAttackAbilityBehaviour.c.html">ArcaneBladesBladeStormHeavyAttackAbilityBehaviour__OnBehaviourComplete</a> (0.5)</li><li>DamageOverTimeHitboxEntity__SetOverrides · <a href="ArcaneBladesBladeStormHeavyAttackAbilityBehaviour.c.html">ArcaneBladesBladeStormHeavyAttackAbilityBehaviour__SpawnEntity</a> (0.5)</li><li>DamageOverTimeHitboxEntity__SetOverridesInternal · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__HandleRpc</a> (0.85)</li><li>DamageOverTimeHitboxEntity__SetOverridesInternal · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__SyncSetOverrides_INVOKE</a> (0.85)</li><li>DamageOverTimeHitboxEntity__SyncSetOverrides · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__HandleRpc</a> (0.85)</li><li>DamageOverTimeHitboxEntity__SyncSetOverrides · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__SetOverrides</a> (0.85)</li><li>DamageOverTimeHitboxEntity__SyncSetOverrides · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__SyncSetOverrides_INVOKE</a> (0.85)</li></ul></details><details><summary>Callees (9)</summary><ul><li>DamageOverTimeHitboxEntity__ApplyDamage · <a href="AbilityUtils.c.html">AbilityUtils__AbilityHit</a> (0.5)</li><li>DamageOverTimeHitboxEntity__HandleRpc · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__InitializeInternal</a> (0.85)</li><li>DamageOverTimeHitboxEntity__HandleRpc · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__SetOverridesInternal</a> (0.85)</li><li>DamageOverTimeHitboxEntity__HandleRpc · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__SyncSetOverrides</a> (0.85)</li><li>DamageOverTimeHitboxEntity__Initialize · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__InitializeInternal</a> (0.85)</li><li>DamageOverTimeHitboxEntity__SetOverrides · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__SyncSetOverrides</a> (0.85)</li><li>DamageOverTimeHitboxEntity__SyncInitialize_INVOKE · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__InitializeInternal</a> (0.85)</li><li>DamageOverTimeHitboxEntity__SyncSetOverrides_INVOKE · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__SetOverridesInternal</a> (0.85)</li><li>DamageOverTimeHitboxEntity__SyncSetOverrides_INVOKE · <a href="DamageOverTimeHitboxEntity.c.html">DamageOverTimeHitboxEntity__SyncSetOverrides</a> (0.85)</li></ul></details><pre><code>
+<span id="rva-0xca6930">/* DamageOverTimeHitboxEntity__Initialize | RVA 0xca6930 */</span>
 
 void DamageOverTimeHitboxEntity__Initialize
                (longlong param_1,ushort param_2,undefined8 *param_3,undefined1 param_4,char param_5,
@@ -112,7 +112,7 @@ void DamageOverTimeHitboxEntity__Initialize
 }
 
 
-/* DamageOverTimeHitboxEntity__SetOverrides | RVA 0xca71b0 */
+<span id="rva-0xca71b0">/* DamageOverTimeHitboxEntity__SetOverrides | RVA 0xca71b0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -174,7 +174,7 @@ code_r0x000180ca712d:
 }
 
 
-/* DamageOverTimeHitboxEntity__Stop | RVA 0xca7280 */
+<span id="rva-0xca7280">/* DamageOverTimeHitboxEntity__Stop | RVA 0xca7280 */</span>
 
 void DamageOverTimeHitboxEntity__Stop(longlong param_1)
 
@@ -206,7 +206,7 @@ void DamageOverTimeHitboxEntity__Stop(longlong param_1)
 }
 
 
-/* DamageOverTimeHitboxEntity__SetDuration | RVA 0xca6f80 */
+<span id="rva-0xca6f80">/* DamageOverTimeHitboxEntity__SetDuration | RVA 0xca6f80 */</span>
 
 void DamageOverTimeHitboxEntity__SetDuration(longlong param_1,undefined4 param_2)
 
@@ -236,7 +236,7 @@ void DamageOverTimeHitboxEntity__SetDuration(longlong param_1,undefined4 param_2
 }
 
 
-/* DamageOverTimeHitboxEntity__Update | RVA 0xca7870 */
+<span id="rva-0xca7870">/* DamageOverTimeHitboxEntity__Update | RVA 0xca7870 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -322,7 +322,7 @@ void DamageOverTimeHitboxEntity__Update(longlong param_1)
 }
 
 
-/* DamageOverTimeHitboxEntity__OnTriggerStay | RVA 0xca6f50 */
+<span id="rva-0xca6f50">/* DamageOverTimeHitboxEntity__OnTriggerStay | RVA 0xca6f50 */</span>
 
 void DamageOverTimeHitboxEntity__OnTriggerStay(longlong *param_1,undefined8 param_2)
 
@@ -334,7 +334,7 @@ void DamageOverTimeHitboxEntity__OnTriggerStay(longlong *param_1,undefined8 para
 }
 
 
-/* DamageOverTimeHitboxEntity__OnTriggerExit | RVA 0xca6cd0 */
+<span id="rva-0xca6cd0">/* DamageOverTimeHitboxEntity__OnTriggerExit | RVA 0xca6cd0 */</span>
 
 void DamageOverTimeHitboxEntity__OnTriggerExit(longlong *param_1,undefined8 param_2)
 
@@ -346,7 +346,7 @@ void DamageOverTimeHitboxEntity__OnTriggerExit(longlong *param_1,undefined8 para
 }
 
 
-/* DamageOverTimeHitboxEntity__StopInternal | RVA 0xca7260 */
+<span id="rva-0xca7260">/* DamageOverTimeHitboxEntity__StopInternal | RVA 0xca7260 */</span>
 
 void DamageOverTimeHitboxEntity__StopInternal(longlong param_1)
 
@@ -359,7 +359,7 @@ void DamageOverTimeHitboxEntity__StopInternal(longlong param_1)
 }
 
 
-/* DamageOverTimeHitboxEntity__SetDurationInternal | RVA 0xca6f70 */
+<span id="rva-0xca6f70">/* DamageOverTimeHitboxEntity__SetDurationInternal | RVA 0xca6f70 */</span>
 
 void DamageOverTimeHitboxEntity__SetDurationInternal(longlong param_1,undefined4 param_2)
 
@@ -369,7 +369,7 @@ void DamageOverTimeHitboxEntity__SetDurationInternal(longlong param_1,undefined4
 }
 
 
-/* DamageOverTimeHitboxEntity__InitializeInternal | RVA 0xca67b0 */
+<span id="rva-0xca67b0">/* DamageOverTimeHitboxEntity__InitializeInternal | RVA 0xca67b0 */</span>
 
 void DamageOverTimeHitboxEntity__InitializeInternal
                (longlong param_1,undefined2 param_2,undefined4 param_3,undefined8 *param_4,
@@ -431,7 +431,7 @@ code_r0x000180ca6928:
 }
 
 
-/* DamageOverTimeHitboxEntity__SetOverridesInternal | RVA 0xca7040 */
+<span id="rva-0xca7040">/* DamageOverTimeHitboxEntity__SetOverridesInternal | RVA 0xca7040 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -483,7 +483,7 @@ code_r0x000180ca712d:
 }
 
 
-/* DamageOverTimeHitboxEntity__OnTriggerExitInternal | RVA 0xca6ba0 */
+<span id="rva-0xca6ba0">/* DamageOverTimeHitboxEntity__OnTriggerExitInternal | RVA 0xca6ba0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -537,7 +537,7 @@ code_r0x000180ca6cbd:
 }
 
 
-/* DamageOverTimeHitboxEntity__OnTriggerStayInternal | RVA 0xca6cf0 */
+<span id="rva-0xca6cf0">/* DamageOverTimeHitboxEntity__OnTriggerStayInternal | RVA 0xca6cf0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -633,7 +633,7 @@ code_r0x000180ca6f40:
 }
 
 
-/* DamageOverTimeHitboxEntity__ApplyDamage | RVA 0xca6250 */
+<span id="rva-0xca6250">/* DamageOverTimeHitboxEntity__ApplyDamage | RVA 0xca6250 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -835,7 +835,7 @@ void DamageOverTimeHitboxEntity__ApplyDamage(longlong param_1,longlong param_2)
 }
 
 
-/* DamageOverTimeHitboxEntity__SyncDuration | RVA 0xca7340 */
+<span id="rva-0xca7340">/* DamageOverTimeHitboxEntity__SyncDuration | RVA 0xca7340 */</span>
 
 void DamageOverTimeHitboxEntity__SyncDuration(undefined8 param_1,undefined4 param_2)
 
@@ -864,7 +864,7 @@ void DamageOverTimeHitboxEntity__SyncDuration(undefined8 param_1,undefined4 para
 }
 
 
-/* DamageOverTimeHitboxEntity__SyncInitialize | RVA 0xca7460 */
+<span id="rva-0xca7460">/* DamageOverTimeHitboxEntity__SyncInitialize | RVA 0xca7460 */</span>
 
 void DamageOverTimeHitboxEntity__SyncInitialize
                (undefined8 param_1,ushort param_2,undefined4 param_3,undefined8 *param_4,
@@ -922,7 +922,7 @@ void DamageOverTimeHitboxEntity__SyncInitialize
 }
 
 
-/* DamageOverTimeHitboxEntity__SyncSetOverrides | RVA 0xca76c0 */
+<span id="rva-0xca76c0">/* DamageOverTimeHitboxEntity__SyncSetOverrides | RVA 0xca76c0 */</span>
 
 void DamageOverTimeHitboxEntity__SyncSetOverrides
                (undefined8 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
@@ -959,7 +959,7 @@ void DamageOverTimeHitboxEntity__SyncSetOverrides
 }
 
 
-/* DamageOverTimeHitboxEntity__SyncStop | RVA 0xca77c0 */
+<span id="rva-0xca77c0">/* DamageOverTimeHitboxEntity__SyncStop | RVA 0xca77c0 */</span>
 
 void DamageOverTimeHitboxEntity__SyncStop(undefined8 param_1)
 
@@ -988,7 +988,7 @@ void DamageOverTimeHitboxEntity__SyncStop(undefined8 param_1)
 }
 
 
-/* DamageOverTimeHitboxEntity__HandleRpc | RVA 0xca6510 */
+<span id="rva-0xca6510">/* DamageOverTimeHitboxEntity__HandleRpc | RVA 0xca6510 */</span>
 
 undefined8
 DamageOverTimeHitboxEntity__HandleRpc
@@ -1096,7 +1096,7 @@ DamageOverTimeHitboxEntity__HandleRpc
 }
 
 
-/* DamageOverTimeHitboxEntity__SyncInitialize_INVOKE | RVA 0xca7400 */
+<span id="rva-0xca7400">/* DamageOverTimeHitboxEntity__SyncInitialize_INVOKE | RVA 0xca7400 */</span>
 
 void DamageOverTimeHitboxEntity__SyncInitialize_INVOKE(void)
 
@@ -1106,7 +1106,7 @@ void DamageOverTimeHitboxEntity__SyncInitialize_INVOKE(void)
 }
 
 
-/* DamageOverTimeHitboxEntity__SyncSetOverrides_INVOKE | RVA 0xca7570 */
+<span id="rva-0xca7570">/* DamageOverTimeHitboxEntity__SyncSetOverrides_INVOKE | RVA 0xca7570 */</span>
 
 void DamageOverTimeHitboxEntity__SyncSetOverrides_INVOKE
                (undefined8 param_1,undefined8 param_2,undefined4 param_3,undefined4 param_4,
@@ -1156,7 +1156,7 @@ void DamageOverTimeHitboxEntity__SyncSetOverrides_INVOKE
 }
 
 
-/* DamageOverTimeHitboxEntity__MaxRpcHeader | RVA 0x819d90 */
+<span id="rva-0x819d90">/* DamageOverTimeHitboxEntity__MaxRpcHeader | RVA 0x819d90 */</span>
 
 char DamageOverTimeHitboxEntity__MaxRpcHeader(undefined8 param_1)
 
@@ -1167,4 +1167,4 @@ char DamageOverTimeHitboxEntity__MaxRpcHeader(undefined8 param_1)
   return cVar1 + &#x27;\x04&#x27;;
 }
 
-</code></pre></article></html>
+</code></pre></article><script src="../search.js"></script></body></html>

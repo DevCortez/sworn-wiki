@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>CompanionDamageShieldStatus · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>CompanionDamageShieldStatus</h1><details><summary>Callers (6)</summary><ul><li>CompanionDamageShieldStatus__Initialize · <a href="CompanionDamageShieldBlessing.c.html">CompanionDamageShieldBlessing__AddBlessing</a> (0.5)</li><li>CompanionDamageShieldStatus__Initialize · <a href="CompanionDamageShieldBlessing.c.html">CompanionDamageShieldBlessing__CheckCompanion</a> (0.5)</li><li>CompanionDamageShieldStatus__Initialize · <a href="CompanionDamageShieldBlessing.c.html">CompanionDamageShieldBlessing__OnAdd</a> (0.5)</li><li>CompanionDamageShieldStatus__SpendShield · <a href="CompanionDamageShieldStatus.c.html">CompanionDamageShieldStatus__HandleRpc</a> (0.85)</li><li>CompanionDamageShieldStatus__SpendShield · <a href="CompanionDamageShieldStatus.c.html">CompanionDamageShieldStatus__OnUpdate</a> (0.85)</li><li>CompanionDamageShieldStatus__SyncShieldNotReady · <a href="CompanionDamageShieldStatus.c.html">CompanionDamageShieldStatus__OnUpdate</a> (0.85)</li></ul></details><details><summary>Callees (10)</summary><ul><li>CompanionDamageShieldStatus__HandleRpc · <a href="CompanionDamageShieldStatus.c.html">CompanionDamageShieldStatus__SpendShield</a> (0.85)</li><li>CompanionDamageShieldStatus__OnOwnerDespawned · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>CompanionDamageShieldStatus__OnOwnerSpawned · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>CompanionDamageShieldStatus__OnSetup · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>CompanionDamageShieldStatus__OnStart · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>CompanionDamageShieldStatus__OnStop · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>CompanionDamageShieldStatus__OnUpdate · <a href="CompanionDamageShieldStatus.c.html">CompanionDamageShieldStatus__SpendShield</a> (0.85)</li><li>CompanionDamageShieldStatus__OnUpdate · <a href="CompanionDamageShieldStatus.c.html">CompanionDamageShieldStatus__SyncShieldNotReady</a> (0.85)</li><li>CompanionDamageShieldStatus__OnUpdate · <a href="DamageShieldStatus.c.html">DamageShieldStatus__AddStacks</a> (0.5)</li><li>CompanionDamageShieldStatus__OnUpdate · <a href="DamageShieldStatus.c.html">DamageShieldStatus__get_MaxStacks</a> (0.5)</li></ul></details><pre><code>
-/* CompanionDamageShieldStatus__Initialize | RVA 0xd4e680 */
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>CompanionDamageShieldStatus · SWORN</title><body data-root="../"><article style="margin:2rem auto;padding:0 1rem"><div class="bar"><input type="search" id="search" aria-label="Search the wiki" placeholder="Search the wiki" autocomplete="off"><div id="results" hidden></div></div><a href="../GRAPH.html">Code graph</a><h1>CompanionDamageShieldStatus</h1><details><summary>Callers (6)</summary><ul><li>CompanionDamageShieldStatus__Initialize · <a href="CompanionDamageShieldBlessing.c.html">CompanionDamageShieldBlessing__AddBlessing</a> (0.5)</li><li>CompanionDamageShieldStatus__Initialize · <a href="CompanionDamageShieldBlessing.c.html">CompanionDamageShieldBlessing__CheckCompanion</a> (0.5)</li><li>CompanionDamageShieldStatus__Initialize · <a href="CompanionDamageShieldBlessing.c.html">CompanionDamageShieldBlessing__OnAdd</a> (0.5)</li><li>CompanionDamageShieldStatus__SpendShield · <a href="CompanionDamageShieldStatus.c.html">CompanionDamageShieldStatus__HandleRpc</a> (0.85)</li><li>CompanionDamageShieldStatus__SpendShield · <a href="CompanionDamageShieldStatus.c.html">CompanionDamageShieldStatus__OnUpdate</a> (0.85)</li><li>CompanionDamageShieldStatus__SyncShieldNotReady · <a href="CompanionDamageShieldStatus.c.html">CompanionDamageShieldStatus__OnUpdate</a> (0.85)</li></ul></details><details><summary>Callees (10)</summary><ul><li>CompanionDamageShieldStatus__HandleRpc · <a href="CompanionDamageShieldStatus.c.html">CompanionDamageShieldStatus__SpendShield</a> (0.85)</li><li>CompanionDamageShieldStatus__OnOwnerDespawned · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>CompanionDamageShieldStatus__OnOwnerSpawned · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>CompanionDamageShieldStatus__OnSetup · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>CompanionDamageShieldStatus__OnStart · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>CompanionDamageShieldStatus__OnStop · <a href="BasicCompanionAbility.c.html">BasicCompanionAbility__InitializeBehaviour</a> (0.5)</li><li>CompanionDamageShieldStatus__OnUpdate · <a href="CompanionDamageShieldStatus.c.html">CompanionDamageShieldStatus__SpendShield</a> (0.85)</li><li>CompanionDamageShieldStatus__OnUpdate · <a href="CompanionDamageShieldStatus.c.html">CompanionDamageShieldStatus__SyncShieldNotReady</a> (0.85)</li><li>CompanionDamageShieldStatus__OnUpdate · <a href="DamageShieldStatus.c.html">DamageShieldStatus__AddStacks</a> (0.5)</li><li>CompanionDamageShieldStatus__OnUpdate · <a href="DamageShieldStatus.c.html">DamageShieldStatus__get_MaxStacks</a> (0.5)</li></ul></details><pre><code>
+<span id="rva-0xd4e680">/* CompanionDamageShieldStatus__Initialize | RVA 0xd4e680 */</span>
 
 void CompanionDamageShieldStatus__Initialize(longlong *param_1)
 
@@ -34,7 +34,7 @@ void CompanionDamageShieldStatus__Initialize(longlong *param_1)
 }
 
 
-/* CompanionDamageShieldStatus__OnUpdate | RVA 0xd4eca0 */
+<span id="rva-0xd4eca0">/* CompanionDamageShieldStatus__OnUpdate | RVA 0xd4eca0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -186,7 +186,7 @@ DAT_180d4f045:
 }
 
 
-/* CompanionDamageShieldStatus__OnSetup | RVA 0xd4e980 */
+<span id="rva-0xd4e980">/* CompanionDamageShieldStatus__OnSetup | RVA 0xd4e980 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -263,7 +263,7 @@ void CompanionDamageShieldStatus__OnSetup(longlong *param_1)
 }
 
 
-/* CompanionDamageShieldStatus__OnStart | RVA 0xd4ebc0 */
+<span id="rva-0xd4ebc0">/* CompanionDamageShieldStatus__OnStart | RVA 0xd4ebc0 */</span>
 
 void CompanionDamageShieldStatus__OnStart(longlong *param_1)
 
@@ -276,7 +276,7 @@ void CompanionDamageShieldStatus__OnStart(longlong *param_1)
 }
 
 
-/* CompanionDamageShieldStatus__OnOwnerSpawned | RVA 0xd4e800 */
+<span id="rva-0xd4e800">/* CompanionDamageShieldStatus__OnOwnerSpawned | RVA 0xd4e800 */</span>
 
 void CompanionDamageShieldStatus__OnOwnerSpawned(longlong param_1)
 
@@ -336,7 +336,7 @@ void CompanionDamageShieldStatus__OnOwnerSpawned(longlong param_1)
 }
 
 
-/* CompanionDamageShieldStatus__OnOwnerDespawned | RVA 0xd4e730 */
+<span id="rva-0xd4e730">/* CompanionDamageShieldStatus__OnOwnerDespawned | RVA 0xd4e730 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -376,7 +376,7 @@ void CompanionDamageShieldStatus__OnOwnerDespawned(longlong param_1)
 }
 
 
-/* CompanionDamageShieldStatus__OnStop | RVA 0xd4ebf0 */
+<span id="rva-0xd4ebf0">/* CompanionDamageShieldStatus__OnStop | RVA 0xd4ebf0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -410,7 +410,7 @@ void CompanionDamageShieldStatus__OnStop(longlong *param_1)
 }
 
 
-/* CompanionDamageShieldStatus__PrepareShield | RVA 0xd4f060 */
+<span id="rva-0xd4f060">/* CompanionDamageShieldStatus__PrepareShield | RVA 0xd4f060 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -447,7 +447,7 @@ code_r0x000180d4f0e8:
 }
 
 
-/* CompanionDamageShieldStatus__SpendShield | RVA 0xd4f2f0 */
+<span id="rva-0xd4f2f0">/* CompanionDamageShieldStatus__SpendShield | RVA 0xd4f2f0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -490,7 +490,7 @@ code_r0x000180d4f39b:
 }
 
 
-/* CompanionDamageShieldStatus__SetPlayerId | RVA 0xd4f0f0 */
+<span id="rva-0xd4f0f0">/* CompanionDamageShieldStatus__SetPlayerId | RVA 0xd4f0f0 */</span>
 
 void CompanionDamageShieldStatus__SetPlayerId(longlong param_1,undefined1 param_2)
 
@@ -519,7 +519,7 @@ void CompanionDamageShieldStatus__SetPlayerId(longlong param_1,undefined1 param_
 }
 
 
-/* CompanionDamageShieldStatus__SetupVFX | RVA 0xd4f190 */
+<span id="rva-0xd4f190">/* CompanionDamageShieldStatus__SetupVFX | RVA 0xd4f190 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -576,7 +576,7 @@ void CompanionDamageShieldStatus__SetupVFX(longlong *param_1)
 }
 
 
-/* CompanionDamageShieldStatus__SyncInitialize | RVA 0xd4f3b0 */
+<span id="rva-0xd4f3b0">/* CompanionDamageShieldStatus__SyncInitialize | RVA 0xd4f3b0 */</span>
 
 void CompanionDamageShieldStatus__SyncInitialize(undefined8 param_1,undefined4 *param_2)
 
@@ -607,7 +607,7 @@ void CompanionDamageShieldStatus__SyncInitialize(undefined8 param_1,undefined4 *
 }
 
 
-/* CompanionDamageShieldStatus__SyncShieldReady | RVA 0xd4f680 */
+<span id="rva-0xd4f680">/* CompanionDamageShieldStatus__SyncShieldReady | RVA 0xd4f680 */</span>
 
 void CompanionDamageShieldStatus__SyncShieldReady(undefined8 param_1,undefined4 *param_2)
 
@@ -638,7 +638,7 @@ void CompanionDamageShieldStatus__SyncShieldReady(undefined8 param_1,undefined4 
 }
 
 
-/* CompanionDamageShieldStatus__SyncShieldNotReady | RVA 0xd4f540 */
+<span id="rva-0xd4f540">/* CompanionDamageShieldStatus__SyncShieldNotReady | RVA 0xd4f540 */</span>
 
 void CompanionDamageShieldStatus__SyncShieldNotReady(undefined8 param_1,undefined4 *param_2)
 
@@ -669,7 +669,7 @@ void CompanionDamageShieldStatus__SyncShieldNotReady(undefined8 param_1,undefine
 }
 
 
-/* CompanionDamageShieldStatus__HandleRpc | RVA 0xd4e400 */
+<span id="rva-0xd4e400">/* CompanionDamageShieldStatus__HandleRpc | RVA 0xd4e400 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -767,7 +767,7 @@ code_r0x000180d4e675:
 }
 
 
-/* CompanionDamageShieldStatus__SyncShieldReady_INVOKE | RVA 0xd4f5e0 */
+<span id="rva-0xd4f5e0">/* CompanionDamageShieldStatus__SyncShieldReady_INVOKE | RVA 0xd4f5e0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -805,7 +805,7 @@ code_r0x000180d4f66c:
 }
 
 
-/* CompanionDamageShieldStatus__SyncShieldNotReady_INVOKE | RVA 0xd4f450 */
+<span id="rva-0xd4f450">/* CompanionDamageShieldStatus__SyncShieldNotReady_INVOKE | RVA 0xd4f450 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -875,4 +875,4 @@ code_r0x000180d4f39b:
   return;
 }
 
-</code></pre></article></html>
+</code></pre></article><script src="../search.js"></script></body></html>

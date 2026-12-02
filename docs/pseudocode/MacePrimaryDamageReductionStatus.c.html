@@ -1,5 +1,5 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>MacePrimaryDamageReductionStatus · SWORN</title><article style="margin:2rem auto;padding:0 1rem"><a href="../GRAPH.html">Code graph</a><h1>MacePrimaryDamageReductionStatus</h1><details><summary>Callers (4)</summary><ul><li>MacePrimaryDamageReductionStatus__Initialize · <a href="MaceDamageReductionBlessing.c.html">MaceDamageReductionBlessing__OnAdd</a> (0.5)</li><li>MacePrimaryDamageReductionStatus__InitializeInternal · <a href="MacePrimaryDamageReductionStatus.c.html">MacePrimaryDamageReductionStatus__HandleRpc</a> (0.85)</li><li>MacePrimaryDamageReductionStatus__InitializeInternal · <a href="MacePrimaryDamageReductionStatus.c.html">MacePrimaryDamageReductionStatus__Initialize</a> (0.85)</li><li>MacePrimaryDamageReductionStatus__InitializeInternal · <a href="MacePrimaryDamageReductionStatus.c.html">MacePrimaryDamageReductionStatus__SyncInitialize_INVOKE</a> (0.85)</li></ul></details><details><summary>Callees (4)</summary><ul><li>MacePrimaryDamageReductionStatus__HandleRpc · <a href="MacePrimaryDamageReductionStatus.c.html">MacePrimaryDamageReductionStatus__InitializeInternal</a> (0.85)</li><li>MacePrimaryDamageReductionStatus__Initialize · <a href="MacePrimaryDamageReductionStatus.c.html">MacePrimaryDamageReductionStatus__InitializeInternal</a> (0.85)</li><li>MacePrimaryDamageReductionStatus__OnResolveIncomingDamage · <a href="PlayerStateMachine.c.html">PlayerStateMachine__get_CurrentAction</a> (0.5)</li><li>MacePrimaryDamageReductionStatus__SyncInitialize_INVOKE · <a href="MacePrimaryDamageReductionStatus.c.html">MacePrimaryDamageReductionStatus__InitializeInternal</a> (0.85)</li></ul></details><pre><code>
-/* MacePrimaryDamageReductionStatus__Initialize | RVA 0xe09fb0 */
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../style.css"><title>MacePrimaryDamageReductionStatus · SWORN</title><body data-root="../"><article style="margin:2rem auto;padding:0 1rem"><div class="bar"><input type="search" id="search" aria-label="Search the wiki" placeholder="Search the wiki" autocomplete="off"><div id="results" hidden></div></div><a href="../GRAPH.html">Code graph</a><h1>MacePrimaryDamageReductionStatus</h1><details><summary>Callers (4)</summary><ul><li>MacePrimaryDamageReductionStatus__Initialize · <a href="MaceDamageReductionBlessing.c.html">MaceDamageReductionBlessing__OnAdd</a> (0.5)</li><li>MacePrimaryDamageReductionStatus__InitializeInternal · <a href="MacePrimaryDamageReductionStatus.c.html">MacePrimaryDamageReductionStatus__HandleRpc</a> (0.85)</li><li>MacePrimaryDamageReductionStatus__InitializeInternal · <a href="MacePrimaryDamageReductionStatus.c.html">MacePrimaryDamageReductionStatus__Initialize</a> (0.85)</li><li>MacePrimaryDamageReductionStatus__InitializeInternal · <a href="MacePrimaryDamageReductionStatus.c.html">MacePrimaryDamageReductionStatus__SyncInitialize_INVOKE</a> (0.85)</li></ul></details><details><summary>Callees (4)</summary><ul><li>MacePrimaryDamageReductionStatus__HandleRpc · <a href="MacePrimaryDamageReductionStatus.c.html">MacePrimaryDamageReductionStatus__InitializeInternal</a> (0.85)</li><li>MacePrimaryDamageReductionStatus__Initialize · <a href="MacePrimaryDamageReductionStatus.c.html">MacePrimaryDamageReductionStatus__InitializeInternal</a> (0.85)</li><li>MacePrimaryDamageReductionStatus__OnResolveIncomingDamage · <a href="PlayerStateMachine.c.html">PlayerStateMachine__get_CurrentAction</a> (0.5)</li><li>MacePrimaryDamageReductionStatus__SyncInitialize_INVOKE · <a href="MacePrimaryDamageReductionStatus.c.html">MacePrimaryDamageReductionStatus__InitializeInternal</a> (0.85)</li></ul></details><pre><code>
+<span id="rva-0xe09fb0">/* MacePrimaryDamageReductionStatus__Initialize | RVA 0xe09fb0 */</span>
 
 void MacePrimaryDamageReductionStatus__Initialize(undefined8 param_1)
 
@@ -29,7 +29,7 @@ void MacePrimaryDamageReductionStatus__Initialize(undefined8 param_1)
 }
 
 
-/* MacePrimaryDamageReductionStatus__OnStart | RVA 0xe0a120 */
+<span id="rva-0xe0a120">/* MacePrimaryDamageReductionStatus__OnStart | RVA 0xe0a120 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -104,7 +104,7 @@ code_r0x000180e0a297:
 }
 
 
-/* MacePrimaryDamageReductionStatus__OnStop | RVA 0xe0a2b0 */
+<span id="rva-0xe0a2b0">/* MacePrimaryDamageReductionStatus__OnStop | RVA 0xe0a2b0 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -166,7 +166,7 @@ DAT_180e0a3bc:
 }
 
 
-/* MacePrimaryDamageReductionStatus__OnOwnerSpawned | RVA 0xd3b350 */
+<span id="rva-0xd3b350">/* MacePrimaryDamageReductionStatus__OnOwnerSpawned | RVA 0xd3b350 */</span>
 
 void MacePrimaryDamageReductionStatus__OnOwnerSpawned(longlong *param_1)
 
@@ -178,7 +178,7 @@ void MacePrimaryDamageReductionStatus__OnOwnerSpawned(longlong *param_1)
 }
 
 
-/* MacePrimaryDamageReductionStatus__OnOwnerDespawned | RVA 0xd6c2d0 */
+<span id="rva-0xd6c2d0">/* MacePrimaryDamageReductionStatus__OnOwnerDespawned | RVA 0xd6c2d0 */</span>
 
 void MacePrimaryDamageReductionStatus__OnOwnerDespawned(longlong *param_1)
 
@@ -190,7 +190,7 @@ void MacePrimaryDamageReductionStatus__OnOwnerDespawned(longlong *param_1)
 }
 
 
-/* MacePrimaryDamageReductionStatus__InitializeInternal | RVA 0xe09f30 */
+<span id="rva-0xe09f30">/* MacePrimaryDamageReductionStatus__InitializeInternal | RVA 0xe09f30 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -227,7 +227,7 @@ void MacePrimaryDamageReductionStatus__InitializeInternal
 }
 
 
-/* MacePrimaryDamageReductionStatus__OnResolveIncomingDamage | RVA 0xe0a060 */
+<span id="rva-0xe0a060">/* MacePrimaryDamageReductionStatus__OnResolveIncomingDamage | RVA 0xe0a060 */</span>
 
 /* WARNING: Globals starting with &#x27;_&#x27; overlap smaller symbols at the same address */
 
@@ -276,7 +276,7 @@ code_r0x000180e0a113:
 }
 
 
-/* MacePrimaryDamageReductionStatus__SyncInitialize | RVA 0xe0a540 */
+<span id="rva-0xe0a540">/* MacePrimaryDamageReductionStatus__SyncInitialize | RVA 0xe0a540 */</span>
 
 void MacePrimaryDamageReductionStatus__SyncInitialize(undefined8 param_1,undefined4 *param_2)
 
@@ -307,7 +307,7 @@ void MacePrimaryDamageReductionStatus__SyncInitialize(undefined8 param_1,undefin
 }
 
 
-/* MacePrimaryDamageReductionStatus__HandleRpc | RVA 0xe09d10 */
+<span id="rva-0xe09d10">/* MacePrimaryDamageReductionStatus__HandleRpc | RVA 0xe09d10 */</span>
 
 undefined8
 MacePrimaryDamageReductionStatus__HandleRpc
@@ -391,7 +391,7 @@ MacePrimaryDamageReductionStatus__HandleRpc
 }
 
 
-/* MacePrimaryDamageReductionStatus__SyncInitialize_INVOKE | RVA 0xe0a3d0 */
+<span id="rva-0xe0a3d0">/* MacePrimaryDamageReductionStatus__SyncInitialize_INVOKE | RVA 0xe0a3d0 */</span>
 
 void MacePrimaryDamageReductionStatus__SyncInitialize_INVOKE(longlong param_1,longlong param_2)
 
@@ -451,4 +451,4 @@ void MacePrimaryDamageReductionStatus__SyncInitialize_INVOKE(longlong param_1,lo
   return;
 }
 
-</code></pre></article></html>
+</code></pre></article><script src="../search.js"></script></body></html>
