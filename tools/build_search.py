@@ -155,7 +155,12 @@ def main():
             kind = 'Localization' if '/tables/' in url else 'Guide'
             intro = tree.xpath('//article/h1/following-sibling::p[1]')
             snippet = text(intro[0]) if intro and not intro[0].xpath('.//a') else ''
-            index.append([title,url,kind,snippet[:300],''])
+            aliases = ''
+            if url.startswith('wiki/enemies/'):
+                kind = 'Bestiary'
+                alias_nodes = tree.xpath('//article/p[starts-with(., "Asset names")] | //article/h3')
+                aliases = ' '.join(text(node) for node in alias_nodes)
+            index.append([title,url,kind,snippet[:300],aliases])
             if '/stats/' not in url:
                 for h in tree.xpath('//article//*[self::h2 or self::h3][@id]'):
                     intro = h.getnext()

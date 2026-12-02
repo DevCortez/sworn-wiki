@@ -24,6 +24,21 @@ records = json.loads((docs/'records.js').read_text().removeprefix('const records
 for entry in records:
     check_url(docs/'index.html', entry[1])
 
+# Every mob-info record in this build and both supplementary prefabs have distinct entries.
+bestiary = pages[docs/'wiki/enemies.html']
+entries = re.findall(r'href="(enemies/[^"]+\.html)"', bestiary)
+assert len(entries) == len(set(entries)) == 142
+indexed = {r[1] for r in records}
+for path in entries:
+    assert 'wiki/'+path in indexed
+    source = pages[docs/'wiki'/path]
+    assert 'id="behavior"' in source and 'id="stats"' in source and 'statsheet' in source
+    assert 'id="sources"' in source
+pouncer = pages[docs/'wiki/enemies/pouncer.html']
+assert '0.75–1.25' in pouncer and 'Pounce' in pouncer
+arthur = pages[docs/'wiki/enemies/arthur-pendragon-avarice-incarnate.html']
+assert '<td>22000</td>' in arthur and 'RingSlamAbilityBehaviour.c.html#rva-' in arthur
+
 unique = set()
 for fae in ('badb', 'beira', 'cliona', 'gogmagog', 'lugh', 'mab', 'oberon', 'titania'):
     text = pages[docs/'wiki'/f'{fae}.html']

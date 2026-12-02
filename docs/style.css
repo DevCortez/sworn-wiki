@@ -13,3 +13,5 @@
 #blessing-table th[scope="row"]{background:transparent}.catalog tr[hidden]{display:none}
 
 .level-detail>td{padding:0 10px 7px}.level-detail details{margin:0;padding:2px 5px}.level-detail summary{cursor:pointer;color:#b5ddc9;font-size:13px;padding:4px 0}.level-detail details[open] summary{color:#f1dba9}.level-detail details:target{outline:1px solid #ad9965;outline-offset:2px}.level-scroll{overflow-x:auto;padding:5px 0}.level-scroll small{display:block;color:#b6c2ba;margin:2px 0 9px}.level-grid{width:100%;font-variant-numeric:tabular-nums;white-space:nowrap;margin:5px 0}.level-grid caption{text-align:left;font-size:13px;color:#ebd5ab;font-weight:600}.catalog .level-grid :is(td,th){padding:4px 7px;min-width:0;text-align:right}.catalog .level-grid :is(th,td):first-child{text-align:left;min-width:0}.level-grid td[colspan]{text-align:center;color:#a9b8b4}.level-key{color:#becdc6;font-size:13px}
+
+.ai-tree{margin:.5rem 0}.ai-tree>summary{cursor:pointer;color:#afd8c8}.ai-tree ol{padding-left:clamp(.85rem,2vw,1.65rem);border-left:1px solid #34413f}.ai-tree li{padding-left:.15rem}.ai-tree small{color:#acbcb7}.ai-tree li div{font-size:.88em}
