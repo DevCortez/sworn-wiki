@@ -1,0 +1,26 @@
+# SWORN tier list — two-Fae builds for all 16 playable weapons
+
+Game version **1.2.0.1**. These tiers rank the complete pairing for a solo run. S builds deliver value early, A builds reward a particular rotation, and B builds need more setup or time on target. Each row assigns its core blessings to different slots. The linked duo is a draft target once its prerequisites are met; the roll is random.
+
+| Tier | Weapon | Fae pair | Core picks | Duo target | How to play it |
+|---|---|---|---|---|---|
+| **S** | Magic Staff | Lugh + Beira | Lucky Touch + Chilling Strike | [Brittle](docs/wiki/stats/base_blessing_asset_assets_all.html#obj--7172122998132928843) | Open with Chill, then fire explosive light bolts. Each Chill stack raises critical-hit chance. |
+| **S** | Great Hammer | Gogmagog + Lugh | Mighty Touch + Lucky Strike | [Critical Opening](docs/wiki/stats/base_blessing_asset_assets_all.html#obj--3261250346475882263) | Build Stagger with the 60/60/120 light combo. Release Charged Spin during Stun for increased crit chance. |
+| **S** | Armillary Sphere | Oberon + Cliona | Tempest Touch + Draining Strike | [Eternal](docs/wiki/stats/base_blessing_asset_assets_all.html#obj--2983017117962841564) | Build Fury with light volleys. Eternal makes Fury decay one stack at a time, preserving more of it while repositioning. |
+| **S** | Bo Staff | Oberon + Gogmagog | Tempest Touch + Mighty Strike | [Righteous Fury](docs/wiki/stats/base_blessing_asset_assets_all.html#obj-1799617453579100678) | Build Fury with fast light hits, then spend the opening on a heavy. The duo scales damage on attacks that inflict Stagger. |
+| **A** | Bow | Beira + Lugh | Chilling Touch + Lucky Strike | [Brittle](docs/wiki/stats/base_blessing_asset_assets_all.html#obj--7172122998132928843) | Apply Chill from range before switching to critical-capable heavies. Good for a target you can keep in sight. |
+| **A** | Claws | Mab + Badb | Venomous Touch + Shadow Strike | [Salt The Wound](docs/wiki/stats/base_blessing_asset_assets_all.html#obj--3115373460316731856) | Stack Venom with quick lights, then heavy-backstab to trigger a portion of its damage. Flank access determines the payoff. |
+| **A** | Gauntlets | Gogmagog + Cliona | Mighty Strike + Draining Touch | [Bone Breaker](docs/wiki/stats/base_blessing_asset_assets_all.html#obj--6854954550438416341) | Weaken with a light jab, then land a Mighty heavy. Weak increases Stagger buildup; accurate outer-edge heavies also reward spacing. |
+| **A** | Hand Cannon | Titania + Mab | Burning Strike + Venomous Flourish | [Acid Burns](docs/wiki/stats/base_blessing_asset_assets_all.html#obj-2315377114102759163) | Apply Venom with your spell before firing a charged-up Ignite heavy. More Venom stacks increase Ignite power. |
+| **A** | Sword | Lugh + Cliona | Lucky Touch + Draining Strike | [Easy Targets](docs/wiki/stats/base_blessing_asset_assets_all.html#obj--2945102005016771943) | Weaken with heavy, then land the 20/20/40 light chain. Crits against Weak targets gain damage. |
+| **A** | Halberd | Gogmagog + Titania | Mighty Touch + Burning Strike | [Detonate](docs/wiki/stats/base_blessing_asset_assets_all.html#obj--3715021614614030333) | Sweep groups to build Stagger. When you Stun a foe, Detonate creates an Eruption; ignition is optional for that trigger. |
+| **A** | Scythe | Beira + Gogmagog | Chilling Touch + Mighty Strike | [Shatter](docs/wiki/stats/base_blessing_asset_assets_all.html#obj--4769942529530062282) | Also take **Freezing Chill**. Freeze with lights, then use the Stagger-inflicting heavy to shatter the target. |
+| **A** | Arcane Blade | Oberon + Cliona | Tempest Touch + Draining Flourish | [Eternal](docs/wiki/stats/base_blessing_asset_assets_all.html#obj--2983017117962841564) | Build Fury during a blade volley. Gradual stack decay helps bridge blade regeneration, and the spell remains a source of Weak. |
+| **B** | Chakrams | Mab + Beira | Venomous Touch + Chilling Strike | [Eternal Sting](docs/wiki/stats/base_blessing_asset_assets_all.html#obj-3296247339895025513) | Also take **Lasting Sting**. Keep the target Chilled to prevent its Venom stacks from decaying between throws. |
+| **B** | Mace | Cliona + Lugh | Draining Touch + Lucky Strike | [Easy Targets](docs/wiki/stats/base_blessing_asset_assets_all.html#obj--2945102005016771943) | Apply Weak in melee, then use heavy for higher crit damage against that target. A simple two-action rotation. |
+| **B** | Tome | Beira + Mab | Chilling Touch + Venomous Strike | [Eternal Sting](docs/wiki/stats/base_blessing_asset_assets_all.html#obj-3296247339895025513) | Also take **Lasting Sting**. Spread Chill with light volleys and preserve Venom on the enemies you tag with heavy. |
+| **B** | Chimes | Mab + Lugh | Venomous Touch + Lucky Strike | [Double Down](docs/wiki/stats/base_blessing_asset_assets_all.html#obj--7287638893191531155) | Use the light volley to establish Venom; a critical heavy doubles the amount already on that enemy. Best when the target survives the setup. |
+
+**Bo Staff is the biggest upgrade over its standalone ranking.** Its fast lights build Fury, then its Stagger-inflicting heavy benefits from Righteous Fury. [Standalone weapon rankings](TIERLIST.md)
+
+The listed picks were checked against each duo’s serialized blessing prerequisites. Clear times and duo drop rates were not benchmarked.
